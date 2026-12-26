@@ -26,3 +26,5 @@ Thumbs.db
 raw_assets/
 extracted_data/
 *.pdf
+
+package-lock.json
