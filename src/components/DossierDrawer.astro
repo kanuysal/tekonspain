@@ -1,6 +1,5 @@
 ---
 import { UI, type Locale } from '../lib/i18n';
-import catalogData from '../data/catalog.json';
 
 interface Props {
   lang: Locale;
@@ -128,7 +127,6 @@ const t = UI[lang];
 
 <script
   define:vars={{
-    catalogData,
     lang,
     emptyMsg: t.drawerEmpty,
     inCatalogLabel: `✓ ${t.inCatalog}`,
@@ -137,7 +135,6 @@ const t = UI[lang];
     downloadLabel: `↓ ${t.generateMagazinePdf}`,
   }}
 >
-  window.__TEKON_CATALOG__ = catalogData;
   window.__TEKON_LANG__ = lang;
   window.__TEKON_LABELS__ = {
     emptyMsg,
@@ -153,9 +150,25 @@ const t = UI[lang];
   import type { Locale } from '../lib/i18n';
 
   const STORAGE_KEY = 'tekon_catalog_ids_v2';
-  const catalog = ((window as any).__TEKON_CATALOG__ || []) as CatalogItem[];
   const lang = ((window as any).__TEKON_LANG__ || 'en') as Locale;
   const labels = (window as any).__TEKON_LABELS__;
+
+  let catalogCache: CatalogItem[] | null = null;
+  let catalogPromise: Promise<CatalogItem[]> | null = null;
+
+  async function ensureCatalog(): Promise<CatalogItem[]> {
+    if (catalogCache) return catalogCache;
+    if (!catalogPromise) {
+      catalogPromise = fetch('/data/catalog.json')
+        .then((r) => r.json())
+        .then((data: CatalogItem[]) => {
+          catalogCache = data;
+          return data;
+        })
+        .catch(() => []);
+    }
+    return catalogPromise;
+  }
 
   function getSavedIds(): string[] {
     try {
@@ -172,10 +185,11 @@ const t = UI[lang];
 
   function getSelected(): CatalogItem[] {
     const ids = getSavedIds();
-    return ids.map((id) => catalog.find((c) => c.id === id)).filter(Boolean) as CatalogItem[];
+    const list = catalogCache || [];
+    return ids.map((id) => list.find((c) => c.id === id)).filter(Boolean) as CatalogItem[];
   }
 
-  function syncDossierUI() {
+  async function syncDossierUI() {
     const ids = getSavedIds();
     const badge = document.getElementById('dossier-count-badge');
     if (badge) badge.textContent = String(ids.length);
@@ -193,6 +207,11 @@ const t = UI[lang];
     const listEl = document.getElementById('dossier-items-list');
     const dlBtn = document.getElementById('download-dossier-pdf-btn') as HTMLButtonElement | null;
     const prevBtn = document.getElementById('open-flipbook-preview-btn') as HTMLButtonElement | null;
+
+    if (ids.length > 0 && !catalogCache) {
+      await ensureCatalog();
+    }
+
     const selected = getSelected();
 
     if (dlBtn) dlBtn.disabled = selected.length === 0;
@@ -376,25 +395,26 @@ const t = UI[lang];
       e.preventDefault();
       e.stopPropagation();
       const id = singlePdfBtn.dataset.singlePdf!;
-      const found = catalog.find((c) => c.id === id);
-      if (found) {
-        const orig = singlePdfBtn.textContent;
-        singlePdfBtn.textContent = '…';
-        singlePdfBtn.disabled = true;
-        try {
-          await generateTechnicalDossierPdf([found], lang);
-        } finally {
-          singlePdfBtn.textContent = orig;
-          singlePdfBtn.disabled = false;
-        }
+      const orig = singlePdfBtn.textContent;
+      singlePdfBtn.textContent = '…';
+      singlePdfBtn.disabled = true;
+      try {
+        const list = await ensureCatalog();
+        const found = list.find((c) => c.id === id);
+        if (found) await generateTechnicalDossierPdf([found], lang);
+      } finally {
+        singlePdfBtn.textContent = orig;
+        singlePdfBtn.disabled = false;
       }
     }
   });
 
-  document.getElementById('open-dossier-drawer')?.addEventListener('click', () => {
+  document.getElementById('open-dossier-drawer')?.addEventListener('click', async () => {
     const m = document.getElementById('dossier-modal');
     m?.classList.remove('hidden');
     m?.classList.add('flex');
+    await ensureCatalog();
+    syncDossierUI();
   });
 
   const closeDrawer = () => {

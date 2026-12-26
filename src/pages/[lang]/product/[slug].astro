@@ -66,7 +66,7 @@ const quoteMsg = encodeURIComponent(
   <head>
     <SeoHead
       lang={lang}
-      title={`${product.code} — ${locText.title} | TEKON`}
+      title={locText.title.startsWith(product.code) ? `${locText.title} | TEKON` : `${product.code} — ${locText.title} | TEKON`}
       description={locText.summary}
       path={`product/${slug}`}
       ogImage={studioVisual || mainImg || `/og/og-${lang}.jpg`}
