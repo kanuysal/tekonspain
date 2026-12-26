@@ -1,0 +1,126 @@
+---
+import type { Locale } from '../lib/i18n';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+
+const COPY: Record<Locale, {
+  title: string;
+  body: string;
+  essential: string;
+  accept: string;
+}> = {
+  en: {
+    title: 'Cookie & Storage Preferences',
+    body: 'We use essential storage to remember your language selection and Technical Catalog list, plus optional analytics preferences to improve our engineering platform.',
+    essential: 'Essential Only',
+    accept: 'Accept All',
+  },
+  de: {
+    title: 'Cookie- & Speichereinstellungen',
+    body: 'Wir nutzen notwendigen Speicher für Ihre Sprachauswahl und Ihren Technischen Katalog sowie optionale Analysen zur Verbesserung unserer Plattform.',
+    essential: 'Nur Notwendige',
+    accept: 'Alle akzeptieren',
+  },
+  es: {
+    title: 'Preferencias de Cookies',
+    body: 'Utilizamos almacenamiento esencial para recordar su idioma y su Catálogo Técnico, junto con preferencias opcionales de análisis.',
+    essential: 'Solo esenciales',
+    accept: 'Aceptar todas',
+  },
+  fr: {
+    title: 'Préférences de Cookies',
+    body: 'Nous utilisons le stockage essentiel pour mémoriser votre langue et votre Catalogue Technique, ainsi que des mesures d’audience optionnelles.',
+    essential: 'Essentiels seuls',
+    accept: 'Tout accepter',
+  },
+  it: {
+    title: 'Preferenze Cookie',
+    body: 'Utilizziamo la memoria essenziale per salvare la lingua e il Catalogo Tecnico, oltre a preferenze analitiche opzionali.',
+    essential: 'Solo essenziali',
+    accept: 'Accetta tutti',
+  },
+  tr: {
+    title: 'Çerez ve Depolama Tercihleri',
+    body: 'Dil tercihinizi ve Teknik Katalog listenizi hatırlamak için zorunlu depolama ile platformu geliştirmeye yönelik isteğe bağlı analiz tercihleri kullanıyoruz.',
+    essential: 'Yalnızca Zorunlu',
+    accept: 'Tümünü Kabul Et',
+  },
+};
+
+const c = COPY[lang];
+---
+
+<div
+  id="tekon-cookie-banner"
+  role="dialog"
+  aria-label={c.title}
+  class="fixed bottom-4 left-4 right-4 sm:right-auto sm:max-w-md z-[90] hidden"
+>
+  <div class="rounded-2xl bg-[#081220]/95 backdrop-blur-md border border-[#1E3A5F] shadow-2xl shadow-black/40 p-5 text-slate-200 space-y-4">
+    <div class="space-y-1.5">
+      <div class="flex items-center gap-2">
+        <span class="w-1.5 h-1.5 rounded-full bg-[#0052FF]"></span>
+        <p class="font-display text-xs font-semibold uppercase tracking-[0.14em] text-white">
+          {c.title}
+        </p>
+      </div>
+      <p class="text-xs text-slate-300/90 leading-relaxed">
+        {c.body}
+      </p>
+    </div>
+
+    <div class="flex items-center gap-2.5">
+      <button
+        type="button"
+        id="cookie-essential-btn"
+        class="flex-1 cursor-pointer rounded-full border border-[#3B5980] hover:border-white text-slate-200 hover:text-white py-2 px-4 text-xs font-semibold transition-colors"
+      >
+        {c.essential}
+      </button>
+      <button
+        type="button"
+        id="cookie-accept-btn"
+        class="flex-1 cursor-pointer rounded-full bg-[#0052FF] hover:bg-blue-500 text-white py-2 px-4 text-xs font-semibold transition-colors shadow-sm"
+      >
+        {c.accept}
+      </button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (() => {
+    const KEY = 'tekon_cookie_consent_v1';
+    const banner = document.getElementById('tekon-cookie-banner');
+    if (!banner) return;
+
+    const getStored = () => {
+      try {
+        return localStorage.getItem(KEY);
+      } catch {
+        return null;
+      }
+    };
+
+    const setConsent = (val) => {
+      try {
+        localStorage.setItem(KEY, val);
+      } catch {}
+      document.cookie = `${KEY}=${val};path=/;max-age=31536000;SameSite=Lax`;
+      banner.classList.add('hidden');
+      window.dispatchEvent(new CustomEvent('tekon:consent', { detail: val }));
+    };
+
+    if (!getStored()) {
+      banner.classList.remove('hidden');
+    }
+
+    document.getElementById('cookie-essential-btn')?.addEventListener('click', () => setConsent('essential'));
+    document.getElementById('cookie-accept-btn')?.addEventListener('click', () => setConsent('all'));
+    window.__OPEN_COOKIE_PREFS__ = () => banner.classList.remove('hidden');
+  })();
+</script>

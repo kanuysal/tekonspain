@@ -1,0 +1,160 @@
+---
+import { CONTACT, LOCALES, type Locale } from '../lib/i18n';
+
+interface Props {
+  lang: Locale;
+  title: string;
+  description: string;
+  /** Relative path AFTER /{lang}/ e.g. '', 'about', 'contact', 'category/headed-thermocouples', 'product/tt82-headed-thermocouples' */
+  path?: string;
+  /** Optional custom OG image path starting with '/' (defaults to /og/og-{lang}.jpg) */
+  ogImage?: string;
+  ogImageWidth?: number;
+  ogImageHeight?: number;
+  ogType?: 'website' | 'product';
+  /** Optional Product JSON-LD payload */
+  productSchema?: {
+    name: string;
+    sku: string;
+    description: string;
+    image: string;
+    category: string;
+  };
+}
+
+const SITE_URL = 'https://tekontech.eu';
+const {
+  lang,
+  title,
+  description,
+  path = '',
+  ogImage,
+  ogImageWidth = 1200,
+  ogImageHeight = 630,
+  ogType = 'website',
+  productSchema,
+} = Astro.props;
+
+const OG_LOCALE_MAP: Record<Locale, string> = {
+  en: 'en_US',
+  de: 'de_DE',
+  es: 'es_ES',
+  fr: 'fr_FR',
+  it: 'it_IT',
+  tr: 'tr_TR',
+};
+
+const cleanPath = path.replace(/^\/+/, '');
+const canonicalUrl = cleanPath ? `${SITE_URL}/${lang}/${cleanPath}` : `${SITE_URL}/${lang}/`;
+const resolvedOgPath = ogImage || `/og/og-${lang}.jpg`;
+const absoluteOgImage = resolvedOgPath.startsWith('http')
+  ? resolvedOgPath
+  : `${SITE_URL}${resolvedOgPath.startsWith('/') ? '' : '/'}${resolvedOgPath}`;
+
+const orgJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'Organization',
+  name: CONTACT.legalName,
+  alternateName: 'TEKON',
+  url: SITE_URL,
+  logo: `${SITE_URL}/icon-512.png`,
+  foundingDate: '2009',
+  email: CONTACT.hqEmail,
+  telephone: '+902244536177',
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: 'Üçevler Mah. Ahıska Cad. No:141/C',
+    addressLocality: 'Nilüfer',
+    addressRegion: 'Bursa',
+    addressCountry: 'TR',
+  },
+  contactPoint: [
+    {
+      '@type': 'ContactPoint',
+      contactType: 'sales',
+      areaServed: 'EU',
+      telephone: '+34633623632',
+      availableLanguage: ['en', 'de', 'es', 'fr', 'it', 'tr'],
+    },
+  ],
+};
+
+const productJsonLd = productSchema
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: productSchema.name,
+      sku: productSchema.sku,
+      mpn: productSchema.sku,
+      description: productSchema.description,
+      image: productSchema.image.startsWith('http')
+        ? productSchema.image
+        : `${SITE_URL}${productSchema.image}`,
+      category: productSchema.category,
+      brand: {
+        '@type': 'Brand',
+        name: 'TEKON',
+      },
+      manufacturer: {
+        '@type': 'Organization',
+        name: CONTACT.legalName,
+      },
+    }
+  : null;
+---
+
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>{title}</title>
+<meta name="description" content={description} />
+<meta name="theme-color" content="#060E1A" />
+
+<!-- Canonical & 6-Locale hreflang Alternates -->
+<link rel="canonical" href={canonicalUrl} />
+{LOCALES.map((loc) => (
+  <link
+    rel="alternate"
+    hreflang={loc}
+    href={cleanPath ? `${SITE_URL}/${loc}/${cleanPath}` : `${SITE_URL}/${loc}/`}
+  />
+))}
+<link
+  rel="alternate"
+  hreflang="x-default"
+  href={cleanPath ? `${SITE_URL}/en/${cleanPath}` : `${SITE_URL}/en/`}
+/>
+
+<!-- Favicons & PWA Icons -->
+<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+<link rel="manifest" href="/site.webmanifest" />
+
+<!-- OpenGraph / WhatsApp / LinkedIn -->
+<meta property="og:site_name" content="TEKON — Industrial Sensing & Control" />
+<meta property="og:type" content={ogType} />
+<meta property="og:locale" content={OG_LOCALE_MAP[lang]} />
+{LOCALES.filter((l) => l !== lang).map((l) => (
+  <meta property="og:locale:alternate" content={OG_LOCALE_MAP[l]} />
+))}
+<meta property="og:url" content={canonicalUrl} />
+<meta property="og:title" content={title} />
+<meta property="og:description" content={description} />
+<meta property="og:image" content={absoluteOgImage} />
+<meta property="og:image:secure_url" content={absoluteOgImage} />
+<meta property="og:image:width" content={String(ogImageWidth)} />
+<meta property="og:image:height" content={String(ogImageHeight)} />
+<meta property="og:image:alt" content={title} />
+
+<!-- Twitter / X -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={title} />
+<meta name="twitter:description" content={description} />
+<meta name="twitter:image" content={absoluteOgImage} />
+
+<!-- Structured Data (JSON-LD) -->
+<script type="application/ld+json" set:html={JSON.stringify(orgJsonLd)} />
+{productJsonLd && (
+  <script type="application/ld+json" set:html={JSON.stringify(productJsonLd)} />
+)}

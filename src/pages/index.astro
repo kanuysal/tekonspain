@@ -1,0 +1,40 @@
+---
+import SeoHead from '../components/SeoHead.astro';
+import { UI } from '../lib/i18n';
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <SeoHead
+      lang="en"
+      title={`TEKON — ${UI.en.tagline1}`}
+      description={`${UI.en.tagline1} ${UI.en.tagline2}`}
+      path=""
+      ogImage="/og/og-en.jpg"
+    />
+    <meta http-equiv="refresh" content="2;url=/en/" />
+    <script is:inline>
+      (() => {
+        const ua = navigator.userAgent || '';
+        if (/whatsapp|facebookexternalhit|linkedinbot|twitterbot|telegrambot|slackbot|discordbot|googlebot|bingbot/i.test(ua)) return;
+        const supported = ['en', 'de', 'es', 'fr', 'it', 'tr'];
+        const m = document.cookie.match(/tekon_locale=(en|de|es|fr|it|tr)/);
+        if (m) {
+          location.replace('/' + m[1] + '/');
+          return;
+        }
+        const nav = (navigator.language || 'en').slice(0, 2).toLowerCase();
+        const target = supported.includes(nav) ? nav : 'en';
+        location.replace('/' + target + '/');
+      })();
+    </script>
+  </head>
+  <body style="margin:0;background:#060E1A;color:#ffffff;font-family:system-ui,sans-serif;display:flex;min-height:100vh;align-items:center;justify-content:center;text-align:center;padding:24px;">
+    <div>
+      <img src="/brand/tekon-logo.svg" alt="TEKON" style="height:28px;filter:brightness(0) invert(1);margin:0 auto 16px;" />
+      <p style="font-size:14px;color:#93C5FD;margin:0 0 18px;">Industrial Temperature & Process Instrumentation</p>
+      <a href="/en/" style="display:inline-block;padding:10px 22px;border-radius:999px;background:#0052FF;color:#fff;text-decoration:none;font-weight:600;font-size:13px;">Enter tekontech.eu →</a>
+    </div>
+  </body>
+</html>

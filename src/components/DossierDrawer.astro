@@ -1,0 +1,461 @@
+---
+import { UI, type Locale } from '../lib/i18n';
+import catalogData from '../data/catalog.json';
+
+interface Props {
+  lang: Locale;
+}
+
+const { lang } = Astro.props;
+const t = UI[lang];
+---
+
+<!-- Slide-Over Technical Catalog Builder Drawer (NO client name input!) -->
+<div
+  id="dossier-modal"
+  class="fixed inset-0 z-[70] hidden bg-[#0A0C10]/70 backdrop-blur-sm justify-end"
+  role="dialog"
+  aria-modal="true"
+>
+  <div class="w-full max-w-lg bg-white text-[#0F172A] h-dvh flex flex-col shadow-2xl">
+    <!-- Header -->
+    <div class="px-6 py-5 bg-[#0A0C10] text-white flex items-center justify-between gap-4">
+      <div>
+        <p class="text-[11px] font-semibold uppercase tracking-[0.18em] text-[#60A5FA]">
+          {t.drawerEyebrow}
+        </p>
+        <h2 class="font-display text-lg font-semibold mt-0.5">{t.drawerTitle}</h2>
+      </div>
+      <button
+        type="button"
+        id="close-dossier-drawer"
+        class="cursor-pointer w-9 h-9 rounded-full bg-white/10 hover:bg-[#E23E1D] text-white flex items-center justify-center transition-colors text-sm"
+        aria-label="Close"
+      >
+        ✕
+      </button>
+    </div>
+
+    <!-- Items List -->
+    <div id="dossier-items-list" class="flex-1 overflow-y-auto p-5 space-y-3 bg-[#F4F6F9]">
+      <p class="text-sm text-slate-500 leading-relaxed">{t.drawerEmpty}</p>
+    </div>
+
+    <!-- Action Footer -->
+    <div class="p-5 bg-white border-t border-[#E2E7EF] space-y-2.5">
+      <button
+        type="button"
+        id="download-dossier-pdf-btn"
+        class="btn-signal w-full cursor-pointer rounded-full py-3.5 px-5 text-sm tracking-wide flex items-center justify-center gap-2 disabled:opacity-45 disabled:pointer-events-none"
+      >
+        <span>↓ {t.generateMagazinePdf}</span>
+      </button>
+
+      <div class="grid grid-cols-2 gap-2">
+        <button
+          type="button"
+          id="open-flipbook-preview-btn"
+          class="cursor-pointer rounded-full border border-[#DCE2EC] hover:border-[#0052FF] hover:text-[#0052FF] py-2.5 px-3 text-xs font-semibold text-slate-700 transition-colors"
+        >
+          {t.drawerPreviewBtn}
+        </button>
+        <a
+          id="dossier-whatsapp-cta"
+          href="https://wa.me/34633623632"
+          target="_blank"
+          rel="noreferrer"
+          class="rounded-full bg-[#060E1A] hover:bg-[#0052FF] text-white py-2.5 px-3 text-xs font-semibold text-center transition-colors flex items-center justify-center"
+        >
+          {t.requestQuoteBtn}
+        </a>
+      </div>
+
+      <button
+        type="button"
+        id="clear-dossier-btn"
+        class="w-full cursor-pointer text-[11px] font-medium text-slate-400 hover:text-red-600 pt-1 transition-colors"
+      >
+        {t.drawerClearBtn}
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- Interactive Leaf-Through Flipbook Preview Modal -->
+<div
+  id="flipbook-modal"
+  class="fixed inset-0 z-[85] hidden bg-[#0A0C10]/94 backdrop-blur-md flex-col items-center justify-center p-4 pb-20 sm:p-8 sm:pb-20"
+  role="dialog"
+  aria-modal="true"
+>
+  <div class="w-full max-w-2xl flex items-center justify-between text-white mb-4">
+    <div>
+      <p class="text-[11px] uppercase tracking-[0.2em] text-[#60A5FA] font-semibold">{t.flipTitle}</p>
+      <p id="flip-page-indicator" class="text-xs text-slate-400 mt-0.5 tabular-nums"></p>
+    </div>
+    <button
+      type="button"
+      id="close-flipbook-btn"
+      class="cursor-pointer px-4 py-1.5 rounded-full bg-white/10 hover:bg-[#E23E1D] text-xs font-semibold transition-colors"
+    >
+      {t.flipClose} ✕
+    </button>
+  </div>
+
+  <!-- Simulated A4 Sheet -->
+  <div
+    id="flipbook-stage"
+    class="w-full max-w-md aspect-[210/297] rounded-xl overflow-hidden shadow-2xl border border-white/15 bg-white transition-transform duration-300"
+  ></div>
+
+  <div class="flex items-center gap-3 mt-5">
+    <button
+      type="button"
+      id="flip-prev-btn"
+      class="cursor-pointer px-5 py-2 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-semibold transition-colors"
+    >
+      ← {t.flipPrev}
+    </button>
+    <button
+      type="button"
+      id="flip-next-btn"
+      class="cursor-pointer px-5 py-2 rounded-full bg-[#0052FF] hover:bg-blue-500 text-white text-xs font-semibold transition-colors"
+    >
+      {t.flipNext} →
+    </button>
+  </div>
+</div>
+
+<script
+  define:vars={{
+    catalogData,
+    lang,
+    emptyMsg: t.drawerEmpty,
+    inCatalogLabel: `✓ ${t.inCatalog}`,
+    addCatalogLabel: `+ ${t.addToCatalog}`,
+    generatingLabel: t.generatingPdf,
+    downloadLabel: `↓ ${t.generateMagazinePdf}`,
+  }}
+>
+  window.__TEKON_CATALOG__ = catalogData;
+  window.__TEKON_LANG__ = lang;
+  window.__TEKON_LABELS__ = {
+    emptyMsg,
+    inCatalogLabel,
+    addCatalogLabel,
+    generatingLabel,
+    downloadLabel,
+  };
+</script>
+
+<script>
+  import { generateTechnicalDossierPdf, type CatalogItem } from '../lib/generateDossierPdf';
+  import type { Locale } from '../lib/i18n';
+
+  const STORAGE_KEY = 'tekon_catalog_ids_v2';
+  const catalog = ((window as any).__TEKON_CATALOG__ || []) as CatalogItem[];
+  const lang = ((window as any).__TEKON_LANG__ || 'en') as Locale;
+  const labels = (window as any).__TEKON_LABELS__;
+
+  function getSavedIds(): string[] {
+    try {
+      return JSON.parse(localStorage.getItem(STORAGE_KEY) || '[]');
+    } catch {
+      return [];
+    }
+  }
+
+  function saveIds(ids: string[]) {
+    localStorage.setItem(STORAGE_KEY, JSON.stringify(ids));
+    syncDossierUI();
+  }
+
+  function getSelected(): CatalogItem[] {
+    const ids = getSavedIds();
+    return ids.map((id) => catalog.find((c) => c.id === id)).filter(Boolean) as CatalogItem[];
+  }
+
+  function syncDossierUI() {
+    const ids = getSavedIds();
+    const badge = document.getElementById('dossier-count-badge');
+    if (badge) badge.textContent = String(ids.length);
+
+    document.querySelectorAll<HTMLButtonElement>('[data-add-dossier]').forEach((btn) => {
+      const id = btn.dataset.addDossier!;
+      const active = ids.includes(id);
+      btn.textContent = active
+        ? btn.dataset.labelAdded || labels.inCatalogLabel
+        : btn.dataset.labelAdd || labels.addCatalogLabel;
+      btn.classList.toggle('bg-[#0052FF]', active);
+      btn.classList.toggle('hover:bg-[#0040cc]', active);
+    });
+
+    const listEl = document.getElementById('dossier-items-list');
+    const dlBtn = document.getElementById('download-dossier-pdf-btn') as HTMLButtonElement | null;
+    const prevBtn = document.getElementById('open-flipbook-preview-btn') as HTMLButtonElement | null;
+    const selected = getSelected();
+
+    if (dlBtn) dlBtn.disabled = selected.length === 0;
+    if (prevBtn) prevBtn.disabled = selected.length === 0;
+
+    if (!listEl) return;
+    if (selected.length === 0) {
+      listEl.innerHTML = `<div class="p-6 text-center rounded-2xl border border-dashed border-slate-300 bg-white/60"><p class="text-sm text-slate-500 leading-relaxed">${labels.emptyMsg}</p></div>`;
+      return;
+    }
+
+    listEl.innerHTML = selected
+      .map((item) => {
+        const t = item.i18n[lang] || item.i18n.en;
+        return `
+          <div class="rounded-2xl border border-[#E2E7EF] bg-white p-3.5 flex items-center justify-between gap-3 shadow-xs">
+            <a href="/${lang}/product/${item.slug}" class="flex items-center gap-3 min-w-0 flex-1 group">
+              <div class="w-14 h-14 rounded-xl bg-[#F4F6F9] border border-[#E2E7EF] flex items-center justify-center p-1.5 shrink-0">
+                ${item.images?.[0] ? `<img src="${item.images[0]}" class="max-h-full max-w-full object-contain" />` : ''}
+              </div>
+              <div class="min-w-0">
+                <p class="text-[11px] text-[#0052FF] font-semibold tabular-nums">${item.code}</p>
+                <p class="text-xs font-semibold text-[#0F172A] truncate group-hover:text-[#0052FF]">${t.title}</p>
+              </div>
+            </a>
+            <button type="button" data-remove-id="${item.id}" class="cursor-pointer w-8 h-8 rounded-full hover:bg-red-50 text-slate-400 hover:text-red-600 flex items-center justify-center transition-colors shrink-0" aria-label="Remove">✕</button>
+          </div>
+        `;
+      })
+      .join('');
+
+    listEl.querySelectorAll<HTMLButtonElement>('[data-remove-id]').forEach((b) => {
+      b.addEventListener('click', () => {
+        saveIds(getSavedIds().filter((x) => x !== b.dataset.removeId));
+      });
+    });
+
+    const wa = document.getElementById('dossier-whatsapp-cta') as HTMLAnchorElement | null;
+    if (wa) {
+      const codes = selected.map((s) => s.code).join(', ');
+      wa.href = `https://wa.me/34633623632?text=${encodeURIComponent(
+        `Hello Serkan Uysal (Tekon EU), I would like a technical quotation for: ${codes}`
+      )}`;
+    }
+  }
+
+  const previewVisualMap: Record<string, string> = {
+    thermocouples: '/img/thermocouple-types.png',
+    'rtd-pt100': '/img/resistance-thermometer.png',
+    'transmitters-converters': '/img/temperature-transmitter.png',
+    'controllers-indicators': '/img/pid-controller.png',
+    'level-pressure': '/img/level-transmitter.png',
+    'hardware-thermowells': '/img/comp-cable.png',
+    'cables-connectors': '/img/serial-adapter.png',
+    'portable-handheld': '/img/advanced-process-controller.png',
+    'custom-rd': '/img/advanced-step-controller.png',
+  };
+
+  // Flipbook Preview Renderer
+  let flipIndex = 0;
+  function buildFlipPages(selected: CatalogItem[]): string[] {
+    const pages: string[] = [];
+    // Cover
+    pages.push(`
+      <div class="w-full h-full bg-[#060E1A] text-white p-7 flex flex-col justify-between relative overflow-hidden">
+        <img src="/img/biz-kimiz.png" class="absolute inset-0 w-full h-full object-cover opacity-22" />
+        <div class="absolute inset-0 bg-gradient-to-b from-[#060E1A]/90 via-[#0C1E35]/80 to-[#060E1A]"></div>
+        <div class="absolute left-0 top-0 bottom-0 w-2.5 bg-[#0052FF]"></div>
+        <div class="pl-3 pt-4 relative z-10">
+          <img src="/brand/tekon-logo.svg" class="h-6 brightness-0 invert" />
+          <p class="text-[9px] tracking-[0.2em] text-[#93C5FD] font-semibold uppercase mt-4">ISO 9001 · Industrial Sensing · Europe</p>
+          <div class="w-10 h-1 bg-[#E23E1D] mt-4"></div>
+          <p class="font-display text-2xl font-bold mt-4 leading-tight">Technical Product Catalog</p>
+        </div>
+        <div class="pl-3 text-[10px] text-slate-300 relative z-10 space-y-1">
+          <p class="font-semibold text-white">${selected.length} Selected Instruments</p>
+          <p class="text-slate-400">Serkan Uysal · +34 633 623 632 · tekontech.eu</p>
+        </div>
+      </div>
+    `);
+    // Index
+    pages.push(`
+      <div class="w-full h-full bg-white text-[#0F172A] flex flex-col">
+        <div class="bg-[#060E1A] text-white px-6 py-4 border-b-2 border-[#0052FF]">
+          <p class="text-[10px] font-semibold text-[#93C5FD] uppercase tracking-widest">01 · Table of Contents</p>
+        </div>
+        <div class="p-6 space-y-2 flex-1 overflow-auto">
+          ${selected
+            .slice(0, 12)
+            .map(
+              (it, i) => `
+            <div class="flex items-center justify-between text-[11px] py-1.5 border-b border-slate-100">
+              <span class="truncate pr-2"><strong class="text-[#0052FF] mr-2">${it.code}</strong>${(it.i18n[lang] || it.i18n.en).title}</span>
+              <span class="font-bold tabular-nums">${String(i + 3).padStart(2, '0')}</span>
+            </div>`
+            )
+            .join('')}
+        </div>
+      </div>
+    `);
+    // Product pages
+    selected.forEach((it) => {
+      const tr = it.i18n[lang] || it.i18n.en;
+      const rows = (it.specsTable || []).slice(0, 7);
+      const showCleanDraw = !(it as any).hasTurkishTextInDrawing || lang === 'tr';
+      const rightImg = showCleanDraw
+        ? (lang === 'tr' ? it.drawing : (it as any).drawingClean || it.drawing)
+        : previewVisualMap[it.group] || '/img/biz-kimiz.png';
+      pages.push(`
+        <div class="w-full h-full bg-white text-[#0F172A] flex flex-col justify-between">
+          <div>
+            <div class="bg-[#060E1A] text-white px-5 py-3 flex justify-between items-center border-b-2 border-[#0052FF]">
+              <img src="/brand/tekon-logo.svg" class="h-3.5 brightness-0 invert" />
+              <span class="text-[10px] text-[#93C5FD] font-semibold">${it.code}</span>
+            </div>
+            <div class="p-5 space-y-3">
+              <h4 class="font-display text-sm font-bold leading-snug">${tr.title}</h4>
+              <div class="grid grid-cols-2 gap-2">
+                <div class="h-28 bg-[#F4F6F9] rounded-lg p-2 flex items-center justify-center">
+                  ${it.images?.[0] ? `<img src="${it.images[0]}" class="max-h-full max-w-full object-contain" />` : ''}
+                </div>
+                <div class="h-28 ${showCleanDraw ? 'bg-white border border-slate-100' : 'bg-[#060E1A]'} rounded-lg overflow-hidden flex items-center justify-center">
+                  ${rightImg ? `<img src="${rightImg}" class="${showCleanDraw ? 'max-h-full max-w-full object-contain p-1.5' : 'w-full h-full object-cover'}" />` : ''}
+                </div>
+              </div>
+              <div class="border border-slate-200 rounded-lg overflow-hidden">
+                ${rows
+                  .map(
+                    (r, ri) => `
+                  <div class="px-2.5 py-1 flex justify-between text-[9.5px] ${ri % 2 ? 'bg-[#F4F6F9]' : 'bg-white'}">
+                    <span class="text-slate-500">${r.label?.[lang] || r.label?.en || r.key}</span>
+                    <span class="font-semibold text-right truncate max-w-[55%]">${r.value}</span>
+                  </div>`
+                  )
+                  .join('')}
+              </div>
+            </div>
+          </div>
+          <div class="bg-[#060E1A] text-slate-300 px-5 py-2 text-[8.5px] flex justify-between">
+            <span>Serkan Uysal · +34 633 623 632</span>
+            <span>tekontech.eu</span>
+          </div>
+        </div>
+      `);
+    });
+    // Back Cover
+    pages.push(`
+      <div class="w-full h-full bg-[#060E1A] text-white flex flex-col items-center justify-center p-8 text-center">
+        <img src="/brand/tekon-logo.svg" class="h-7 brightness-0 invert mb-4" />
+        <p class="text-[10px] text-slate-300 font-semibold">TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti.</p>
+        <p class="text-[9.5px] text-slate-400 mt-3">EU Sales: Serkan Uysal · +34 633 623 632</p>
+        <p class="text-[9px] text-slate-400 mt-1">Nilüfer / Bursa / Türkiye · +90 224 453 61 77</p>
+        <span class="mt-5 px-5 py-2 rounded-full bg-[#E23E1D] text-xs font-semibold">info@tekon.com.tr</span>
+      </div>
+    `);
+    return pages;
+  }
+
+  let flipPages: string[] = [];
+  function renderFlip() {
+    const stage = document.getElementById('flipbook-stage');
+    const ind = document.getElementById('flip-page-indicator');
+    if (stage && flipPages[flipIndex]) stage.innerHTML = flipPages[flipIndex]!;
+    if (ind) ind.textContent = `${flipIndex + 1} / ${flipPages.length}`;
+  }
+
+  document.addEventListener('click', async (e) => {
+    const target = e.target as HTMLElement;
+    const addBtn = target.closest<HTMLButtonElement>('[data-add-dossier]');
+    if (addBtn) {
+      e.preventDefault();
+      e.stopPropagation();
+      const id = addBtn.dataset.addDossier!;
+      const curr = getSavedIds();
+      saveIds(curr.includes(id) ? curr.filter((x) => x !== id) : [...curr, id]);
+      return;
+    }
+
+    const singlePdfBtn = target.closest<HTMLButtonElement>('[data-single-pdf]');
+    if (singlePdfBtn) {
+      e.preventDefault();
+      e.stopPropagation();
+      const id = singlePdfBtn.dataset.singlePdf!;
+      const found = catalog.find((c) => c.id === id);
+      if (found) {
+        const orig = singlePdfBtn.textContent;
+        singlePdfBtn.textContent = '…';
+        singlePdfBtn.disabled = true;
+        try {
+          await generateTechnicalDossierPdf([found], lang);
+        } finally {
+          singlePdfBtn.textContent = orig;
+          singlePdfBtn.disabled = false;
+        }
+      }
+    }
+  });
+
+  document.getElementById('open-dossier-drawer')?.addEventListener('click', () => {
+    const m = document.getElementById('dossier-modal');
+    m?.classList.remove('hidden');
+    m?.classList.add('flex');
+  });
+
+  const closeDrawer = () => {
+    const m = document.getElementById('dossier-modal');
+    m?.classList.add('hidden');
+    m?.classList.remove('flex');
+  };
+  document.getElementById('close-dossier-drawer')?.addEventListener('click', closeDrawer);
+  document.getElementById('dossier-modal')?.addEventListener('click', (e) => {
+    if (e.target === e.currentTarget) closeDrawer();
+  });
+
+  document.getElementById('clear-dossier-btn')?.addEventListener('click', () => saveIds([]));
+
+  document.getElementById('download-dossier-pdf-btn')?.addEventListener('click', async () => {
+    const selected = getSelected();
+    if (!selected.length) return;
+    const btn = document.getElementById('download-dossier-pdf-btn') as HTMLButtonElement | null;
+    if (btn) {
+      btn.textContent = labels.generatingLabel;
+      btn.disabled = true;
+    }
+    try {
+      await generateTechnicalDossierPdf(selected, lang);
+    } finally {
+      if (btn) {
+        btn.textContent = labels.downloadLabel;
+        btn.disabled = false;
+      }
+    }
+  });
+
+  document.getElementById('open-flipbook-preview-btn')?.addEventListener('click', () => {
+    const selected = getSelected();
+    if (!selected.length) return;
+    flipPages = buildFlipPages(selected);
+    flipIndex = 0;
+    renderFlip();
+    const fm = document.getElementById('flipbook-modal');
+    fm?.classList.remove('hidden');
+    fm?.classList.add('flex');
+  });
+
+  document.getElementById('close-flipbook-btn')?.addEventListener('click', () => {
+    const fm = document.getElementById('flipbook-modal');
+    fm?.classList.add('hidden');
+    fm?.classList.remove('flex');
+  });
+
+  document.getElementById('flip-prev-btn')?.addEventListener('click', () => {
+    if (flipIndex > 0) {
+      flipIndex--;
+      renderFlip();
+    }
+  });
+  document.getElementById('flip-next-btn')?.addEventListener('click', () => {
+    if (flipIndex < flipPages.length - 1) {
+      flipIndex++;
+      renderFlip();
+    }
+  });
+
+  syncDossierUI();
+</script>

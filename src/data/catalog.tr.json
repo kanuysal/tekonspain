@@ -1,0 +1,5955 @@
+[
+  {
+    "id": "tekon-tt61",
+    "code": "TT61",
+    "slug": "tt61-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 10,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p010_img05_97.png",
+      "/catalog/products/p009_img04_185.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT61 Endüstriyel Sensör / Cihaz",
+        "summary": "TT61 Kafalı termokuplların içinde ikinci bir koruyucu olarak kullanılmak üzere istenen boylarda inset şeklinde üretilmektedir. Genellikle seramik klemensli ve koruyucusu seramik veya farklı paslanmaz çeliklerden üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt81",
+    "code": "TT81",
+    "slug": "tt81-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 10,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p010_img05_97.png",
+      "/catalog/products/p009_img04_185.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT81 Endüstriyel Sensör / Cihaz",
+        "summary": "TT81 Metal koruyucu çaplarına göre farklı kafa kullanılır(A Tipi,B Tipi,C Tipi vb.). Standa olarak rekorsuz, flanşsız ve insetsiz tiptir. Rekor, flanş veya inset istendiğinde siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt82",
+    "code": "TT82",
+    "slug": "tt82-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 10,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p010_img03_93.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT82 Endüstriyel Sensör / Cihaz",
+        "summary": "TT82 Paslanmaz koruyuculu,standa ½\" (yarım parmak) rekorlu olarak üretilmektedir. Rekor kafanın hemen altına monte edilmiştir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt83",
+    "code": "TT83",
+    "slug": "tt83-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 11,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p011_img01_104.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT83 Endüstriyel Sensör / Cihaz",
+        "summary": "TT83 Paslanmaz koruyuculu, standa ½” rekorlu olarak üretilmektedir. Kafa-rekor arası 120 mm'dir. Kafanın bağlantıdan uzak kalması gereken prosesler için seçilir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir. Kafa rekor arası standa 120mm, farklı ölçü isteniyorsa siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt84",
+    "code": "TT84",
+    "slug": "tt84-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 11,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p008_img02_180.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT84 Endüstriyel Sensör / Cihaz",
+        "summary": "TT84 Paslanmaz koruyuculu, standa ½” rekorlu olarak üretilmektedir. Kafa-rekor arası 145 mm'dir. Kafanın bağlantıdan uzak kalması gereken prosesler için seçilir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir. Kafa rekor arası standa 145mm, farklı ölçü isteniyorsa siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt85",
+    "code": "TT85",
+    "slug": "tt85-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 12,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p012_img07_122.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT85 Endüstriyel Sensör / Cihaz",
+        "summary": "TT85 Seramik koruyuculudur. Yüksek sıcaklıklarda kullanılan KER- 610 ve KER-799 seramik koruyuculu tüpler metal bir tutucu boru ile kafaya bağlıdır. Gerektiğinde flanş veya rekor ile monte edilebilir. Resimde görüldüğü gibi termokuplun dalma boyu kafanın altından başlar."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt86",
+    "code": "TT86",
+    "slug": "tt86-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 12,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p009_img01_183.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT86 Endüstriyel Sensör / Cihaz",
+        "summary": "TT86 Genellikle hava o amlarının ölçümünde duvara montajlanarak kullanılmaktadır. 64x68 plastik kutulu olup istenildiğinde çevirici eklenerek analog çıkış alınabilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt91",
+    "code": "TT91",
+    "slug": "tt91-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 13,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p013_img02_135.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT91 Endüstriyel Sensör / Cihaz",
+        "summary": "TT91 Dirseksiz bir şekilde 90° bükümlü olarak üretilmektedir. Prosesin yapısına göre metal koruyuculu kılıflar kullanılarak üretilmektedir. Genel olarak Tuz banyoları ve metal eriyik proseslerinde kullanılır."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt92",
+    "code": "TT92",
+    "slug": "tt92-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 13,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p013_img03_137.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT92 Endüstriyel Sensör / Cihaz",
+        "summary": "TT92 Prosesin yapısına göre standa L şeklinde köşeden dirsekli, metal koruyuculu olarak üretilmektedir. (Özel olarak rekorlu, flanşlı şekilde talep olduğunda firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt93",
+    "code": "TT93",
+    "slug": "tt93-headed-thermocouples",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 13,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p013_img03_137.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT93 Endüstriyel Sensör / Cihaz",
+        "summary": "TT93 L tipi termokupllarda uygulamanın cinsine göre Sİ-Cr veya sialon gibi seramik koruyucu kılıflar kullanılacak ise bu şekilde bir ürün tercih edilmelidir. Montaj esnasında Si-Cr veya sialon koruyucu kılıf metal bir parçaya bağlanır. Yalnız metal parçanın eriyik yüzeye temas etmemesi gerekir.Sıcaklığın yüksekliği ve o amda olan gazlar o metal yüzeyi aşındırmaktadır."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p014-01",
+    "code": "CUSTOM-P014-01",
+    "slug": "2x-k-tipi-kademeli-ozel-rekorlu-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 14,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p009_img01_183.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "2X K Ti̇pi̇ Kademeli̇ Özel Rekorlu Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 2x k ti̇pi̇ kademeli̇ özel rekorlu termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p014-02",
+    "code": "CUSTOM-P014-02",
+    "slug": "ucu-konik-centikli-j-tipi-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 14,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p009_img01_183.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Ucu Koni̇k Çenti̇kli̇ J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen ucu koni̇k çenti̇kli̇ j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p014-03",
+    "code": "CUSTOM-P014-03",
+    "slug": "ozel-union-rekorlu-k-tipi-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 14,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p014_img03_198.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Union Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel union rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p014-04",
+    "code": "CUSTOM-P014-04",
+    "slug": "ozel-kademeli-npt-rekorlu-exproof-kafali-j-tipi-termokupl-mo",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 14,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p014_img04_197.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Kademeli̇ Npt Rekorlu Exproof Kafali J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel kademeli̇ npt rekorlu exproof kafali j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p015-01",
+    "code": "CUSTOM-P015-01",
+    "slug": "thermowelli-k-tipi-mi-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 15,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p009_img01_183.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Thermowelli̇ K Ti̇pi̇ Mi Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen thermowelli̇ k ti̇pi̇ mi termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p015-02",
+    "code": "CUSTOM-P015-02",
+    "slug": "buhar-welli-k-tipi-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 15,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p014_img03_198.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Buhar Welli̇ K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen buhar welli̇ k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p015-03",
+    "code": "CUSTOM-P015-03",
+    "slug": "s-tipi-rekorlu-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 15,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p014_img04_197.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "S Ti̇pi̇ Rekorlu Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen s ti̇pi̇ rekorlu termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p015-04",
+    "code": "CUSTOM-P015-04",
+    "slug": "k-tipi-sialon-kilifli-termokupl-modeli",
+    "category": "headed-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "sourcePage": 15,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p015_img04_159.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "K Ti̇pi̇ Si̇alon Kilifli Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen k ti̇pi̇ si̇alon kilifli termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt21",
+    "code": "TT21",
+    "slug": "tt21-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 26,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p026_img03_4919.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT21 Endüstriyel Sensör / Cihaz",
+        "summary": "TT21 Termokupl eleman kablosunun iki ucu kaynaklanarak elde edilen basit bir sıcaklık sensörüdür. Özellikle yüzey ölçümleri ve kalibrasyon işlerinde kullanılmak üzere üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt22",
+    "code": "TT22",
+    "slug": "tt22-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 26,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p026_img04_4920.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT22 Endüstriyel Sensör / Cihaz",
+        "summary": "TT22 Termokupl eleman kablosunun iki ucu kaynaklanıp ardından metal plakaya kaynaklanmasıyla yapılan, özellikle yüzey ölçümlerinde kullanılmak üzere üretilmektedir. Siparişte plaka ölçüleri beli ilmelidir. Metal veya bakır plakaya kaynaklanır. L D"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt23",
+    "code": "TT23",
+    "slug": "tt23-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 26,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p026_img03_4919.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT23 Endüstriyel Sensör / Cihaz",
+        "summary": "TT23 İstenilen kablo boyunda, rekorsuz ve farklı çaplarda düz bir prob şeklinde üretilmektedir. Ayrıca istenildiğinde kabloya yay, şirink veya makaron geçirilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt24",
+    "code": "TT24",
+    "slug": "tt24-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 27,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p027_img05_4883.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT24 Endüstriyel Sensör / Cihaz",
+        "summary": "TT24 Mineral izoleli termokupl teli istenilen boyda kesilerek bir ucu kaynatılır diğer ucunda ise (+) ve (-) telleri açılarak bırakılır."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt25",
+    "code": "TT25",
+    "slug": "tt25-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 27,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p027_img03_4877.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT25 Endüstriyel Sensör / Cihaz",
+        "summary": "TT25 Mineral izoleli termokupl telinin ucuna standa\u001b veya minyatür erkek soket takılarak üretilmektedir. Soketin iletken parçaları termokuplun eleman teli cinsindendir. Soketin dişi ve erkek parçaları (+) ve (-) uçlarının ters takılmasını önleyecek şekilde yapılmıştır. (Özel soket takılması isteniyorsa firmamızla görüşebilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt27",
+    "code": "TT27",
+    "slug": "tt27-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 27,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p027_img04_4878.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT27 Endüstriyel Sensör / Cihaz",
+        "summary": "TT27 Sabit kablolu ve po\u001batif olarak üretilmektedir. Standa\u001b ve özel olarak istenilen çaplarda ve boylarda paslanmaz dış koruyuculu olarak üretilir. Boy uzunluğu seçilirken tutucu kısmının sıcaklıktan etkilenmemesine dikkat edilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt28",
+    "code": "TT28",
+    "slug": "tt28-portable-thermocouples",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 27,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p027_img04_4878.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT28 Endüstriyel Sensör / Cihaz",
+        "summary": "TT28 Elle tutulabilir, sabit kablolu po\u001batif bir termokupl modelidir. Standa olarak 4, 5, 6 ve 8mm çaplarda, değişik boylarda, paslanmaz prob istenildiğinde kabloya soket de eklenilerek üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p028-01",
+    "code": "CUSTOM-P028-01",
+    "slug": "ozel-kademeli-sivri-uclu-j-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 28,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p025_img09_4796.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Kademeli̇ Si̇vri̇ Uçlu J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel kademeli̇ si̇vri̇ uçlu j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p028-02",
+    "code": "CUSTOM-P028-02",
+    "slug": "ozel-yarim-bukumlu-plakali-j-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 28,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p028_img02_4858.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Yarim Bükümlü Plakali J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel yarim bükümlü plakali j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p028-03",
+    "code": "CUSTOM-P028-03",
+    "slug": "paslanmaz-sapli-j-tipi-mi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 28,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p028_img03_4859.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Paslanmaz Sapli J Ti̇pi̇ Mi Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen paslanmaz sapli j ti̇pi̇ mi termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p029-01",
+    "code": "CUSTOM-P029-01",
+    "slug": "termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 29,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p025_img09_4796.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p029-02",
+    "code": "CUSTOM-P029-02",
+    "slug": "mi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 29,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p029_img02_4841.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Mi Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen mi termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p029-03",
+    "code": "CUSTOM-P029-03",
+    "slug": "ucu-plakali-j-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 29,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p029_img03_4842.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Ucu Plakali J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen ucu plakali j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p030-01",
+    "code": "CUSTOM-P030-01",
+    "slug": "hava-delikli-k-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 30,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p025_img09_4796.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Hava Deli̇kli̇ K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen hava deli̇kli̇ k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p030-02",
+    "code": "CUSTOM-P030-02",
+    "slug": "kilitleme-aparatli-k-tipi-mi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 30,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p030_img02_4824.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Ki̇li̇tleme Aparatli K Ti̇pi̇ Mi Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen ki̇li̇tleme aparatli k ti̇pi̇ mi termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p030-03",
+    "code": "CUSTOM-P030-03",
+    "slug": "l-bukumlu-faturali-k-tipi-mi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 30,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p030_img03_4825.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "L Bükümlü Faturali K Ti̇pi̇ Mi Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen l bükümlü faturali k ti̇pi̇ mi termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p031-01",
+    "code": "CUSTOM-P031-01",
+    "slug": "k-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 31,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p025_img09_4796.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p031-02",
+    "code": "CUSTOM-P031-02",
+    "slug": "k-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 31,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p031_img02_4797.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p031-03",
+    "code": "CUSTOM-P031-03",
+    "slug": "k-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 31,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p031_img03_4798.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p031-04",
+    "code": "CUSTOM-P031-04",
+    "slug": "t-tipi-termokupl-modeli",
+    "category": "portable-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "sourcePage": 31,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p031_img04_4799.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "T Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen t ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt29",
+    "code": "TT29",
+    "slug": "tt29-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 34,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p034_img04_1981.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT29 Endüstriyel Sensör / Cihaz",
+        "summary": "TT29 Özel olarak eriyik potaları için tasarlanmış sabit kablolu, yaylı ve montajlanma kısmında kelebek klipsi bulunan termokupl modelidir. Talebe göre farklı montajlanacak şekilde üretilebilir. (Eriyik Melt Probu)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt43d",
+    "code": "TT43D",
+    "slug": "tt43d-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 34,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p034_img02_1978.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT43D Endüstriyel Sensör / Cihaz",
+        "summary": "TT43D Standa olarak sabit kablolu ve ½\" rekorlu olarak üretilmektedir. Rekor sıcaklığı 100°C'yi geçmemelidir. Kablo boyu siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt44",
+    "code": "TT44",
+    "slug": "tt44-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 35,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p035_img03_1965.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT44 Endüstriyel Sensör / Cihaz",
+        "summary": "TT44 Sabit kablolu, hareketli dişi rekorlu ve faturalıdır. Rekor standa olarak ½\" dir. (EKMEKÇİ TERMOKUPL)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt45",
+    "code": "TT45",
+    "slug": "tt45-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 35,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p035_img02_1964.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT45 Endüstriyel Sensör / Cihaz",
+        "summary": "TT45 Egzoz sıcaklık ölçümlerinde tercih edilen termokupllardır. Kablo çıkışı 90° açılıdır, Prosese ayarlanabilen rekor ile bağlanır."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt46",
+    "code": "TT46",
+    "slug": "tt46-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 36,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p036_img03_1945.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT46 Endüstriyel Sensör / Cihaz",
+        "summary": "TT46 Sabit kablolu mıknatıslı termokupllar, metal yüzeylere kolay ve güvenli şekilde tutunarak sıcaklık ölçümü yapılmasını sağlayan özel bir termokupl çeşididir. Ucunda yer alan güçlü mıknatıs sayesinde özellikle düz ve manyetik özellikli yüzeylerde hızlı ve doğru ölçüm sağlar."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt60",
+    "code": "TT60",
+    "slug": "tt60-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 36,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p036_img02_1944.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT60 Endüstriyel Sensör / Cihaz",
+        "summary": "TT60 Sabit kablolu maşa ağızlı termokupllardır. Özel tasarımı sayesinde pense formunda açılır kapanır, yüzeye güvenli ve sıcaklığı algılayabilecek şekilde tu\u001burulmuş olur."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt62",
+    "code": "TT62",
+    "slug": "tt62-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 37,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p037_img03_1933.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT62 Endüstriyel Sensör / Cihaz",
+        "summary": "TT62 Dirsekli ve sabit kablolu bir termokupldur. Montaj zorluğu olan proseslerde tercih edilir. Standa üretimde D=6mm'dir. Diğer ölçüler ve kablo boyu siparişte beli ilmelidir. (KELEBEK KLİPSLİ)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt64",
+    "code": "TT64",
+    "slug": "tt64-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 37,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p037_img02_1932.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT64 Endüstriyel Sensör / Cihaz",
+        "summary": "TT64 Sabit kablolu ve kelepçeli bir termokupldur. Özellikle boru yüzey sıcaklık ölçümlerinde kullanılır. Siparişte beli ilen boru çapına uygun olarak imal edilir. Boruya kelepçe yardımı ile sıkılır."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt30",
+    "code": "TT30",
+    "slug": "tt30-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 38,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p038_img03_1917.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT30 Endüstriyel Sensör / Cihaz",
+        "summary": "TT30 Billet termokupl, özellikle metal işleme ve ısıl işlem endüstrilerinde kullanılan, yüksek sıcaklıklarda hassas sıcaklık ölçümü yapılmasına olanak sağlayan özel bir termokupl türüdür. Adını, sıcaklığı ölçülen yarı mamul metal parçalardan biri olan \"billet\" (kütük) teriminden alır. Bu termokupllar genellikle çelik, alüminyum, bakır gibi malzemelerin dövme, haddeleme, ekstrüzyon veya ısıl işlem proseslerinde kullan"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt28m",
+    "code": "TT28M",
+    "slug": "tt28m-threaded-thermocouples",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 38,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p038_img02_1916.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT28M Endüstriyel Sensör / Cihaz",
+        "summary": "TT28M Marshall problu termokupllar daldırma tip olarak eriyik haldeki potalarda pirinç, alüminyum, bakır ve diğer demir dışı metaller için hızlı, hassas ve uzun ömürlü ölçümler için tercih edilen sıcaklık sensörleridir. Standa olarak prob çapı 16mm olarak istenilen boylarda üretilmektedir. Farklı çap ve boy için firmamızla görüşebilirsiniz. (MARSHAL PROBU)"
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p039-01",
+    "code": "CUSTOM-P039-01",
+    "slug": "ozel-eriyik-j-tipi-termokupl-modeli",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 39,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p037_img04_1898.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Eri̇yi̇k J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel eri̇yi̇k j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p039-02",
+    "code": "CUSTOM-P039-02",
+    "slug": "ucu-top-kaynak-k-tipi-termokupl-modeli",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 39,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p039_img02_1899.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Ucu Top Kaynak K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen ucu top kaynak k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p039-03",
+    "code": "CUSTOM-P039-03",
+    "slug": "faturali-rekorlu-k-tipi-termokupl-modeli",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 39,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p039_img03_1900.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Faturali Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen faturali rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p039-04",
+    "code": "CUSTOM-P039-04",
+    "slug": "ozel-kelebek-klipsli-yay-baskili-rekorlu-j-tipi-termokupl-mo",
+    "category": "threaded-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "sourcePage": 39,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p039_img04_1882.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Kelebek Kli̇psli̇ Yay Baskili Rekorlu J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel kelebek kli̇psli̇ yay baskili rekorlu j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt70",
+    "code": "TT70",
+    "slug": "tt70-socket-m12-thermocouples",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 42,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p042_img03_1810.png",
+      "/catalog/products/p041_img03_1811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT70 Endüstriyel Sensör / Cihaz",
+        "summary": "TT70 Rekorlu veya rekorsuz olarak yapılabilir, DIN 43650 soket başlığına takılmaktadır. Tüp içerisinde transmi er olup, 4-20mA analog çıkış veren sıcaklık transmi eridir. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o amlarda özellikle tercih edilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt80",
+    "code": "TT80",
+    "slug": "tt80-socket-m12-thermocouples",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 42,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p042_img02_1809.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT80 Endüstriyel Sensör / Cihaz",
+        "summary": "TT80 Rekorlu veya rekorsuz olarak yapılabilir, DIN 43650 soket başlığına takılmaktadır. İstenilen çapta ve boyda yapılabilir. Sterilize olan hijyenik o amlarda özellikle tercih edilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tt80p",
+    "code": "TT80P",
+    "slug": "tt80p-socket-m12-thermocouples",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 43,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p043_img03_1797.png",
+      "/catalog/products/p043_img04_1786.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT80P Endüstriyel Sensör / Cihaz",
+        "summary": "TT80P Rekorlu veya rekorsuz olarak yapılabilir, M12X1 dö\u001a pinli sabit soket ile prosese montajını yapabilirsiniz. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o amlarda özellikle tercih edilir. (Özel olarak farklı rekor ve ölçüler istenildiğinde firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt90p",
+    "code": "TT90P",
+    "slug": "tt90p-socket-m12-thermocouples",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 43,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p043_img02_1796.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT90P Endüstriyel Sensör / Cihaz",
+        "summary": "TT90P Rekorlu veya rekorsuz olarak yapılabilir, M12X1 dö\u001a pinli ayarlanabilir soket ile prosese montajını yapabilirsiniz. Tüp içerisinde transmi er olup, 4-20mA analog çıkış veren sıcaklık transmi eridir. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o amlarda özellikle tercih edilir. (Özel olarak farklı rekor ve ölçüler istenildiğinde firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p044-01",
+    "code": "CUSTOM-P044-01",
+    "slug": "43650-soketli-disi-rekorlu-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 44,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p041_img04_1736.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Di̇şi̇ Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ di̇şi̇ rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p044-02",
+    "code": "CUSTOM-P044-02",
+    "slug": "43650-soketli-faturali-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 44,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p044_img02_1784.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Faturali K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ faturali k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p044-03",
+    "code": "CUSTOM-P044-03",
+    "slug": "43650-soketli-rekorlu-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 44,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p044_img03_1785.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p045-01",
+    "code": "CUSTOM-P045-01",
+    "slug": "m12-4-pinli-j-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 45,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p041_img04_1736.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p045-02",
+    "code": "CUSTOM-P045-02",
+    "slug": "m12-4-pinli-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 45,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p045_img02_1772.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p046-01",
+    "code": "CUSTOM-P046-01",
+    "slug": "m12-4-pinli-kademeli-transmitterli-j-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 46,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p041_img04_1736.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Kademeli̇ Transmi̇tterli̇ J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ kademeli̇ transmi̇tterli̇ j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p046-02",
+    "code": "CUSTOM-P046-02",
+    "slug": "m12-4-pinli-ozel-faturali-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 46,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p046_img02_1754.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Özel Faturali K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ özel faturali k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p046-03",
+    "code": "CUSTOM-P046-03",
+    "slug": "m12-4-pinli-ozel-rekorlu-j-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 46,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p046_img03_1755.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Özel Rekorlu J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ özel rekorlu j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p047-01",
+    "code": "CUSTOM-P047-01",
+    "slug": "m12-4-pinli-ozel-rekorlu-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 47,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p041_img04_1736.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Özel Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ özel rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p047-02",
+    "code": "CUSTOM-P047-02",
+    "slug": "m12-4-pinli-rekorlu-k-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 47,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p047_img02_1737.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Rekorlu K Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ rekorlu k ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p047-03",
+    "code": "CUSTOM-P047-03",
+    "slug": "m12-4-pinli-transmitterli-j-tipi-termokupl-modeli",
+    "category": "socket-m12-thermocouples",
+    "group": "thermocouples",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "sourcePage": 47,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p047_img03_1738.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Transmi̇tterli̇ J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ transmi̇tterli̇ j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr61",
+    "code": "TR61",
+    "slug": "tr61-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 58,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p058_img04_1489.png",
+      "/catalog/products/p058_img05_1490.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR61 Endüstriyel Sensör / Cihaz",
+        "summary": "D TR61 L Kafalı rezistans termometrelerin içinde ikinci bir koruyucu olarak kullanılmak üzere istenen boylarda inset şeklinde üretilmektedir. Genellikle seramik klemensli ve koruyucusu seramik veya farklı paslanmaz çeliklerden üretilmektedir. L D"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr81",
+    "code": "TR81",
+    "slug": "tr81-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 58,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p058_img05_1490.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR81 Endüstriyel Sensör / Cihaz",
+        "summary": "TR81 Metal koruyucu çaplarına göre farklı kafa kullanılır. (A Tipi,B Tipi,C Tipi vb.). Standa olarak rekorsuz, flanşsız ve insetsiz tiptir. Rekor, flanş veya inset istendiğinde siparişte beli ilmelidir. R D L"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr82",
+    "code": "TR82",
+    "slug": "tr82-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 58,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p058_img03_1488.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR82 Endüstriyel Sensör / Cihaz",
+        "summary": "L TR82 Paslanmaz koruyuculu, standa ½\" (yarım parmak) rekorlu olarak üretilmektedir. Rekor kafanın hemen altına monte edilmiştir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr83",
+    "code": "TR83",
+    "slug": "tr83-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 59,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p059_img06_1475.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR83 Endüstriyel Sensör / Cihaz",
+        "summary": "D TR83 L1 L2 Paslanmaz koruyuculu, standa ½” rekorlu olarak üretilmektedir. Kafa-rekor arası 120 mm'dir. Kafanın bağlantıdan uzak kalması gereken prosesler için seçilir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir. Kafa rekor arası standa 120mm, farklı ölçü isteniyorsa siparişte beli ilmelidir. R D"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr84",
+    "code": "TR84",
+    "slug": "tr84-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 59,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p059_img06_1475.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR84 Endüstriyel Sensör / Cihaz",
+        "summary": "D L1 L2 TR84 Paslanmaz koruyuculu, standa ½” rekorlu olarak üretilmektedir. Kafa-rekor arası 145 mm'dir. Kafanın bağlantıdan uzak kalması gereken prosesler için seçilir. Flanş, inset ve farklı rekor isteniyorsa siparişte beli ilmelidir. Kafa rekor arası standa 145mm, farklı ölçü isteniyorsa siparişte beli ilmelidir. L 64 D"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr86",
+    "code": "TR86",
+    "slug": "tr86-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 59,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR86 Endüstriyel Sensör / Cihaz",
+        "summary": "D TR86 Genellikle hava o amlarının ölçümünde duvara montajlanarak kullanılmaktadır. 64x68 68 plastik kutulu olup istenildiğinde çevirici eklenerek analog çıkış alınabilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr91",
+    "code": "TR91",
+    "slug": "tr91-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 60,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p060_img04_1462.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR91 Endüstriyel Sensör / Cihaz",
+        "summary": "TR91 Dirseksiz bir şekilde 90° bükümlü olarak üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr92",
+    "code": "TR92",
+    "slug": "tr92-headed-rtd-pt100",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 60,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR92 Endüstriyel Sensör / Cihaz",
+        "summary": "TR92 Prosesin yapısına göre standa L şeklinde köşeden dirsekli, metal koruyuculu olarak üretilmektedir. (Özel olarak rekorlu, flanşlı şekilde talep olduğunda firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p061-01",
+    "code": "CUSTOM-P061-01",
+    "slug": "ucu-acik-ve-hava-delikli-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 61,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p061_img01_1448.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Ucu Açik Ve Hava Deli̇kli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen ucu açik ve hava deli̇kli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p061-02",
+    "code": "CUSTOM-P061-02",
+    "slug": "kelepceli-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 61,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kelepçeli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kelepçeli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p061-03",
+    "code": "CUSTOM-P061-03",
+    "slug": "ozel-plakali-soketli-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 61,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Plakali Soketli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel plakali soketli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p062-01",
+    "code": "CUSTOM-P062-01",
+    "slug": "c-kafa-ucu-kademeli-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 62,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "C Kafa Ucu Kademeli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen c kafa ucu kademeli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p062-02",
+    "code": "CUSTOM-P062-02",
+    "slug": "kangal-mi-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 62,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kangal Mi Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kangal mi pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p062-03",
+    "code": "CUSTOM-P062-03",
+    "slug": "c-tipi-kafa-teflon-hortumlu-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 62,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p062_img03_1422.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "C Ti̇pi̇ Kafa Teflon Hortumlu Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen c ti̇pi̇ kafa teflon hortumlu pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p063-01",
+    "code": "CUSTOM-P063-01",
+    "slug": "bakalit-kafali-teflon-hortumlu-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 63,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Bakali̇t Kafali Teflon Hortumlu Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen bakali̇t kafali teflon hortumlu pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p063-02",
+    "code": "CUSTOM-P063-02",
+    "slug": "gemici-pt-100-modelleri",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 63,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p057_img01_1401.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Gemi̇ci̇ Pt-100 Modelleri̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen gemi̇ci̇ pt-100 modelleri̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p063-03",
+    "code": "CUSTOM-P063-03",
+    "slug": "disi-rekorlu-faturali-mi-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 63,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p063_img03_1402.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Di̇şi̇ Rekorlu Faturali Mi Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen di̇şi̇ rekorlu faturali mi pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p063-04",
+    "code": "CUSTOM-P063-04",
+    "slug": "buharwelli-pt-100-modeli",
+    "category": "headed-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "sourcePage": 63,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p063_img04_1403.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Buharwelli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen buharwelli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr20",
+    "code": "TR20",
+    "slug": "tr20-portable-rtd-pt100",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 74,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p074_img03_1088.png",
+      "/catalog/products/p074_img05_1090.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR20 Endüstriyel Sensör / Cihaz",
+        "summary": "TR20 Çıplak (açık) halde sensörün kablonun ucundan çıkarak ölçüm yaptığı bir üründür. Özellikle yüzey sıcaklığı ölçümleri ve kalibrasyon işlerinde kullanılmak üzere üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr22",
+    "code": "TR22",
+    "slug": "tr22-portable-rtd-pt100",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 74,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p074_img03_1088.png",
+      "/catalog/products/p074_img04_1089.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR22 Endüstriyel Sensör / Cihaz",
+        "summary": "TR22 Rezistans termometre elemanının metal plakaya kaynaklanmasıyla yapılan, özellikle yüzey ölçümlerinde kullanılmak üzere üretilmektedir. Siparişte plaka ölçüleri beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr23",
+    "code": "TR23",
+    "slug": "tr23-portable-rtd-pt100",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 74,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p074_img03_1088.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR23 Endüstriyel Sensör / Cihaz",
+        "summary": "TR23 İstenilen kablo boyunda, rekorsuz ve farklı çaplarda düz bir prob şeklinde üretilmektedir. Standa olarak iki telli olarak üretilip talep doğrultusunda üç veya dö telli olarak üretilmektedir. Ayrıca istenildiğinde kabloya yay, şirink veya makaron geçirilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr27",
+    "code": "TR27",
+    "slug": "tr27-portable-rtd-pt100",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 75,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p075_img04_1072.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR27 Endüstriyel Sensör / Cihaz",
+        "summary": "TR27 Sabit kablolu ve po\u001batif olarak üretilmektedir. Standa\u001b ve özel olarak istenilen çaplarda ve boylarda paslanmaz dış koruyuculu olarak üretilir. Boy uzunluğu seçilirken tutucu kısmının sıcaklıktan etkilenmemesine dikkat edilmelidir. L D"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr28",
+    "code": "TR28",
+    "slug": "tr28-portable-rtd-pt100",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 75,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR28 Endüstriyel Sensör / Cihaz",
+        "summary": "TR28 Elle tutulabilir, sabit kablolu po\u001batif bir rezistans termometre modelidir. Standa olarak 4, 5, 6 ve 8mm çaplarda, değişik boylarda, paslanmaz koruyuculu, istenildiğinde kabloya soket de eklenilerek üretilmektedir."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p076-01",
+    "code": "CUSTOM-P076-01",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 76,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p076-02",
+    "code": "CUSTOM-P076-02",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 76,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p076-03",
+    "code": "CUSTOM-P076-03",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 76,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p076_img03_1054.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p076-04",
+    "code": "CUSTOM-P076-04",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 76,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p076_img04_1055.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p077-01",
+    "code": "CUSTOM-P077-01",
+    "slug": "ozel-kesim-plaka-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 77,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Kesi̇m Plaka Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel kesi̇m plaka pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p077-02",
+    "code": "CUSTOM-P077-02",
+    "slug": "ozel-kesim-plaka-pt-100-modeli-2",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 77,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Kesi̇m Plaka Pt-100 Modeli̇-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel kesi̇m plaka pt-100 modeli̇-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p077-03",
+    "code": "CUSTOM-P077-03",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 77,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p077_img03_1038.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p077-04",
+    "code": "CUSTOM-P077-04",
+    "slug": "modeli-3",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 77,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p077_img04_1039.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Modeli̇-3",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen modeli̇-3 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p078-01",
+    "code": "CUSTOM-P078-01",
+    "slug": "ozel-yay-baskili-faturali-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 78,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Yay Baskili Faturali Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel yay baskili faturali pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p078-02",
+    "code": "CUSTOM-P078-02",
+    "slug": "ozel-faturali-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 78,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Faturali Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel faturali pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p078-03",
+    "code": "CUSTOM-P078-03",
+    "slug": "ozel-rekorlu-yay-baskili-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 78,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p078_img03_1017.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Rekorlu Yay Baskili Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel rekorlu yay baskili pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p079-01",
+    "code": "CUSTOM-P079-01",
+    "slug": "ozel-igne-uclu-mi-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 79,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel İğne Uçlu Mi Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel i̇ğne uçlu mi pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p079-02",
+    "code": "CUSTOM-P079-02",
+    "slug": "pt100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 79,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p073_img08_996.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p079-03",
+    "code": "CUSTOM-P079-03",
+    "slug": "ozel-plastik-sapli-mi-pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 79,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p079_img03_997.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Plasti̇k Sapli Mi Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel plasti̇k sapli mi pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p079-04",
+    "code": "CUSTOM-P079-04",
+    "slug": "pt-100-modeli",
+    "category": "portable-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "sourcePage": 79,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p079_img04_998.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr43d",
+    "code": "TR43D",
+    "slug": "tr43d-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 82,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p082_img04_906.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR43D Endüstriyel Sensör / Cihaz",
+        "summary": "TR43D Standa olarak sabit kablolu ve ½\" rekorlu olarak üretilmektedir. Rekor sıcaklığı 100°C'yi geçmemelidir. Kablo boyu siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr44",
+    "code": "TR44",
+    "slug": "tr44-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 82,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR44 Endüstriyel Sensör / Cihaz",
+        "summary": "TR44 Sabit kablolu, hareketli dişi rekorlu ve faturalıdır. Rekor standa olarak ½\" dir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr45",
+    "code": "TR45",
+    "slug": "tr45-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 83,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p083_img05_892.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR45 Endüstriyel Sensör / Cihaz",
+        "summary": "TR45 Egzoz sıcaklık ölçümlerinde tercih edilen rezistans termometrelerdir. Kablo çıkışı 90° açılıdır, prosese ayarlanabilen rekor ile bağlanır."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr46",
+    "code": "TR46",
+    "slug": "tr46-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 83,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR46 Endüstriyel Sensör / Cihaz",
+        "summary": "TR46 Sabit kablolu mıknatıslı rezistans termometreler, metal yüzeylere kolay ve güvenli şekilde tutunarak sıcaklık ölçümü yapılmasını sağlayan özel bir termokupl çeşididir. Ucunda yer alan güçlü mıknatıs sayesinde özellikle düz ve manyetik özellikli yüzeylerde hızlı ve doğru ölçüm sağlar."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr60",
+    "code": "TR60",
+    "slug": "tr60-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 84,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p084_img04_861.png",
+      "/catalog/products/p084_img06_863.png",
+      "/catalog/products/p084_img07_864.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR60 Endüstriyel Sensör / Cihaz",
+        "summary": "TR60 Sabit kablolu maşa ağızlı rezistans termometreler. Özel tasarımı sayesinde pense formunda açılır kapanır, yüzeye güvenli ve sıcaklığı algılayabilecek şekilde tu\u001burulmuş olur."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr62",
+    "code": "TR62",
+    "slug": "tr62-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 84,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p084_img08_865.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR62 Endüstriyel Sensör / Cihaz",
+        "summary": "TR62 Dirsekli ve sabit kablolu bir rezistans termometredir. Montaj zorluğu olan proseslerde tercih edilir. Standa üretimde D=6mm'dir. Diğer ölçüler ve kablo boyu siparişte beli ilmelidir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr64",
+    "code": "TR64",
+    "slug": "tr64-threaded-rtd-pt100",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 84,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR64 Endüstriyel Sensör / Cihaz",
+        "summary": "TR64 Sabit kablolu ve kelepçeli bir rezistans termometredir. Özellikle boru yüzey sıcaklık ölçümlerinde kullanılır. Siparişte beli ilen boru çapına uygun olarak imal edilir. Boruya kelepçe yardımı ile sıkılır."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p085-01",
+    "code": "CUSTOM-P085-01",
+    "slug": "pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 85,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p085-02",
+    "code": "CUSTOM-P085-02",
+    "slug": "ozel-gemici-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 85,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p085_img02_845.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Gemi̇ci̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel gemi̇ci̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p085-03",
+    "code": "CUSTOM-P085-03",
+    "slug": "ozel-fan-yatak-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 85,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p085_img03_846.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Fan Yatak Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel fan yatak pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p085-04",
+    "code": "CUSTOM-P085-04",
+    "slug": "pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 85,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p085_img04_847.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p086-01",
+    "code": "CUSTOM-P086-01",
+    "slug": "kelebek-klipsli-ozel-faturali-pt100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 86,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kelebek Kli̇psli̇ Özel Faturali Pt100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kelebek kli̇psli̇ özel faturali pt100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p086-02",
+    "code": "CUSTOM-P086-02",
+    "slug": "kelebek-klipsli-spiral-kablolu-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 86,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kelebek Kli̇psli̇ Spi̇ral Kablolu Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kelebek kli̇psli̇ spi̇ral kablolu pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p086-03",
+    "code": "CUSTOM-P086-03",
+    "slug": "kelebek-klipsli-ozel-rekorlu-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 86,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kelebek Kli̇psli̇ Özel Rekorlu Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kelebek kli̇psli̇ özel rekorlu pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p086-04",
+    "code": "CUSTOM-P086-04",
+    "slug": "ozel-tepesi-kup-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 86,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p086_img04_829.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Tepesi̇ Küp Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel tepesi̇ küp pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p087-01",
+    "code": "CUSTOM-P087-01",
+    "slug": "kelepceli-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 87,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kelepçeli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kelepçeli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p087-02",
+    "code": "CUSTOM-P087-02",
+    "slug": "pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 87,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p081_img07_811.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p087-03",
+    "code": "CUSTOM-P087-03",
+    "slug": "ozel-volofil-pt-100-modeli",
+    "category": "threaded-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "sourcePage": 87,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p087_img03_812.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Volofi̇l Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel volofi̇l pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr70",
+    "code": "TR70",
+    "slug": "tr70-socket-m12-rtd-pt100",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 90,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p090_img04_716.png",
+      "/catalog/products/p090_img05_717.png",
+      "/catalog/products/p090_img06_718.png",
+      "/catalog/products/p089_img02_719.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR70 Endüstriyel Sensör / Cihaz",
+        "summary": "TR70 Rekorlu veya rekorsuz olarak yapılabilir, DIN 43650 soket başlığına takılmaktadır. Tüp içerisinde transmi er olup, 4-20mA analog çıkış veren sıcaklık transmi eridir. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o\u001bamlarda özellikle tercih edilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr80",
+    "code": "TR80",
+    "slug": "tr80-socket-m12-rtd-pt100",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 90,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p089_img04_627.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR80 Endüstriyel Sensör / Cihaz",
+        "summary": "TR80 Rekorlu veya rekorsuz olarak yapılabilir, DIN 43650 soket başlığına takılmaktadır. İstenilen çapta ve boyda yapılabilir. Sterilize olan hijyenik o\u001bamlarda özellikle tercih edilir."
+      }
+    }
+  },
+  {
+    "id": "tekon-tr80p",
+    "code": "TR80P",
+    "slug": "tr80p-socket-m12-rtd-pt100",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 91,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p091_img04_692.png",
+      "/catalog/products/p091_img05_693.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR80P Endüstriyel Sensör / Cihaz",
+        "summary": "TR80P Rekorlu veya rekorsuz olarak yapılabilir, M12X1 dö\u001b pinli sabit soket ile prosese montajını yapabilirsiniz. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o\u001bamlarda özellikle tercih edilir. (Özel olarak farklı rekor ve ölçüler istenildiğinde firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-tr90p",
+    "code": "TR90P",
+    "slug": "tr90p-socket-m12-rtd-pt100",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 91,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p091_img04_692.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TR90P Endüstriyel Sensör / Cihaz",
+        "summary": "TR90P Rekorlu veya rekorsuz olarak yapılabilir, M12X1 dö\u001b pinli ayarlanabilir soket ile prosese montajını yapabilirsiniz. Tüp içerisinde transmi er olup, 4-20mA analog çıkış veren sıcaklık transmi eridir. İstenilen çapta, boyda yapılabilir. Sterilize olan hijyenik o\u001bamlarda özellikle tercih edilir. (Özel olarak farklı rekor ve ölçüler istenildiğinde firmamıza danışabilirsiniz.)"
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p092-01",
+    "code": "CUSTOM-P092-01",
+    "slug": "43650-soketli-transmitterli-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 92,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p089_img04_627.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Transmi̇tterli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ transmi̇tterli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p092-02",
+    "code": "CUSTOM-P092-02",
+    "slug": "43650-soketli-transmitterli-pt-100-modeli-2",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 92,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p092_img02_675.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Transmi̇tterli̇ Pt-100 Modeli̇-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ transmi̇tterli̇ pt-100 modeli̇-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p092-03",
+    "code": "CUSTOM-P092-03",
+    "slug": "43650-soketli-disi-soketli-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 92,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p092_img03_676.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Di̇şi̇ Soketli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ di̇şi̇ soketli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p093-01",
+    "code": "CUSTOM-P093-01",
+    "slug": "43650-soketli-ozel-rekorlu-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 93,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p089_img04_627.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Özel Rekorlu Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ özel rekorlu pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p093-02",
+    "code": "CUSTOM-P093-02",
+    "slug": "43650-soketli-transmitterli-ozel-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 93,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p093_img02_662.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Transmi̇tterli̇ Özel Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ transmi̇tterli̇ özel pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p094-01",
+    "code": "CUSTOM-P094-01",
+    "slug": "43650-soketli-tri-clampli-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 94,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p089_img04_627.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "43650 Soketli̇ Tri̇-Clampli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen 43650 soketli̇ tri̇-clampli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p094-02",
+    "code": "CUSTOM-P094-02",
+    "slug": "m12-4-pinli-ozel-rekorlu-pt-100-modeli-2",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 94,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p094_img02_648.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Özel Rekorlu Pt-100 Modeli̇-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ özel rekorlu pt-100 modeli̇-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p094-03",
+    "code": "CUSTOM-P094-03",
+    "slug": "m12-4-pinli-ozel-rekorlu-j-tipi-termokupl-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 94,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p094_img03_649.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Özel Rekorlu J Ti̇pi̇ Termokupl Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ özel rekorlu j ti̇pi̇ termokupl modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p095-01",
+    "code": "CUSTOM-P095-01",
+    "slug": "m12-4-pinli-transmitterli-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 95,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p089_img04_627.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Transmi̇tterli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ transmi̇tterli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p095-02",
+    "code": "CUSTOM-P095-02",
+    "slug": "m12-4-pinli-transmitterli-pt-100-modeli-2",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 95,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p095_img02_628.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Transmi̇tterli̇ Pt-100 Modeli̇-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ transmi̇tterli̇ pt-100 modeli̇-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p095-03",
+    "code": "CUSTOM-P095-03",
+    "slug": "m12-4-pinli-pt-100-modeli",
+    "category": "socket-m12-rtd-pt100",
+    "group": "rtd-pt100",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "sourcePage": 95,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p095_img03_629.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p107-01",
+    "code": "CUSTOM-P107-01",
+    "slug": "daha-farkli-soket-modelleri-icin-bizimle-iletisime-gecin",
+    "category": "industrial-sockets",
+    "group": "cables-connectors",
+    "sectors": [
+      "automation",
+      "defense"
+    ],
+    "sourcePage": 107,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p097_img01_4200.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Daha Farklı Soket Modelleri Için Bizimle Iletişime Geçin.",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen daha farklı soket modelleri için bizimle iletişime geçin. çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk01002",
+    "code": "SSK01002",
+    "slug": "ssk01002-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 116,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p115_img05_4667.png",
+      "/catalog/products/p116_img08_4668.png",
+      "/catalog/products/p116_img09_4649.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK01002 Endüstriyel Sensör / Cihaz",
+        "summary": ""
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk01004",
+    "code": "SSK01004",
+    "slug": "ssk01004-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 116,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p115_img05_4667.png",
+      "/catalog/products/p116_img08_4668.png",
+      "/catalog/products/p116_img09_4649.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK01004 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK01002-A TİPİ 2 TERMİNAL SSK01004- A TİPİ 4 TERMİNAL Ø43 Ø43"
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk02002",
+    "code": "SSK02002",
+    "slug": "ssk02002-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 116,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p113_img02_4625.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK02002 Endüstriyel Sensör / Cihaz",
+        "summary": ""
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk02003",
+    "code": "SSK02003",
+    "slug": "ssk02003-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 116,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p113_img02_4625.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK02003 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK02002-B TİPİ 2 TERMİNAL SSK02003-B TİPİ 3 TERMİNAL"
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk02005",
+    "code": "SSK02005",
+    "slug": "ssk02005-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p117_img05_4647.png",
+      "/catalog/products/p117_img06_4648.png",
+      "/catalog/products/p116_img09_4649.png",
+      "/catalog/products/p117_img08_4650.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK02005 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK02003-B TİPİ 4 TERMİNAL SSK02005-B TİPİ 2 TERMİNAL(TC) Ø43 Ø42"
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk02006",
+    "code": "SSK02006",
+    "slug": "ssk02006-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p116_img09_4649.png",
+      "/catalog/products/p117_img08_4650.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK02006 Endüstriyel Sensör / Cihaz",
+        "summary": ""
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk02007",
+    "code": "SSK02007",
+    "slug": "ssk02007-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p116_img09_4649.png",
+      "/catalog/products/p117_img08_4650.png",
+      "/catalog/products/p117_img09_4651.png",
+      "/catalog/products/p117_img10_4652.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK02007 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK02006- B TİPİ 6 TERMİNAL SSK02007-B TİPİ 4 TERMİNAL(TC) Ø2,8 Ø2,8 Ø35 Ø35"
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk03002",
+    "code": "SSK03002",
+    "slug": "ssk03002-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p117_img09_4651.png",
+      "/catalog/products/p117_img10_4652.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK03002 Endüstriyel Sensör / Cihaz",
+        "summary": ""
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk03003",
+    "code": "SSK03003",
+    "slug": "ssk03003-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p117_img09_4651.png",
+      "/catalog/products/p117_img10_4652.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK03003 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK03002-C TİPİ 2 TERMİNAL SSK03003-C TİPİ 3 TERMİNAL Ø35"
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk03004",
+    "code": "SSK03004",
+    "slug": "ssk03004-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p116_img09_4649.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK03004 Endüstriyel Sensör / Cihaz",
+        "summary": ""
+      }
+    }
+  },
+  {
+    "id": "tekon-ssk07003",
+    "code": "SSK07003",
+    "slug": "ssk07003-ceramic-terminal-blocks",
+    "category": "ceramic-terminal-blocks",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "sourcePage": 117,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p117_img08_4650.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "SSK07003 Endüstriyel Sensör / Cihaz",
+        "summary": "SSK03004-C TİPİ 4 TERMİNAL SSK07003- JUMO TİPİ 3 TERMİNAL"
+      }
+    }
+  },
+  {
+    "id": "tekon-ttw1",
+    "code": "TTW1",
+    "slug": "ttw1-thermowells",
+    "category": "thermowells",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "energy",
+      "chemical",
+      "metallurgy"
+    ],
+    "sourcePage": 118,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p113_img02_4625.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TTW1 Endüstriyel Sensör / Cihaz",
+        "summary": "TTW1"
+      }
+    }
+  },
+  {
+    "id": "tekon-ttw2",
+    "code": "TTW2",
+    "slug": "ttw2-thermowells",
+    "category": "thermowells",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "energy",
+      "chemical",
+      "metallurgy"
+    ],
+    "sourcePage": 119,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p113_img02_4625.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TTW2 Endüstriyel Sensör / Cihaz",
+        "summary": "TTW2"
+      }
+    }
+  },
+  {
+    "id": "tekon-ttw3",
+    "code": "TTW3",
+    "slug": "ttw3-thermowells",
+    "category": "thermowells",
+    "group": "hardware-thermowells",
+    "sectors": [
+      "energy",
+      "chemical",
+      "metallurgy"
+    ],
+    "sourcePage": 119,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p113_img02_4625.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TTW3 Endüstriyel Sensör / Cihaz",
+        "summary": "TTW3"
+      }
+    }
+  },
+  {
+    "id": "tekon-lt05",
+    "code": "LT05",
+    "slug": "lt05-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 123,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p123_img03_4109.png",
+      "/catalog/products/p123_img06_4102.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "LT05 Endüstriyel Sensör / Cihaz",
+        "summary": "LT05 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 8…36 VDC ANALOG GİRİŞ TİPLERİ 100R-100K GİRİŞ ÇÖZÜNÜRLÜĞÜ 16 Bit ÖRNEKLEME PERİYODU 100 ms ANALOG ÇIKIŞ 4-20mA, 20-4mA ÇIKIŞ ÇÖZÜNÜRLÜĞÜ 0,1% DOĞRULUK (TAMB=25°C) ±0,2%MV±0,2% (Typ) ISIL SÜRÜKLENME ±100ppm/°C (Typ) GALVANİK İZOLASYON Yok HAFIZA 100 Yıl, 100.000 Yenileme TEPKİ SÜRESİ 0,2…120s -40…+85°C ÇALIŞMA SICAKLIĞI KORUMA SINIFI IP 00 ÖLÇÜLER Çap : 44 mm Yükseklik : 21 mm A"
+      }
+    }
+  },
+  {
+    "id": "tekon-lt06",
+    "code": "LT06",
+    "slug": "lt06-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 124,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p123_img06_4102.png",
+      "/catalog/products/p124_img07_4095.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "LT06 Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER LT06 Besleme Gerilimi Analog Giriş Tipleri Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürlüğü Doğruluk (Tamb=25°C) Isıl sürüklenme Galvanik İzolasyon Hafıza Tepki Süresi Calışma Sıcaklığı Koruma Sınıfı Ölçüler Ağırlık 10…36 VDC 100 R-100K 16 Bit 100 ms 4-20mA, 20-4mA 0,1°C ±0,2%MV±0,2°C(Typ) ±100ppm/°C (Typ) 1500V 100 Yıl, 100.000 Yenileme 0,2…120s -40…+85°C IP 00 Çap : 44 mm Yüksek"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt05",
+    "code": "TT05",
+    "slug": "tt05-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 125,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p124_img07_4095.png",
+      "/catalog/products/p125_img04_4087.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT05 Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER TT05 Besleme Gerilimi 8…36 VDC Termokupl : B,E,J,K,L,N,R,S,T,U Rezistans Termometre : PT100 10MΩ 16 Bit 100 ms 4-20mA, 20-4mA 0,1°C PT100 : ±0,2%MV±0,3°C(Typ) T/C : ±0,2%MV±1°C (Typ) ±100ppm/°C (Typ) YOK 100 Yıl, 100.000 Yenileme 0,2…120s -40…+85°C IP 00 Çap : 44 mm Yükseklik : 21 mm 25gr Analog Giriş Tipleri Analog Giriş Empedansı Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürlüğü "
+      }
+    }
+  },
+  {
+    "id": "tekon-tt06",
+    "code": "TT06",
+    "slug": "tt06-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 126,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p125_img04_4087.png",
+      "/catalog/products/p126_img03_4079.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT06 Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER TT06 Besleme Gerilimi 10…36 VDC Termokupl : B,E,J,K,L,N,R,S,T,U Rezistans Termometre : PT100 10MΩ 16 Bit 100 ms 4-20mA, 20-4mA 0,1°C PT100 : ±0,2%MV±0,3°C(Typ) T/C : ±0,2%MV±1°C (Typ) ±100ppm/°C (Typ) 1500V 100 Yıl, 100.000 Yenileme 0,2…120s -40…+85°C IP 00 Çap : 44 mm Yükseklik : 21 mm 26gr Analog Giriş Tipleri Analog Giriş Empedansı Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürlü"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt15",
+    "code": "TT15",
+    "slug": "tt15-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 127,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p126_img03_4079.png",
+      "/catalog/products/p127_img03_4071.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT15 Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER TT15 Besleme Gerilimi 12…40 VDC Termokupl : B,E,J,K,N,R,S,T, Rezistans Termometre : Cu50, PT100 10MΩ 16 Bit 100 ms 4-20mA, 20-4mA 0,1°C PT100 : ±0,2%MV±0,3°C(Typ) T/C : ±0,2%MV±1°C (Typ) ±100ppm/°C (Typ) YOK 100 Yıl, 100.000 Yenileme -40…+80°C IP 00 Çap : 45 mm Yükseklik : 21 mm 26gr Analog Giriş Tipleri Analog Giriş Empedansı Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürlüğü Doğru"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt15v",
+    "code": "TT15V",
+    "slug": "tt15v-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 128,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p127_img03_4071.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT15V Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER TT15V Besleme Gerilimi 12…40 VDC Termokupl : B,E,J,K,N,R,S,T, Rezistans Termometre : Cu50, PT100 10MΩ 16 Bit 100 ms 0-10V 0,1°C PT100 : ±0,2%MV±0,3°C(Typ) T/C : ±0,2%MV±1°C (Typ) ±100ppm/°C (Typ) YOK 100 Yıl, 100.000 Yenileme -40…+80°C Analog Giriş Tipleri Analog Giriş Empedansı Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürlüğü Doğruluk (Tamb=25°C) Isıl sürüklenme Galvanik İzolasyo"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt16",
+    "code": "TT16",
+    "slug": "tt16-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 129,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p129_img08_4051.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT16 Endüstriyel Sensör / Cihaz",
+        "summary": "TEKNİK ÖZELLİKLER TT16 Besleme Gerilimi 12…40 VDC Termokupl : B,E,J,K,N,R,S,T, Rezistans Termometre : Cu50, PT100 10MΩ 16 Bit 100 ms 4-20mA, 20-4mA 0,1°C PT100 : ±0,2%MV±0,3°C(Typ) T/C : ±0,2%MV±1°C (Typ) ±100ppm/°C (Typ) 1500VAC 1min 100 Yıl, 100.000 Yenileme -40…+80°C IP 00 Çap : 45 mm Yükseklik : 21 mm 26gr Analog Giriş Tipleri Analog Giriş Empedansı Giriş Çözünürlüğü Örnekleme Periyodu Analog Çıkış Çıkış Çözünürl"
+      }
+    }
+  },
+  {
+    "id": "tekon-tt17h",
+    "code": "TT17H",
+    "slug": "tt17h-head-transmitters",
+    "category": "head-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "sourcePage": 130,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p130_img05_4050.png",
+      "/catalog/products/p129_img08_4051.png",
+      "/catalog/products/p130_img07_3949.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "TT17H Endüstriyel Sensör / Cihaz",
+        "summary": "TT17H Sensör Tipi Standa Sıcaklık Aralığı Min. Ölçüm Aralığı (oC) (oC) Cu50 Rezistans Termometre IEC751 -50 to 150 10 Pt100 Rezistans Termometre IEC751 -200 to 850 10 Type-B Termokupl IEC584-1 400 to 1800 500 Type-E Termokupl IEC584-1 -100 to 1000 50 Type-J Termokupl IEC584-1 -100 to 1200 50 Type-K Termokupl IEC584-1 -180 to 1372 50 Type-N Termokupl IEC584-1 -180 to 1300 50 Type-R Termokupl IEC584-1 -50 to 1760 500 G"
+      }
+    }
+  },
+  {
+    "id": "tekon-ut17",
+    "code": "UT17",
+    "slug": "ut17-rail-converters",
+    "category": "rail-converters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy"
+    ],
+    "sourcePage": 131,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p131_img02_4028.png",
+      "/catalog/products/p131_img03_4021.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "UT17 Endüstriyel Sensör / Cihaz",
+        "summary": "UT17 TEKNİK ÖZELLİKLER Besleme Gerilimi Güç Tüketimi 8-36VDC 2W,3VA Termokupl : B,E,J,K,L,N,R,S,T,U Rezistans Termometre : Pt100 Üniversal Analog Giriş Akım : 0/4-20mA Gerilim : 0-50mV Analog Giriş Empedansları Ölçüm Çözünürlüğü Örnekleme Periyodu Analog Çıkış (O1) Akım Analog Çıkış Çözünürlüğü Yük Direnci (RL) Termokupl, mV : 10MΩ Akım : 10Ω 16 Bit 400ms Akım : 0/4-20mA Gerilim : 0/2-10V 16 Bit Akım : RL ≤ 600Ω Geri"
+      }
+    }
+  },
+  {
+    "id": "tekon-ut17a",
+    "code": "UT17A",
+    "slug": "ut17a-rail-converters",
+    "category": "rail-converters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy"
+    ],
+    "sourcePage": 132,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p131_img03_4021.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "UT17A Endüstriyel Sensör / Cihaz",
+        "summary": "UT17A TEKNİK ÖZELLİKLER Besleme Gerilimi Güç Tüketimi 8-36VDC 2W,3VA Analog Giriş Ölçüm Çözünürlüğü Analog Çıkış (O1) Analog Çıkış Çözünürlüğü Akım : 0-5A AC 16 Bit Akım : 0/4-20mA Gerilim : 0/2-10V 16 Bit ±100ppm/°C (Typ) Isıl sürüklenme Galvanik İzolasyon Hafıza Tepki Süresi Çalışma Sıcaklığı Koruma Sınıfı 1500V 3 Yollu 100 yıl, 100.000 yenileme 0,4…10,0s -20…+65°C Ip20 Genişlik : 25mm Yükseklik : 91mm Derinlik : 1"
+      }
+    }
+  },
+  {
+    "id": "tekon-ut17v",
+    "code": "UT17V",
+    "slug": "ut17v-rail-converters",
+    "category": "rail-converters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy"
+    ],
+    "sourcePage": 133,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p133_img04_4014.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "UT17V Endüstriyel Sensör / Cihaz",
+        "summary": "UT17V TEKNİK ÖZELLİKLER Besleme Gerilimi Güç Tüketimi 8-36VDC 2W,3VA Analog Giriş Ölçüm Çözünürlüğü Analog Çıkış (O1) Analog Çıkış Çözünürlüğü Akım : 0-10 V 16 Bit Akım : 0/4-20mA Gerilim : 0/2-10V 16 Bit ±100ppm/°C (Typ) Isıl sürüklenme Galvanik İzolasyon Hafıza Tepki Süresi Çalışma Sıcaklığı Koruma Sınıfı 1500V 3 Yollu 100 yıl, 100.000 yenileme 0,4…10,0s -20…+65°C Ip20 Genişlik : 25mm Yükseklik : 91mm Derinlik : 11"
+      }
+    }
+  },
+  {
+    "id": "tekon-ut18",
+    "code": "UT18",
+    "slug": "ut18-rail-converters",
+    "category": "rail-converters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation",
+      "energy"
+    ],
+    "sourcePage": 134,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p134_img01_4006.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "UT18 Endüstriyel Sensör / Cihaz",
+        "summary": "UT18 TEKNİK ÖZELLİKLER Besleme Gerilimi Güç Tüketimi 8-36VDC 3W,4VA Termokupl : B,E,J,K,L,N,R,S,T,U Rezistans Termometre : Pt100 Üniversal Analog Giriş Akım : 0/4-20mA Gerilim : 0-50mV Analog Giriş Empedansları Ölçüm Çözünürlüğü Örnekleme Periyodu Analog Çıkış (O1) Akım Analog Çıkış Çözünürlüğü Yük Direnci (RL) Termokupl, mV : 10MΩ Akım : 10Ω 16 Bit 400ms Akım : 0/4-20mA Gerilim : 0/2-10V 16 Bit Akım : RL ≤ 600Ω Geri"
+      }
+    }
+  },
+  {
+    "id": "tekon-ca11",
+    "code": "CA11",
+    "slug": "ca11-communication-adapters",
+    "category": "communication-adapters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation"
+    ],
+    "sourcePage": 135,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p135_img02_3994.png",
+      "/catalog/products/p135_img03_3995.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "CA11 Endüstriyel Sensör / Cihaz",
+        "summary": "CA11 TEKNİK ÖZELLİKLER Windows 8 32/64, Windows 7 32/64, Server 2008 32/64Server 2008 R2, Vista 32/64, XP, 2000, ME, 98 Linux 2.40 ve üstü Mac OS 9, OS X FT232RL ( FTDI ) MAX487 ( MAXIM ) Typ B Dişi konnektör 1metre Type A - B ( Max : 3m) 5VDC ( USB Po\u001btan ) < 200mA 10’lu vidalı terminalli soket COM, DataA, Data B ( RS485 half duplex ) Max : 1200m ( 19200 bps ) 128 Cihaz 300 … 3M bps 120 ohm ( Ka\u001b üzerindeki köprü il"
+      }
+    }
+  },
+  {
+    "id": "tekon-ca12",
+    "code": "CA12",
+    "slug": "ca12-communication-adapters",
+    "category": "communication-adapters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation"
+    ],
+    "sourcePage": 136,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p121_img02_3960.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "CA12 Endüstriyel Sensör / Cihaz",
+        "summary": "CA12 (TT15-TT16 İÇİN) GENEL BİLGİ USB UART Dönüştürücü Giriş Standa A tipi erkek USB (2.0) konnektör Çıkış Tip B Mini USB 1m esnek yassı kablo"
+      }
+    }
+  },
+  {
+    "id": "tekon-ca02",
+    "code": "CA02",
+    "slug": "ca02-communication-adapters",
+    "category": "communication-adapters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "automation"
+    ],
+    "sourcePage": 137,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p121_img02_3960.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "CA02 Endüstriyel Sensör / Cihaz",
+        "summary": "CA02 (TT05-TT06-UT17-UT18 İÇİN) GENEL BİLGİ FTDI FT232RL seri iletişim UART tarafında 5V TTL sinyal seviyesi IC Standa A tipi erkek USB konnektör 300…3M baud iletişim hızları 4 pin UART IDT konnektör Tak-Çalıştır sanal com po (VCP) sürücüsü 1m esnek yassı kablo Linux, Mac (OS8, OS9, OSX) UART tarafında GND, VCC, TX, RX pinleri Windows (98, ME, XP, Server 2003, 2008, Vista, Win7,Win8) işletim sistemleri USB 1.1 ve USB"
+      }
+    }
+  },
+  {
+    "id": "tekon-ht13",
+    "code": "HT13",
+    "slug": "ht13-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 142,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p142_img03_3869.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT13 Endüstriyel Sensör / Cihaz",
+        "summary": "HT13 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -20…+80°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,5°C (Max) at 0…70°C Bağıl Nem : ± 3%RH (Max) at 25°C, 20…80%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -20…+80°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm (E"
+      }
+    }
+  },
+  {
+    "id": "tekon-ht14",
+    "code": "HT14",
+    "slug": "ht14-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 143,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p142_img03_3869.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT14 Endüstriyel Sensör / Cihaz",
+        "summary": "HT14 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -40…+120°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,5°C (Max) at 0…70°C Bağıl Nem : ± 3%RH (Max) at 25°C, 20…80%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -20…+80°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm ("
+      }
+    }
+  },
+  {
+    "id": "tekon-ht15",
+    "code": "HT15",
+    "slug": "ht15-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 144,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p144_img04_3861.png",
+      "/catalog/products/p144_img05_3853.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT15 Endüstriyel Sensör / Cihaz",
+        "summary": "HT15 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -40…+120°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,5°C (Max) at 0…70°C Bağıl Nem : ± 3%RH (Max) at 25°C, 20…80%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -20…+80°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm ("
+      }
+    }
+  },
+  {
+    "id": "tekon-ht23",
+    "code": "HT23",
+    "slug": "ht23-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 145,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p144_img05_3853.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT23 Endüstriyel Sensör / Cihaz",
+        "summary": "HT23 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -20…+80°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,3°C (Max) at 0…60°C Bağıl Nem : ± 2%RH (Max) at 25°C, 10…90%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -20…+80°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm (E"
+      }
+    }
+  },
+  {
+    "id": "tekon-ht24",
+    "code": "HT24",
+    "slug": "ht24-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 146,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p146_img03_3844.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT24 Endüstriyel Sensör / Cihaz",
+        "summary": "HT24 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -40…+120°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,3°C (Max) at 0…60°C Bağıl Nem : ± 2%RH (Max) at 25°C, 10…90%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -40…+120°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm "
+      }
+    }
+  },
+  {
+    "id": "tekon-ht25",
+    "code": "HT25",
+    "slug": "ht25-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 147,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p147_img03_3835.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "HT25 Endüstriyel Sensör / Cihaz",
+        "summary": "HT25 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 16…36VDC Sıcaklık : -40…+120°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,1%RH Sıcaklık : ± 0,3°C (Max) at 0…60°C Bağıl Nem : ± 2%RH (Max) at 25°C, 10…90%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -40…+120°C IP65 ( Sensör Hariç ) Vidalı Terminal Blok 58x89x35mm "
+      }
+    }
+  },
+  {
+    "id": "tekon-st12-1-2-3",
+    "code": "ST12-1/2/3",
+    "slug": "st12-1-2-3-humidity-temperature-transmitters",
+    "category": "humidity-temperature-transmitters",
+    "group": "transmitters-converters",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "sourcePage": 148,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p148_img03_3816.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "ST12-1/2/3 Endüstriyel Sensör / Cihaz",
+        "summary": "ST12-1/2/3 TEKNİK ÖZELLİKLER BESLEME GERİLİMİ 8…36VDC Sıcaklık : -40…+120°C Bağıl Nem : 0…100%RH Sıcaklık : 0,1°C Bağıl Nem : 0,04%RH Sıcaklık : ± 0,4°C (Max) at 5…60°C Bağıl Nem : ± 3%RH (Max) at 25°C, 20…80%RH Sıcaklık : ± 0,1°C (Typ) Bağıl Nem : ± 0,1%RH (Typ) Sıcaklık : ± 0,1°C Bağıl Nem : ± 1%RH Sıcaklık : <0,04°C/yıl (Typ) Bağıl Nem : <0,5%RH/yıl (Typ) -40…+120°C IP67 ( Sensör Hariç ) 160 mm 16 mm 2 Metre (Fark"
+      }
+    }
+  },
+  {
+    "id": "tekon-wrnm-103",
+    "code": "WRNM-103",
+    "slug": "wrnm-103-surface-temperature-sensors",
+    "category": "surface-temperature-sensors",
+    "group": "portable-handheld",
+    "sectors": [
+      "textile",
+      "metallurgy",
+      "plastics"
+    ],
+    "sourcePage": 175,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p175_img03_3349.png",
+      "/catalog/products/p175_img04_3336.png",
+      "/catalog/products/p175_img05_3299.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "WRNM-103 Endüstriyel Sensör / Cihaz",
+        "summary": "WRNM-103 ÖZELLİKLER Model Numarası: WRNM-103 Tasarım Özelliği: Düz sap-L Prob/Yüzey probu Hidrotermal Reaksiyon Süresi: <5s Tip: K Kablo uzunluğu: 1000mm Sap Malzemesi: Bakalit Ölçüm Aralığı: -50~400 º C UYGULAMA Endüstriyel uygulamalardan laboratuvar testlerine kadar geniş bir kullanım alanına sahiptir ve güvenilir sonuçlar elde etmek isteyen kullanıcılar için ideal bir seçimdir."
+      }
+    }
+  },
+  {
+    "id": "tekon-wrnm-202",
+    "code": "WRNM-202",
+    "slug": "wrnm-202-surface-temperature-sensors",
+    "category": "surface-temperature-sensors",
+    "group": "portable-handheld",
+    "sectors": [
+      "textile",
+      "metallurgy",
+      "plastics"
+    ],
+    "sourcePage": 176,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p175_img04_3336.png",
+      "/catalog/products/p176_img03_3329.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "WRNM-202 Endüstriyel Sensör / Cihaz",
+        "summary": "WRNM-202 ÖZELLİKLER Model Numarası: WRNM-202 Tasarım Özelliği: Düz sap/Yüzey probu Hidrotermal Reaksiyon Süresi: <5s Tip: K Kablo uzunluğu: 1000mm Sap Malzemesi: Bakalit Ölçüm Aralığı: -50~400 º C UYGULAMA Endüstriyel uygulamalardan laboratuvar testlerine kadar geniş bir kullanım alanına sahiptir ve güvenilir sonuçlar elde etmek isteyen kullanıcılar için ideal bir seçimdir."
+      }
+    }
+  },
+  {
+    "id": "tekon-wrnm-202a",
+    "code": "WRNM-202A",
+    "slug": "wrnm-202a-surface-temperature-sensors",
+    "category": "surface-temperature-sensors",
+    "group": "portable-handheld",
+    "sectors": [
+      "textile",
+      "metallurgy",
+      "plastics"
+    ],
+    "sourcePage": 177,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p176_img03_3329.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "WRNM-202A Endüstriyel Sensör / Cihaz",
+        "summary": "WRNM-202 A ÖZELLİKLER Model Numarası: WRNM-202A Tasarım Özelliği: Düz sap/Yüzey probu Hidrotermal Reaksiyon Süresi: <5s Tip: K Kablo uzunluğu: 2000mm Sap Malzemesi: Bakalit Ölçüm Aralığı: -50~400 º C UYGULAMA Soğutma ekipmanlarının veya ürünlerinin (Örneğin ölçüm kalıbı, döküm kalıbı, düz cam kaplar, alüminyum imalatı, yatak ve diğer katı yüzey sıcaklığı)"
+      }
+    }
+  },
+  {
+    "id": "tekon-wrnm-201",
+    "code": "WRNM-201",
+    "slug": "wrnm-201-surface-temperature-sensors",
+    "category": "surface-temperature-sensors",
+    "group": "portable-handheld",
+    "sectors": [
+      "textile",
+      "metallurgy",
+      "plastics"
+    ],
+    "sourcePage": 178,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p178_img02_3322.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "WRNM-201 Endüstriyel Sensör / Cihaz",
+        "summary": "WRNM-201 ÖZELLİKLER Model Numarası: WRNM-201 Tasarım Özelliği: Düz sap/Tekerlekli Yüzey Prob Hidrotermal Reaksiyon Süresi: <5s Tip: K Kablo uzunluğu: 1000mm Sap Malzemesi: Bakalit Ölçüm Aralığı: -50~400 º C UYGULAMA Endüstriyel uygulamalarda,tekstil sektöründe kumaş sıcaklıklarında ve kayar yüzeylerde anlık sıcaklık ölçüm istenen hassas sıcaklıklar için uygundur."
+      }
+    }
+  },
+  {
+    "id": "tekon-lyk6802-ii",
+    "code": "LYK6802-II",
+    "slug": "lyk6802-ii-handheld-thermometers",
+    "category": "handheld-thermometers",
+    "group": "portable-handheld",
+    "sectors": [
+      "laboratory",
+      "maintenance"
+    ],
+    "sourcePage": 179,
+    "isCustomModel": false,
+    "images": [
+      "/catalog/products/p179_img03_3311.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "LYK6802-II Endüstriyel Sensör / Cihaz",
+        "summary": "LYK 6802-II Ekranda çıkan değerleri rahatlıkla okuyabilmeniz için LCD ekrana sahiptir. Cihazı masa üzerinde kullanabilmeniz için arka kısmında destek ayağı bulunmaktadır. Cihazın otomatik kapanma özelliği, kullanmadığınız zamanlarda güç israfını engelleyecektir. TEKNİK ÖZELLİKLER Sıcaklık Ölçüm Aralığı: Yanında gelen probu -50ºC . . . +400ºC ye kadar ölçer , opsiyonel satın alacağınız prob ile -50ºC . . . +1200ºC ölç"
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p182-01",
+    "code": "CUSTOM-P182-01",
+    "slug": "termokupl-pt-100-modeli-43650-soketli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 182,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ 43650 Soketli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ 43650 soketli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p182-02",
+    "code": "CUSTOM-P182-02",
+    "slug": "termokupl-pt-100-modeli-bakir-plakali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 182,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Bakir Plakali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ bakir plakali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p182-03",
+    "code": "CUSTOM-P182-03",
+    "slug": "termokupl-pt-100-modeli-buhar-welli-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 182,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p182_img03_3219.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Buhar Welli̇ Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ buhar welli̇ model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p182-04",
+    "code": "CUSTOM-P182-04",
+    "slug": "termokupl-pt-100-modeli-buhar-welli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 182,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p182_img04_3220.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Buhar Welli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ buhar welli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p183-01",
+    "code": "CUSTOM-P183-01",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 183,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p183-02",
+    "code": "CUSTOM-P183-02",
+    "slug": "termokupl-pt-100-modeli-c-kafa-ozel-faturali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 183,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p183_img02_3207.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ C Kafa Özel Faturali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ c kafa özel faturali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p183-03",
+    "code": "CUSTOM-P183-03",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 183,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p183_img03_3208.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p183-04",
+    "code": "CUSTOM-P183-04",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 183,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p184-01",
+    "code": "CUSTOM-P184-01",
+    "slug": "termokupl-pt-100-modeli-dn-kor-flansli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 184,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Dn Kör Flanşli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ dn kör flanşli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p184-02",
+    "code": "CUSTOM-P184-02",
+    "slug": "termokupl-pt-100-modeli-dn-kor-flansli-welli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 184,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Dn Kör Flanşli Welli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ dn kör flanşli welli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p184-03",
+    "code": "CUSTOM-P184-03",
+    "slug": "termokupl-pt-100-modeli-dokum-flansli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 184,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p184_img03_3193.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Döküm Flanşli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ döküm flanşli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p184-04",
+    "code": "CUSTOM-P184-04",
+    "slug": "termokupl-pt100-exproof-kafali-bukumlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 184,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p184_img04_3194.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt100 Exproof Kafali Bükümlü Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt100 exproof kafali bükümlü model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-01",
+    "code": "CUSTOM-P185-01",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-02",
+    "code": "CUSTOM-P185-02",
+    "slug": "fan-yatakli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p185_img02_3176.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Fan Yatakli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen fan yatakli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-03",
+    "code": "CUSTOM-P185-03",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img05_3177.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-04",
+    "code": "CUSTOM-P185-04",
+    "slug": "gefran-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p185_img04_3178.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Gefran Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen gefran model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-05",
+    "code": "CUSTOM-P185-05",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-06",
+    "code": "CUSTOM-P185-06",
+    "slug": "gemici-modeli-1",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p185_img06_3179.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Gemi̇ci̇ Modeli̇-1",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen gemi̇ci̇ modeli̇-1 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-07",
+    "code": "CUSTOM-P185-07",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p185-08",
+    "code": "CUSTOM-P185-08",
+    "slug": "gemici-modeli-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 185,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Gemi̇ci̇ Modeli̇-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen gemi̇ci̇ modeli̇-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p186-01",
+    "code": "CUSTOM-P186-01",
+    "slug": "termokupl-pt-100-modeli-gemici-modeli-3",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 186,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Gemi̇ci̇ Modeli̇-3",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ gemi̇ci̇ modeli̇-3 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p186-02",
+    "code": "CUSTOM-P186-02",
+    "slug": "termokupl-pt-100-modeli-hava-delikli-model-2-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 186,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Hava Deli̇kli̇ Model-2 (2)",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ hava deli̇kli̇ model-2 (2) çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p186-03",
+    "code": "CUSTOM-P186-03",
+    "slug": "termokupl-pt-100-modeli-hava-delikli-model-3",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 186,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Hava Deli̇kli̇ Model-3",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ hava deli̇kli̇ model-3 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p186-04",
+    "code": "CUSTOM-P186-04",
+    "slug": "termokupl-pt-100-modeli-hava-delikli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 186,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Hava Deli̇kli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ hava deli̇kli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-01",
+    "code": "CUSTOM-P187-01",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-02",
+    "code": "CUSTOM-P187-02",
+    "slug": "jumo-kafali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p187_img02_3133.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Jumo Kafali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen jumo kafali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-03",
+    "code": "CUSTOM-P187-03",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-04",
+    "code": "CUSTOM-P187-04",
+    "slug": "kafali-kablolu-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Kafali-Kablolu Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen kafali-kablolu modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-05",
+    "code": "CUSTOM-P187-05",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p187_img05_3134.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-06",
+    "code": "CUSTOM-P187-06",
+    "slug": "m12-4-pinli-soketli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p187_img06_3135.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "M12 4 Pi̇nli̇ Soketli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen m12 4 pi̇nli̇ soketli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-07",
+    "code": "CUSTOM-P187-07",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p187-08",
+    "code": "CUSTOM-P187-08",
+    "slug": "mathis-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 187,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p187_img08_3136.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Mathi̇s Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen mathi̇s model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p188-01",
+    "code": "CUSTOM-P188-01",
+    "slug": "termokupl-pt-100-modeli-miknatisli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 188,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p188_img01_3123.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Miknatisli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ miknatisli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p188-02",
+    "code": "CUSTOM-P188-02",
+    "slug": "termokupl-pt-100-modeli-ozel-aluminyum-plakali-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 188,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Alumi̇nyum Plakali Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel alumi̇nyum plakali model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p188-03",
+    "code": "CUSTOM-P188-03",
+    "slug": "termokupl-pt-100-modeli-ozel-aluminyum-plakali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 188,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Alumi̇nyum Plakali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel alumi̇nyum plakali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p188-04",
+    "code": "CUSTOM-P188-04",
+    "slug": "termokupl-pt-100-modeli-ozel-dolu-uclu-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 188,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p188_img04_3112.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Dolu Uçlu Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel dolu uçlu model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p189-01",
+    "code": "CUSTOM-P189-01",
+    "slug": "termokupl-pt-100-modeli-ozel-exproof-kafali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 189,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p189_img01_3110.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Exproof Kafali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel exproof kafali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p189-02",
+    "code": "CUSTOM-P189-02",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 189,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p189_img02_3111.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p189-03",
+    "code": "CUSTOM-P189-03",
+    "slug": "bakalit-kafali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 189,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Bakali̇t Kafali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen bakali̇t kafali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p189-04",
+    "code": "CUSTOM-P189-04",
+    "slug": "termokupl-pt-100-modeli-ozel-kademeli-disi-rekorlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 189,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p188_img04_3112.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Kademeli̇ Di̇şi̇ Rekorlu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel kademeli̇ di̇şi̇ rekorlu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p189-05",
+    "code": "CUSTOM-P189-05",
+    "slug": "termokupl-pt-100-modeli-ozel-kademeli-mineral-izoleli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 189,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p188_img07_3113.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Kademeli̇ Mi̇neral İzoleli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel kademeli̇ mi̇neral i̇zoleli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p190-01",
+    "code": "CUSTOM-P190-01",
+    "slug": "termokupl-pt-100-modeli-ozel-kademeli-rekorlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 190,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Kademeli̇ Rekorlu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel kademeli̇ rekorlu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p190-02",
+    "code": "CUSTOM-P190-02",
+    "slug": "termokupl-pt100-ozel-kademeli-sikmali-rekorlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 190,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt100 Özel Kademeli̇ Sikmali Rekorlu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt100 özel kademeli̇ sikmali rekorlu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p190-03",
+    "code": "CUSTOM-P190-03",
+    "slug": "termokupl-pt-100-modeli-ozel-kelebek-klipsli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 190,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Kelebek Kli̇psli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel kelebek kli̇psli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p190-04",
+    "code": "CUSTOM-P190-04",
+    "slug": "termokupl-pt-100-modeli-ozel-kupali-spiral-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 190,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Kupali Spi̇ral Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel kupali spi̇ral model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-01",
+    "code": "CUSTOM-P191-01",
+    "slug": "termokupl-pt-100-modeli-ozel-pirinc-plakali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Pi̇ri̇nç Plakali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel pi̇ri̇nç plakali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-02",
+    "code": "CUSTOM-P191-02",
+    "slug": "termokupl-pt-100-modeli-ozel-plakali-kafali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p191_img02_3088.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Plakali Kafali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel plakali kafali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-03",
+    "code": "CUSTOM-P191-03",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p191_img03_3089.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-04",
+    "code": "CUSTOM-P191-04",
+    "slug": "ozel-rekorlu-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p191_img04_3090.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Rekorlu Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel rekorlu model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-05",
+    "code": "CUSTOM-P191-05",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p191_img05_3091.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p191-06",
+    "code": "CUSTOM-P191-06",
+    "slug": "ozel-rekorlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 191,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p191_img05_3091.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Rekorlu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel rekorlu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p192-01",
+    "code": "CUSTOM-P192-01",
+    "slug": "termokupl-pt-100-modeli-ozel-sikmali-rekorlu-kademeli-model-",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 192,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Sikmali Rekorlu Kademeli̇ Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel sikmali rekorlu kademeli̇ model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p192-02",
+    "code": "CUSTOM-P192-02",
+    "slug": "termokupl-pt-100-modeli-ozel-sikmali-rekorlu-kademeli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 192,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Sikmali Rekorlu Kademeli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel sikmali rekorlu kademeli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p192-03",
+    "code": "CUSTOM-P192-03",
+    "slug": "termokupl-pt-100-modeli-ozel-tutucu-disli-mineral-izoleli-mo",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 192,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p192_img03_3072.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Tutucu Di̇şli̇ Mi̇neral İzoleli̇ Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel tutucu di̇şli̇ mi̇neral i̇zoleli̇ model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p192-04",
+    "code": "CUSTOM-P192-04",
+    "slug": "termokupl-pt-100-modeli-ozel-union-rekorlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 192,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p192_img04_3073.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Union Rekorlu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel union rekorlu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-01",
+    "code": "CUSTOM-P193-01",
+    "slug": "termokupl-pt-100-modeli-ozel-yandan-cikisli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Özel Yandan Çikişli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ özel yandan çikişli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-02",
+    "code": "CUSTOM-P193-02",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p193_img02_3059.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-03",
+    "code": "CUSTOM-P193-03",
+    "slug": "ozel-yay-baskili-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p193_img03_3060.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Yay Baskili Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel yay baskili model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-04",
+    "code": "CUSTOM-P193-04",
+    "slug": "termokupl-pt-100-modeli",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p193_img04_3061.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-05",
+    "code": "CUSTOM-P193-05",
+    "slug": "ozel-yay-baskili-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p193_img05_3062.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Özel Yay Baskili Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen özel yay baskili model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p193-06",
+    "code": "CUSTOM-P193-06",
+    "slug": "termokupl-pt-100-modeli-paslanmaz-plakali-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 193,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p193_img05_3062.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Paslanmaz Plakali Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ paslanmaz plakali model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p194-01",
+    "code": "CUSTOM-P194-01",
+    "slug": "termokupl-pt-100-modeli-paslanmaz-sapli-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 194,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Paslanmaz Sapli Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ paslanmaz sapli model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p194-02",
+    "code": "CUSTOM-P194-02",
+    "slug": "termokupl-pt-100-modeli-sikmali-rekorlu-kablolu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 194,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Sikmali Rekorlu Kablolu Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ sikmali rekorlu kablolu model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p194-03",
+    "code": "CUSTOM-P194-03",
+    "slug": "termokupl-pt-100-modeli-spiral-yay-baskili-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 194,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p194_img03_3043.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Spi̇ral Yay Baskili Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ spi̇ral yay baskili model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p194-04",
+    "code": "CUSTOM-P194-04",
+    "slug": "termokupl-pt-100-modeli-spiral-yay-baskili-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 194,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p194_img04_3044.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Spi̇ral Yay Baskili Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ spi̇ral yay baskili model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p195-01",
+    "code": "CUSTOM-P195-01",
+    "slug": "termokupl-pt-100-modeli-sutcu-modeli-120-bukumlu-model",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 195,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Sütçü Modeli̇-120° Bükümlü Model",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ sütçü modeli̇-120° bükümlü model çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p195-02",
+    "code": "CUSTOM-P195-02",
+    "slug": "termokupl-pt-100-modeli-teflon-hortumlu-model-2",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 195,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p181_img01_3023.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Teflon Hortumlu Model-2",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ teflon hortumlu model-2 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p195-03",
+    "code": "CUSTOM-P195-03",
+    "slug": "termokupl-pt-100-modeli-teflon-hortumlu-model-3",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 195,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p195_img03_3024.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Teflon Hortumlu Model-3",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ teflon hortumlu model-3 çözümü."
+      }
+    }
+  },
+  {
+    "id": "tekon-custom-p195-04",
+    "code": "CUSTOM-P195-04",
+    "slug": "termokupl-pt-100-modeli-teflon-hortumlu-model-4",
+    "category": "custom-engineered-sensors",
+    "group": "custom-rd",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "sourcePage": 195,
+    "isCustomModel": true,
+    "images": [
+      "/catalog/products/p195_img04_3025.png"
+    ],
+    "i18n": {
+      "tr": {
+        "title": "Termokupl/Pt-100 Modeli̇ Teflon Hortumlu Model-4",
+        "summary": "Tekon Ar-Ge ve özel üretim hattında prosese özel geliştirilen termokupl/pt-100 modeli̇ teflon hortumlu model-4 çözümü."
+      }
+    }
+  }
+]

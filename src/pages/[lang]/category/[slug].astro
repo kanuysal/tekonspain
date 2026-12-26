@@ -1,0 +1,221 @@
+---
+import '../../../styles/global.css';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import DossierDrawer from '../../../components/DossierDrawer.astro';
+import CuttingMatBg from '../../../components/CuttingMatBg.astro';
+import SeoHead from '../../../components/SeoHead.astro';
+import { LOCALES, SECTORS, UI, type Locale } from '../../../lib/i18n';
+import categories from '../../../data/categories.json';
+import catalog from '../../../data/catalog.json';
+import references from '../../../data/references.json';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of LOCALES) {
+    for (const cat of categories) {
+      paths.push({
+        params: { lang, slug: cat.slug },
+        props: { category: cat },
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, slug } = Astro.params as { lang: Locale; slug: string };
+const { category } = Astro.props;
+const t = UI[lang];
+
+const items = catalog.filter((p) => p.category === slug);
+const catLabel = (category.label as Record<string, string>)[lang] || category.label.en;
+
+// STRICT 1:1 sector filtering for category-specific reference marquee
+const matchingRefs = references.filter((r) =>
+  r.sectors.some((s: string) => category.sectors.includes(s))
+);
+const uniqueRefs = Array.from(new Map(matchingRefs.map((r) => [r.cleanFile, r])).values());
+const marqueeRefs = uniqueRefs.length > 0 ? uniqueRefs : [];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <SeoHead
+      lang={lang}
+      title={`${catLabel} — TEKON`}
+      description={`${catLabel} (${category.codeRange}) — ${items.length} ${t.modelsLabel}. ${t.tagline1}`}
+      path={`category/${slug}`}
+      ogImage={(category as any).studioVisual || category.heroImage || `/og/og-${lang}.jpg`}
+      ogImageWidth={1024}
+      ogImageHeight={1024}
+    />
+  </head>
+  <body class="bg-[#F4F6F9] text-[#0F172A] pt-18">
+    <SiteHeader lang={lang} solidInitial={true} currentPath={`category/${slug}`} />
+
+    <!-- CATEGORY ARCHITECTURAL HEADER -->
+    <section class="tekon-hero text-white py-16 sm:py-22 px-5 sm:px-8">
+      <CuttingMatBg />
+      {category.heroImage && (
+        <img
+          src={category.heroImage}
+          alt={catLabel}
+          class="absolute right-0 top-0 bottom-0 w-full lg:w-1/2 h-full object-cover opacity-28 mix-blend-lighten pointer-events-none"
+        />
+      )}
+      <div class="absolute inset-0 bg-gradient-to-r from-[#060E1A] via-[#060E1A]/88 to-[#0C1E35]/55"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10 space-y-5">
+        <div class="flex flex-wrap items-center gap-2 text-xs text-slate-400">
+          <a href={`/${lang}/`} class="hover:text-white transition-colors">TEKON</a>
+          <span>/</span>
+          <a href={`/${lang}/#categories`} class="hover:text-white transition-colors">{t.navProducts}</a>
+          <span>/</span>
+          <span class="text-[#60A5FA] font-medium">{category.codeRange}</span>
+        </div>
+
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-3 max-w-3xl">
+            <h1 class="font-display text-3xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.04]">
+              {catLabel}
+            </h1>
+            <div class="flex flex-wrap items-center gap-2 pt-1">
+              <span class="text-xs font-semibold px-3 py-1 rounded-full bg-[#0052FF]/20 border border-[#3B82F6]/35 text-[#93C5FD] tabular-nums">
+                {items.length} {t.modelsLabel}
+              </span>
+              {category.sectors.map((sec: string) => (
+                <span class="text-xs font-medium px-3 py-1 rounded-full bg-white/[0.06] border border-white/10 text-slate-300">
+                  {SECTORS[sec]?.[lang] || sec}
+                </span>
+              ))}
+            </div>
+          </div>
+
+          <a
+            href={`/${lang}/#categories`}
+            class="self-start lg:self-end inline-flex items-center gap-2 text-xs font-semibold text-slate-300 hover:text-white border border-white/15 hover:border-white/35 px-4 py-2.5 rounded-full transition-colors"
+          >
+            <span>←</span>
+            <span>{t.navProducts}</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY-SPECIFIC OBSIDIAN REFERENCE MARQUEE -->
+    {marqueeRefs.length > 0 && (
+      <section class="bg-[#060E1A] border-t border-[#78B9FF]/12 py-8 overflow-hidden">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 mb-4 flex items-center justify-between gap-4">
+          <span class="text-[11px] font-semibold uppercase tracking-[0.18em] text-slate-400">
+            {t.categoryRefsHeading}
+          </span>
+          <span class="text-[11px] font-medium text-[#60A5FA] tabular-nums">
+            {marqueeRefs.length} verified references
+          </span>
+        </div>
+        <div class="marquee-wrapper">
+          <div class="marquee-track-cat flex items-center gap-14 sm:gap-18 px-6">
+            {[...marqueeRefs, ...marqueeRefs, ...(marqueeRefs.length < 8 ? marqueeRefs : [])].map((ref) => (
+              <div class="h-12 min-w-[110px] sm:min-w-[140px] flex items-center justify-center opacity-75 hover:opacity-100 transition-opacity shrink-0">
+                <img
+                  src={ref.cleanFile}
+                  alt="Sector Reference"
+                  loading="lazy"
+                  class="max-h-10 max-w-[145px] w-auto object-contain"
+                />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+    )}
+
+    <!-- MODERN ARCHITECTURAL PRODUCT CARDS -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-14 sm:py-18">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {items.map((item) => {
+          const locText = (item.i18n as Record<string, { title: string; summary: string }>)[lang] || item.i18n.en;
+          const previewSpecs = (item.specsTable || []).slice(0, 3);
+          return (
+            <article class="group bg-white border border-[#E2E7EF] hover:border-[#0052FF]/45 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 hover:-translate-y-1 hover:shadow-xl hover:shadow-blue-950/[0.06]">
+              <!-- Clickable Visual + Details -->
+              <a href={`/${lang}/product/${item.slug}`} class="flex-1 flex flex-col">
+                <div class="product-stage h-56 p-6 relative flex items-center justify-center overflow-hidden">
+                  <span class="absolute top-4 left-4 bg-[#0A0C10] text-white text-[11px] font-semibold px-2.5 py-1 rounded-full tracking-wide tabular-nums">
+                    {item.code}
+                  </span>
+                  <span class="absolute top-4 right-4 text-[10.5px] font-medium text-slate-500 bg-white/90 border border-[#E2E7EF] px-2 py-0.5 rounded-full tabular-nums">
+                    P.{item.sourcePage}
+                  </span>
+
+                  {item.images && item.images[0] ? (
+                    <img
+                      src={item.images[0]}
+                      alt={locText.title}
+                      loading="lazy"
+                      class="max-h-40 max-w-[84%] object-contain group-hover:scale-105 transition-transform duration-500"
+                    />
+                  ) : (
+                    <span class="text-xs font-medium text-slate-400">
+                      {t.drawingTab}
+                    </span>
+                  )}
+                </div>
+
+                <div class="p-6 flex-1 flex flex-col gap-4">
+                  <div class="space-y-2">
+                    <h2 class="font-display text-lg font-semibold text-[#0A0C10] leading-snug tracking-tight group-hover:text-[#0052FF] transition-colors">
+                      {locText.title}
+                    </h2>
+                    <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed line-clamp-3">
+                      {locText.summary}
+                    </p>
+                  </div>
+
+                  {previewSpecs.length > 0 && (
+                    <div class="mt-auto pt-4 border-t border-[#EDF1F7] space-y-2">
+                      {previewSpecs.map((sp: any) => (
+                        <div class="flex items-start justify-between gap-3 text-[11.5px]">
+                          <span class="text-slate-500 shrink-0">
+                            {sp.label?.[lang] || sp.label?.en || sp.key}
+                          </span>
+                          <span class="font-semibold text-[#0F172A] text-right line-clamp-1 tabular-nums">
+                            {sp.value}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
+                  )}
+                </div>
+              </a>
+
+              <!-- Action Footer -->
+              <div class="px-6 pb-6 pt-1 grid grid-cols-12 gap-2.5">
+                <button
+                  type="button"
+                  data-add-dossier={item.id}
+                  data-label-add={`+ ${t.addToCatalog}`}
+                  data-label-added={`✓ ${t.inCatalog}`}
+                  class="col-span-8 cursor-pointer rounded-xl bg-[#0A0C10] hover:bg-[#E23E1D] text-white text-xs font-semibold py-2.5 px-3 transition-colors truncate"
+                >
+                  + {t.addToCatalog}
+                </button>
+                <button
+                  type="button"
+                  data-single-pdf={item.id}
+                  class="col-span-4 cursor-pointer rounded-xl bg-[#F4F6F9] hover:bg-[#0052FF] text-[#0F172A] hover:text-white border border-[#DCE2EC] hover:border-[#0052FF] text-xs font-semibold py-2.5 px-2 transition-colors"
+                >
+                  PDF ↓
+                </button>
+              </div>
+            </article>
+          );
+        })}
+      </div>
+    </main>
+
+    <SiteFooter lang={lang} />
+    <DossierDrawer lang={lang} />
+  </body>
+</html>

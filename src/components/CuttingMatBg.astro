@@ -1,0 +1,111 @@
+---
+// Infinitely sharp pure Vector SVG Engineer's Cutting Mat / Precision Drafting Grid
+// Zero raster bloat (0 KB image assets), crisp on 4K / Retina displays
+---
+
+<div class="pointer-events-none absolute inset-0 z-0 overflow-hidden select-none" aria-hidden="true">
+  <!-- Subtle CSS millimeter grid under the vector SVG ruler overlay -->
+  <div class="absolute inset-0 tekon-mat-surface opacity-90"></div>
+
+  <!-- Vector Drafting Layer: Major/Minor Rulers, Protractor Arcs, Crosshairs & Crop Marks -->
+  <svg
+    class="absolute inset-0 w-full h-full"
+    viewBox="0 0 1440 900"
+    preserveAspectRatio="xMidYMid slice"
+    fill="none"
+    xmlns="http://www.w3.org/2000/svg"
+  >
+    <defs>
+      <linearGradient id="mat-fade" x1="0%" y1="0%" x2="0%" y2="100%">
+        <stop offset="0%" stop-color="#78b9ff" stop-opacity="0.22" />
+        <stop offset="55%" stop-color="#78b9ff" stop-opacity="0.11" />
+        <stop offset="100%" stop-color="#78b9ff" stop-opacity="0.04" />
+      </linearGradient>
+    </defs>
+
+    <!-- Outer Technical Drafting Frame -->
+    <rect x="28" y="82" width="1384" height="790" stroke="rgba(120,185,255,0.14)" stroke-width="1" />
+
+    <!-- TOP MILLIMETER RULER (along y=82) -->
+    <g stroke="rgba(120,185,255,0.22)" stroke-width="1">
+      {Array.from({ length: 69 }, (_, i) => {
+        const x = 40 + i * 20;
+        const isMajor = i % 5 === 0;
+        const h = isMajor ? 14 : 6;
+        return <line x1={x} y1={82} x2={x} y2={82 + h} stroke-opacity={isMajor ? '0.95' : '0.45'} />;
+      })}
+    </g>
+    <g fill="rgba(147,197,253,0.42)" font-family="Space Grotesk, sans-serif" font-size="9" letter-spacing="0.04em">
+      {[0, 50, 100, 150, 200, 250, 300, 350, 400, 450, 500, 550, 600, 650].map((mm, idx) => (
+        <text x={43 + idx * 100} y={108}>{String(mm).padStart(2, '0')}{idx === 0 ? ' mm' : ''}</text>
+      ))}
+    </g>
+
+    <!-- LEFT MILLIMETER RULER (along x=28) -->
+    <g stroke="rgba(120,185,255,0.22)" stroke-width="1">
+      {Array.from({ length: 39 }, (_, i) => {
+        const y = 100 + i * 20;
+        const isMajor = i % 5 === 0;
+        const w = isMajor ? 14 : 6;
+        return <line x1={28} y1={y} x2={28 + w} y2={y} stroke-opacity={isMajor ? '0.95' : '0.45'} />;
+      })}
+    </g>
+    <g fill="rgba(147,197,253,0.38)" font-family="Space Grotesk, sans-serif" font-size="8.5">
+      {[0, 50, 100, 150, 200, 250, 300, 350].map((mm, idx) => (
+        <text x={46} y={103 + idx * 100}>{String(mm).padStart(2, '0')}</text>
+      ))}
+    </g>
+
+    <!-- PROTRACTOR ANGLE ARCS (Right-Center Focal Zone) -->
+    <g stroke="rgba(120,185,255,0.13)" stroke-width="1">
+      <circle cx="1090" cy="460" r="240" stroke-dasharray="4 6" />
+      <circle cx="1090" cy="460" r="340" stroke-opacity="0.65" />
+      <circle cx="1090" cy="460" r="140" stroke-opacity="0.55" />
+      <!-- 30° / 45° / 60° Angle Guide Rays -->
+      <line x1="1090" y1="460" x2="1405" y2="278" stroke-dasharray="6 8" stroke-opacity="0.65" />
+      <line x1="1090" y1="460" x2="1365" y2="185" stroke-dasharray="4 8" stroke-opacity="0.5" />
+      <line x1="1090" y1="460" x2="1272" y2="145" stroke-dasharray="6 8" stroke-opacity="0.65" />
+      <line x1="1090" y1="460" x2="775" y2="642" stroke-dasharray="6 8" stroke-opacity="0.35" />
+    </g>
+    <g fill="rgba(147,197,253,0.34)" font-family="Space Grotesk, sans-serif" font-size="9">
+      <text x="1340" y="294">30°</text>
+      <text x="1310" y="216">45°</text>
+      <text x="1238" y="168">60°</text>
+      <text x="1098" y="214">90°</text>
+    </g>
+
+    <!-- Calibration Crosshairs (+) -->
+    <g stroke="rgba(147,197,253,0.28)" stroke-width="1">
+      {[
+        [240, 220],
+        [640, 220],
+        [1040, 220],
+        [240, 520],
+        [640, 520],
+        [1090, 460],
+        [1240, 620],
+      ].map(([cx, cy]) => (
+        <g>
+          <line x1={cx - 8} y1={cy} x2={cx + 8} y2={cy} />
+          <line x1={cx} y1={cy - 8} x2={cx} y2={cy + 8} />
+          <circle cx={cx} cy={cy} r="2.5" stroke-opacity="0.7" />
+        </g>
+      ))}
+    </g>
+
+    <!-- Corner Tolerance Crop Marks (Precision Blue & Subtle Amber) -->
+    <g stroke="rgba(96,165,250,0.48)" stroke-width="1.5">
+      <path d="M28 102 V82 H48" />
+      <path d="M1392 82 H1412 V102" />
+      <path d="M28 852 V872 H48" />
+      <path d="M1392 872 H1412 V852" />
+    </g>
+    <g fill="rgba(147,197,253,0.32)" font-family="Space Grotesk, sans-serif" font-size="8.5" letter-spacing="0.12em">
+      <text x="1220" y="860">GRID 10 / 50 MM · TOL ±0.1</text>
+      <text x="48" y="860">TEKON PRECISION MAT · DIN / IEC</text>
+    </g>
+
+    <!-- Subtle Horizontal Datum Accent Line -->
+    <line x1="28" y1="680" x2="1412" y2="680" stroke="url(#mat-fade)" stroke-width="1" />
+  </svg>
+</div>

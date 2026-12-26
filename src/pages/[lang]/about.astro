@@ -1,0 +1,290 @@
+---
+import '../../styles/global.css';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import DossierDrawer from '../../components/DossierDrawer.astro';
+import CuttingMatBg from '../../components/CuttingMatBg.astro';
+import SeoHead from '../../components/SeoHead.astro';
+import { CONTACT, LOCALES, UI, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Locale };
+const t = UI[lang];
+
+const COPY: Record<Locale, {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  storyTitle: string;
+  storyP1: string;
+  storyP2: string;
+  missionTitle: string;
+  missionBody: string;
+  visionTitle: string;
+  visionBody: string;
+  valuesTitle: string;
+  values: { title: string; desc: string }[];
+  sectorsTitle: string;
+  sectorsList: string[];
+  ctaTitle: string;
+  ctaBtn: string;
+}> = {
+  en: {
+    eyebrow: 'About Tekon · Est. 2009',
+    title: 'Engineering precision measurement & control since 2009.',
+    lead: 'Founded in Bursa, Türkiye by experienced electronics and industrial control engineers, TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti. delivers 100% in-house R&D, hardware, embedded software, and custom sensor manufacturing.',
+    storyTitle: '100% In-House Hardware, Firmware & Mechanical R&D',
+    storyP1: 'From day one, every PID controller, programmable temperature/humidity/pressure transmitter, DIN-rail converter, and custom thermocouple/RTD sensor has been engineered and manufactured internally under ISO 9001 quality management and IEC 60584 / IEC 60751 standards.',
+    storyP2: 'Our 40+ engineering and production specialists support mission-critical facilities across Europe and globally—combining CNC thermowell machining, ceramic metallurgy, automated SMT electronics, and agile prototype-to-OEM production.',
+    missionTitle: 'Mission',
+    missionBody: 'To design and manufacture reliable, high-precision measurement and control technologies that make industrial processes safer, more energy-efficient, and globally competitive.',
+    visionTitle: 'Vision',
+    visionBody: 'To stand as a trusted European engineering partner for industrial instrumentation—setting benchmarks in custom aerospace, kiln, and process sensing innovation.',
+    valuesTitle: 'Six Core Engineering Values',
+    values: [
+      { title: 'Respect for Nature & Human Safety', desc: 'Sustainable, fail-safe process control designed to protect operators and minimize industrial emissions.' },
+      { title: 'Integrity & Transparency', desc: 'Honest technical guidance, traceable specifications, and long-term engineering partnerships.' },
+      { title: 'Continuous R&D & Innovation', desc: 'Dedicated internal hardware, embedded firmware, and sensor geometry development.' },
+      { title: 'Strict Standards Compliance', desc: 'ISO 9001 quality management aligned with IEC 60584, IEC 60751, and DIN norms.' },
+      { title: 'Speed & Precision Lead Times', desc: 'High stock readiness for standard series and agile turnaround for bespoke CAD assemblies.' },
+      { title: 'Continuous Engineering Training', desc: 'Ongoing investment in technical mastery across electronics, metallurgy, and calibration.' },
+    ],
+    sectorsTitle: 'Industrial Footprint',
+    sectorsList: ['Iron & Steel', 'Aerospace & Defense', 'Cement & Mining', 'Ceramics & Glass', 'Petrochemical', 'Plastics & Injection', 'Automotive', 'Energy & Power', 'Textile', 'Food & Hygienic'],
+    ctaTitle: 'Partner with our European engineering desk.',
+    ctaBtn: 'Contact Serkan Uysal',
+  },
+  de: {
+    eyebrow: 'Über Tekon · Gegr. 2009',
+    title: 'Präzise Mess- und Regeltechnik seit 2009.',
+    lead: 'Gegründet 2009 in Bursa, Türkei von erfahrenen Elektronik- und Regelungstechnik-Ingenieuren, steht TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti. für 100% eigene Hard- und Software-F&E sowie kundenspezifische Sensorfertigung.',
+    storyTitle: '100% Eigene Hard-, Firmware- & Sensor-Entwicklung',
+    storyP1: 'Jeder PID-Regler, programmierbare Temperatur-, Feuchte- und Drucktransmitter sowie jedes Thermoelement und Pt100 wird intern unter ISO 9001 sowie IEC 60584 / IEC 60751 gefertigt.',
+    storyP2: 'Über 40 Spezialisten beliefern führende Werke in Europa und weltweit – mit CNC-Schutzrohrfertigung, Keramikmetallurgie und eigener SMT-Elektronikproduktion.',
+    missionTitle: 'Mission',
+    missionBody: 'Zuverlässige, hochpräzise Mess- und Regeltechnik zu entwickeln, die industrielle Prozesse sicherer, effizienter und wettbewerbsfähiger macht.',
+    visionTitle: 'Vision',
+    visionBody: 'Ein führender europäischer Engineering-Partner für industrielle Sensorik und kundenspezifische Luftfahrt- sowie Hochtemperaturlösungen zu sein.',
+    valuesTitle: 'Unsere sechs Kernwerte',
+    values: [
+      { title: 'Respekt vor Natur & Sicherheit', desc: 'Nachhaltige, ausfallsichere Prozessregelung zum Schutz von Mensch und Umwelt.' },
+      { title: 'Integrität & Transparenz', desc: 'Ehrliche technische Beratung und verlässliche, langfristige Partnerschaften.' },
+      { title: 'Kontinuierliche F&E & Innovation', desc: 'Interne Entwicklung von Elektronik, Firmware und maßgeschneiderter Sensormechanik.' },
+      { title: 'Strenge Normenkonformität', desc: 'ISO-9001-Qualitätsmanagement nach IEC 60584, IEC 60751 und DIN-Standards.' },
+      { title: 'Schnelligkeit & Lieferpräzision', desc: 'Hohe Lagerverfügbarkeit und agile Sonderfertigung nach technischen Zeichnungen.' },
+      { title: 'Kontinuierliche Weiterbildung', desc: 'Stetige Qualifizierung in Elektronik, Metallurgie und Messtechnik.' },
+    ],
+    sectorsTitle: 'Industrielle Branchen',
+    sectorsList: ['Stahl & Gießerei', 'Luftfahrt & Verteidigung', 'Zement & Bergbau', 'Keramik & Glas', 'Petrochemie', 'Kunststoff & Spritzguss', 'Automobilindustrie', 'Energie', 'Textil', 'Lebensmittel'],
+    ctaTitle: 'Sprechen Sie mit unserem Europa-Team.',
+    ctaBtn: 'Serkan Uysal kontaktieren',
+  },
+  es: {
+    eyebrow: 'Sobre Tekon · Est. 2009',
+    title: 'Ingeniería de precisión en medición y control desde 2009.',
+    lead: 'Fundada en 2009 en Bursa, Turquía por ingenieros de electrónica y control industrial, TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti. desarrolla el 100% de su hardware, firmware y sensores internamente.',
+    storyTitle: '100% I+D Propio en Hardware, Software y Sensores',
+    storyP1: 'Cada controlador PID, transmisor programable de temperatura, humedad o presión y cada termopar o sonda Pt100 se diseña y fabrica bajo ISO 9001 y normas IEC 60584 / IEC 60751.',
+    storyP2: 'Más de 40 especialistas respaldan plantas líderes en Europa y el mundo combinando mecanizado CNC, metalurgia cerámica y electrónica SMT propia.',
+    missionTitle: 'Misión',
+    missionBody: 'Diseñar y fabricar tecnologías de medición y control fiables que hagan los procesos industriales más seguros, eficientes y competitivos.',
+    visionTitle: 'Visión',
+    visionBody: 'Consolidarnos como socio europeo de referencia en instrumentación industrial y sensórica especial para hornos y sector aeroespacial.',
+    valuesTitle: 'Nuestros seis valores fundamentales',
+    values: [
+      { title: 'Respeto por la Naturaleza y Seguridad', desc: 'Control industrial sostenible diseñado para proteger a las personas y el entorno.' },
+      { title: 'Integridad y Transparencia', desc: 'Asesoramiento honesto y alianzas técnicas a largo plazo.' },
+      { title: 'I+D e Innovación Continua', desc: 'Desarrollo propio de hardware, firmware y geometrías de sensor a medida.' },
+      { title: 'Cumplimiento Estricto de Normas', desc: 'Gestión de calidad ISO 9001 alineada con IEC 60584, IEC 60751 y DIN.' },
+      { title: 'Rapidez y Precisión en Entregas', desc: 'Alta disponibilidad de stock y agilidad en fabricación especial bajo plano.' },
+      { title: 'Formación Técnica Continua', desc: 'Inversión constante en excelencia electrónica, metalúrgica y metrológica.' },
+    ],
+    sectorsTitle: 'Presencia Industrial',
+    sectorsList: ['Siderurgia', 'Aeroespacial y Defensa', 'Cemento', 'Cerámica y Vidrio', 'Petroquímica', 'Plástico e Inyección', 'Automoción', 'Energía', 'Textil', 'Alimentación'],
+    ctaTitle: 'Contacte con nuestra oficina europea.',
+    ctaBtn: 'Contactar a Serkan Uysal',
+  },
+  fr: {
+    eyebrow: 'À propos · Fondée en 2009',
+    title: 'Ingénierie de précision en mesure et contrôle depuis 2009.',
+    lead: 'Fondée en 2009 à Bursa, Turquie par des ingénieurs en électronique et automatisme, TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti. maîtrise 100% de sa R&D matérielle, logicielle et mécanique.',
+    storyTitle: '100% R&D Interne Matériel, Logiciel & Capteurs',
+    storyP1: 'Chaque régulateur PID, transmetteur programmable et capteur thermocouple/RTD est conçu et produit en interne selon ISO 9001, IEC 60584 et IEC 60751.',
+    storyP2: 'Plus de 40 spécialistes accompagnent les sites industriels majeurs en Europe grâce à notre usinage CNC, métallurgie céramique et lignes SMT.',
+    missionTitle: 'Mission',
+    missionBody: 'Concevoir des technologies de mesure fiables et précises rendant les procédés industriels plus sûrs, plus sobres et plus compétitifs.',
+    visionTitle: 'Vision',
+    visionBody: 'Être un partenaire européen de confiance en instrumentation industrielle et capteurs sur mesure.',
+    valuesTitle: 'Nos six valeurs fondamentales',
+    values: [
+      { title: 'Nature & Sécurité Humaine', desc: 'Régulation industrielle durable protégeant les opérateurs et l’environnement.' },
+      { title: 'Intégrité & Transparence', desc: 'Conseil technique honnête et partenariats durables.' },
+      { title: 'R&D & Innovation Continue', desc: 'Développement interne électronique, logiciel embarqué et capteurs.' },
+      { title: 'Conformité Normative', desc: 'Qualité ISO 9001 alignée sur IEC 60584, IEC 60751 et DIN.' },
+      { title: 'Rapidité & Précision', desc: 'Disponibilité sur stock et réactivité sur les plans spéciaux.' },
+      { title: 'Formation Continue', desc: 'Excellence technique constante en électronique et métrologie.' },
+    ],
+    sectorsTitle: 'Empreinte Industrielle',
+    sectorsList: ['Sidérurgie', 'Aéronautique & Défense', 'Ciment', 'Céramique & Verre', 'Pétrochimie', 'Plasturgie', 'Automobile', 'Énergie', 'Textile', 'Agroalimentaire'],
+    ctaTitle: 'Échangez avec notre équipe Europe.',
+    ctaBtn: 'Contacter Serkan Uysal',
+  },
+  it: {
+    eyebrow: 'Chi Siamo · Dal 2009',
+    title: 'Ingegneria di precisione per misura e controllo dal 2009.',
+    lead: 'Fondata nel 2009 a Bursa, Turchia da ingegneri elettronici e del controllo industriale, TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti. realizza internamente il 100% di hardware, software e sensori.',
+    storyTitle: '100% R&S Interna Hardware, Firmware & Sensori',
+    storyP1: 'Ogni regolatore PID, trasmettitore programmabile e sensore termocoppia/RTD è progettato e costruito internamente secondo ISO 9001, IEC 60584 e IEC 60751.',
+    storyP2: 'Oltre 40 specialisti supportano stabilimenti leader in Europa con lavorazione CNC, metallurgia ceramica ed elettronica SMT proprietaria.',
+    missionTitle: 'Missione',
+    missionBody: 'Progettare tecnologie di misura affidabili che rendano i processi industriali più sicuri, efficienti e competitivi.',
+    visionTitle: 'Visione',
+    visionBody: 'Essere un partner europeo di riferimento nella strumentazione industriale e nei sensori custom ad alta temperatura.',
+    valuesTitle: 'I nostri sei valori fondamentali',
+    values: [
+      { title: 'Rispetto per Natura e Sicurezza', desc: 'Controllo di processo sostenibile per la tutela di operatori e ambiente.' },
+      { title: 'Integrità e Trasparenza', desc: 'Consulenza tecnica trasparente e partnership di lungo periodo.' },
+      { title: 'R&S e Innovazione Continua', desc: 'Sviluppo interno di elettronica, firmware e geometrie speciali.' },
+      { title: 'Conformità agli Standard', desc: 'Sistema qualità ISO 9001 conforme a IEC 60584, IEC 60751 e DIN.' },
+      { title: 'Rapidità e Precisione', desc: 'Pronta consegna su serie standard e agilità su progetti speciali.' },
+      { title: 'Formazione Continua', desc: 'Crescita costante in elettronica, metallurgia e calibrazione.' },
+    ],
+    sectorsTitle: 'Settori Serviti',
+    sectorsList: ['Siderurgia', 'Aerospazio e Difesa', 'Cemento', 'Ceramica e Vetro', 'Petrolchimico', 'Plastica e Stampaggio', 'Automotive', 'Energia', 'Tessile', 'Alimentare'],
+    ctaTitle: 'Contatta il nostro ufficio europeo.',
+    ctaBtn: 'Contatta Serkan Uysal',
+  },
+  tr: {
+    eyebrow: 'Hakkımızda · Kuruluş 2009',
+    title: '2009’dan bu yana hassas ölçüm ve kontrol mühendisliği.',
+    lead: 'Deneyimli elektronik ve endüstriyel kontrol mühendisleri tarafından 2009 yılında Bursa’da kurulan TEKON Teknolojik Endüstriyel Kontrol Sistemleri Ltd. Şti., %100 yerli donanım, gömülü yazılım Ar-Ge ve sensör üretimi gerçekleştirmektedir.',
+    storyTitle: '%100 Yerli Donanım, Yazılım ve Mekanik Sensör Ar-Ge’si',
+    storyP1: 'İlk günden bu yana tüm PID kontrol cihazları, programlanabilir sıcaklık/nem/basınç transmitterleri, sinyal dönüştürücüler ve özel termokupl/RTD sensörleri ISO 9001 kalite yönetimi ve IEC 60584 / IEC 60751 standartları altında kendi tesisimizde üretilmektedir.',
+    storyP2: '40+ mühendislik ve üretim uzmanımızla demir-çelikten savunma ve havacılığa, seramik fırınlarından gıda tesislerine kadar ağır sanayiye yüksek hassasiyetli çözümler sunuyoruz.',
+    missionTitle: 'Misyonumuz',
+    missionBody: 'Endüstriyel süreçleri daha güvenli, daha verimli ve küresel ölçekte rekabetçi kılan yüksek hassasiyetli ölçüm ve kontrol teknolojileri tasarlayıp üretmek.',
+    visionTitle: 'Vizyonumuz',
+    visionBody: 'Endüstriyel enstrümantasyon ve özel Ar-Ge sensör çözümlerinde Avrupa’nın ve dünyanın güvenilir mühendislik ortağı olmak.',
+    valuesTitle: 'Altı Temel Değerimiz',
+    values: [
+      { title: 'Doğaya ve İnsan Güvenliğine Saygı', desc: 'Çalışan güvenliğini ve sürdürülebilir enerji verimliliğini gözeten kontrol sistemleri.' },
+      { title: 'Dürüstlük ve Şeffaflık', desc: 'Güvenilir teknik danışmanlık ve uzun vadeli mühendislik iş birlikleri.' },
+      { title: 'Sürekli Ar-Ge ve İnovasyon', desc: 'Tamamen kurum içi donanım, gömülü yazılım ve sensör tasarımı.' },
+      { title: 'Standartlara Tam Uyum', desc: 'ISO 9001 kalite yönetimi ile IEC 60584, IEC 60751 ve DIN normlarına bağlılık.' },
+      { title: 'Hız ve Termin Hassasiyeti', desc: 'Standart ürünlerde yüksek stok gücü ve özel üretimlerde çevik teslimat.' },
+      { title: 'Sürekli Mühendislik Eğitimi', desc: 'Elektronik, metalürji ve kalibrasyon alanlarında kesintisiz yetkinlik yatırımı.' },
+    ],
+    sectorsTitle: 'Endüstriyel Etki Alanımız',
+    sectorsList: ['Demir-Çelik', 'Savunma & Havacılık', 'Çimento & Maden', 'Seramik & Cam', 'Petrokimya', 'Plastik & Enjeksiyon', 'Otomotiv', 'Enerji', 'Tekstil', 'Gıda & Hijyen'],
+    ctaTitle: 'Avrupa operasyon ekibimizle iletişime geçin.',
+    ctaBtn: 'Serkan Uysal ile İletişim',
+  },
+};
+
+const c = COPY[lang];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <SeoHead
+      lang={lang}
+      title={`${t.navAbout} — ${CONTACT.legalName}`}
+      description={c.lead}
+      path="about"
+    />
+  </head>
+  <body class="bg-white text-[#0F172A]">
+    <SiteHeader lang={lang} currentPath="about" />
+
+    <!-- Hero -->
+    <section class="tekon-hero pt-32 pb-20 sm:pt-38 sm:pb-24 px-5 sm:px-8">
+      <CuttingMatBg />
+      <div class="max-w-7xl mx-auto relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <div class="lg:col-span-7 space-y-6">
+          <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#93C5FD]">{c.eyebrow}</p>
+          <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.05] text-white">
+            {c.title}
+          </h1>
+          <p class="text-base sm:text-lg text-slate-200/85 leading-relaxed max-w-2xl">
+            {c.lead}
+          </p>
+        </div>
+        <div class="lg:col-span-5">
+          <div class="rounded-3xl overflow-hidden border border-[#78B9FF]/25 shadow-2xl bg-[#060E1A]">
+            <img src="/img/biz-kimiz.png" alt="Tekon Engineering & R&D Facility" class="w-full aspect-square object-cover" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story + Mission/Vision -->
+    <section class="py-20 sm:py-24 px-5 sm:px-8 bg-white border-b border-[#E2E7EF]">
+      <div class="max-w-7xl mx-auto space-y-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+          <div class="lg:col-span-6 space-y-5">
+            <h2 class="font-display text-3xl sm:text-4xl font-semibold text-[#060E1A] leading-tight">{c.storyTitle}</h2>
+            <p class="text-base text-slate-600 leading-relaxed">{c.storyP1}</p>
+            <p class="text-base text-slate-600 leading-relaxed">{c.storyP2}</p>
+          </div>
+          <div class="lg:col-span-6 grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div class="rounded-2xl bg-[#060E1A] text-white p-7 space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#60A5FA]">{c.missionTitle}</p>
+              <p class="text-sm text-slate-200 leading-relaxed">{c.missionBody}</p>
+            </div>
+            <div class="rounded-2xl bg-[#F4F6F9] border border-[#E2E7EF] p-7 space-y-3">
+              <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#0052FF]">{c.visionTitle}</p>
+              <p class="text-sm text-slate-700 leading-relaxed">{c.visionBody}</p>
+            </div>
+            <div class="sm:col-span-2 rounded-2xl overflow-hidden border border-[#E2E7EF] grid grid-cols-2 bg-[#060E1A]">
+              <img src="/img/serial-adapter.png" alt="Tekon Hardware Engineering" class="h-44 w-full object-cover" />
+              <img src="/img/humidity-sensor.png" alt="Tekon Precision Humidity & Temperature Sensors" class="h-44 w-full object-cover" />
+            </div>
+          </div>
+        </div>
+
+        <!-- 6 Core Values -->
+        <div class="space-y-8">
+          <h2 class="font-display text-3xl sm:text-4xl font-semibold text-[#060E1A]">{c.valuesTitle}</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+            {c.values.map((v, idx) => (
+              <div class="rounded-2xl border border-[#E2E7EF] bg-[#F4F6F9] p-6 space-y-2.5 hover:bg-white hover:border-[#0052FF]/40 transition-all">
+                <span class="inline-flex w-8 h-8 rounded-lg bg-[#0052FF]/10 text-[#0052FF] font-display text-xs font-bold items-center justify-center tabular-nums">
+                  {String(idx + 1).padStart(2, '0')}
+                </span>
+                <h3 class="font-display text-lg font-semibold text-[#060E1A]">{v.title}</h3>
+                <p class="text-sm text-slate-600 leading-relaxed">{v.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        <!-- Sectors -->
+        <div class="rounded-3xl bg-[#060E1A] text-white p-8 sm:p-12 space-y-6">
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold">{c.sectorsTitle}</h2>
+          <div class="flex flex-wrap gap-2.5">
+            {c.sectorsList.map((s) => (
+              <span class="px-4 py-2 rounded-full bg-white/[0.06] border border-[#78B9FF]/25 text-sm font-medium text-slate-200">
+                {s}
+              </span>
+            ))}
+          </div>
+        </div>
+
+        <!-- Bottom CTA -->
+        <div class="flex flex-col sm:flex-row items-start sm:items-center justify-between gap-6 pt-4">
+          <h2 class="font-display text-2xl sm:text-3xl font-semibold text-[#060E1A]">{c.ctaTitle}</h2>
+          <a href={`/${lang}/contact`} class="btn-signal px-7 py-3.5 rounded-full text-sm tracking-wide">
+            {c.ctaBtn} →
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <SiteFooter lang={lang} />
+    <DossierDrawer lang={lang} />
+  </body>
+</html>

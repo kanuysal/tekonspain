@@ -1,0 +1,268 @@
+---
+import '../../styles/global.css';
+import SiteHeader from '../../components/SiteHeader.astro';
+import SiteFooter from '../../components/SiteFooter.astro';
+import DossierDrawer from '../../components/DossierDrawer.astro';
+import CuttingMatBg from '../../components/CuttingMatBg.astro';
+import SeoHead from '../../components/SeoHead.astro';
+import { CONTACT, LOCALES, UI, type Locale } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LOCALES.map((lang) => ({ params: { lang } }));
+}
+
+const { lang } = Astro.params as { lang: Locale };
+const t = UI[lang];
+
+const COPY: Record<Locale, {
+  eyebrow: string;
+  title: string;
+  lead: string;
+  euTag: string;
+  euTitle: string;
+  euSub: string;
+  callBtn: string;
+  waBtn: string;
+  hqTag: string;
+  hqTitle: string;
+  addrLabel: string;
+  phoneLabel: string;
+  faxLabel: string;
+  emailLabel: string;
+  mapBtn: string;
+}> = {
+  en: {
+    eyebrow: 'Global Contact',
+    title: 'Direct access to European sales & factory engineering.',
+    lead: 'Whether you need a single custom CAD thermocouple or OEM production volume, reach out directly to our European desk or our Bursa headquarters.',
+    euTag: 'European Operations & International Sales',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Direct Technical Quotes, Export & OEM Partnerships',
+    callBtn: 'Call Directly',
+    waBtn: 'Message on WhatsApp',
+    hqTag: 'Headquarters, R&D & Manufacturing Plant',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Address',
+    phoneLabel: 'Phone',
+    faxLabel: 'Fax',
+    emailLabel: 'Email',
+    mapBtn: 'Open in Google Maps',
+  },
+  de: {
+    eyebrow: 'Kontakt weltweit',
+    title: 'Direkter Kontakt zu Europa-Vertrieb & Werks-Engineering.',
+    lead: 'Ob einzelner Sonderfühler nach CAD-Zeichnung oder OEM-Serienbedarf – wenden Sie sich direkt an unseren Europa-Ansprechpartner oder unser Werk in Bursa.',
+    euTag: 'Europa-Operationen & Internationaler Vertrieb',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Technische Angebote, Export & OEM-Partnerschaften',
+    callBtn: 'Direkt anrufen',
+    waBtn: 'WhatsApp schreiben',
+    hqTag: 'Hauptsitz, F&E & Produktionswerk',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Adresse',
+    phoneLabel: 'Telefon',
+    faxLabel: 'Fax',
+    emailLabel: 'E-Mail',
+    mapBtn: 'In Google Maps öffnen',
+  },
+  es: {
+    eyebrow: 'Contacto Global',
+    title: 'Acceso directo a ventas Europa e ingeniería de fábrica.',
+    lead: 'Tanto para un termopar especial bajo plano CAD como para volumen OEM, contacte directamente con nuestra oficina europea o nuestra planta central en Bursa.',
+    euTag: 'Operaciones Europa y Ventas Internacionales',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Ofertas Técnicas, Exportación y Acuerdos OEM',
+    callBtn: 'Llamar ahora',
+    waBtn: 'Escribir por WhatsApp',
+    hqTag: 'Sede Central, I+D y Planta de Producción',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Dirección',
+    phoneLabel: 'Teléfono',
+    faxLabel: 'Fax',
+    emailLabel: 'Correo',
+    mapBtn: 'Abrir en Google Maps',
+  },
+  fr: {
+    eyebrow: 'Contact International',
+    title: 'Accès direct aux ventes Europe et à l’ingénierie usine.',
+    lead: 'Pour un capteur spécial sur plan CAO ou une série OEM, contactez directement notre bureau européen ou notre usine de Bursa.',
+    euTag: 'Opérations Europe & Ventes Internationales',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Devis Techniques, Export & Partenariats OEM',
+    callBtn: 'Appeler',
+    waBtn: 'Écrire sur WhatsApp',
+    hqTag: 'Siège Social, R&D & Usine',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Adresse',
+    phoneLabel: 'Téléphone',
+    faxLabel: 'Fax',
+    emailLabel: 'E-mail',
+    mapBtn: 'Ouvrir dans Google Maps',
+  },
+  it: {
+    eyebrow: 'Contatti Globali',
+    title: 'Accesso diretto a vendite Europa e ingegneria di stabilimento.',
+    lead: 'Per un sensore speciale su disegno CAD o lotti OEM, contatta direttamente il nostro ufficio europeo o lo stabilimento di Bursa.',
+    euTag: 'Operazioni Europa e Vendite Internazionali',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Offerte Tecniche, Export & Partnership OEM',
+    callBtn: 'Chiama ora',
+    waBtn: 'Scrivi su WhatsApp',
+    hqTag: 'Sede Centrale, R&S e Stabilimento',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Indirizzo',
+    phoneLabel: 'Telefono',
+    faxLabel: 'Fax',
+    emailLabel: 'Email',
+    mapBtn: 'Apri in Google Maps',
+  },
+  tr: {
+    eyebrow: 'İletişim',
+    title: 'Avrupa satış ve fabrika mühendisliğine doğrudan ulaşın.',
+    lead: 'Tekil özel tasarım sensör taleplerinizden OEM seri üretim projelerinize kadar doğrudan Avrupa operasyon yetkilimize veya Bursa genel merkezimize ulaşabilirsiniz.',
+    euTag: 'Avrupa Operasyonları & Uluslararası Satış',
+    euTitle: 'Serkan Uysal',
+    euSub: 'Teknik Teklif, İhracat ve OEM İş Birlikleri',
+    callBtn: 'Doğrudan Ara',
+    waBtn: 'WhatsApp ile Yaz',
+    hqTag: 'Genel Merkez, Ar-Ge & Üretim Tesisi',
+    hqTitle: CONTACT.legalName,
+    addrLabel: 'Adres',
+    phoneLabel: 'Telefon',
+    faxLabel: 'Faks',
+    emailLabel: 'E-posta',
+    mapBtn: 'Google Haritalarda Aç',
+  },
+};
+
+const c = COPY[lang];
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <SeoHead
+      lang={lang}
+      title={`${t.navContact} — TEKON`}
+      description={c.lead}
+      path="contact"
+    />
+  </head>
+  <body class="bg-white text-[#0F172A]">
+    <SiteHeader lang={lang} currentPath="contact" />
+
+    <!-- Hero -->
+    <section class="tekon-hero pt-32 pb-20 sm:pt-38 sm:pb-24 px-5 sm:px-8">
+      <CuttingMatBg />
+      <div class="max-w-7xl mx-auto relative z-10 space-y-5">
+        <p class="text-xs font-semibold uppercase tracking-[0.2em] text-[#93C5FD]">{c.eyebrow}</p>
+        <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight leading-[1.05] text-white max-w-4xl">
+          {c.title}
+        </h1>
+        <p class="text-base sm:text-lg text-slate-200/85 leading-relaxed max-w-2xl">
+          {c.lead}
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Cards -->
+    <main class="py-20 px-5 sm:px-8 bg-[#F4F6F9]">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-8">
+        <!-- EU Operations Card -->
+        <div class="lg:col-span-6 rounded-3xl bg-[#060E1A] text-white p-8 sm:p-10 flex flex-col justify-between gap-8 relative overflow-hidden border border-[#78B9FF]/25 shadow-xl">
+          <div class="space-y-4 relative z-10">
+            <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#93C5FD] bg-[#0052FF]/25 border border-[#78B9FF]/35 px-3 py-1 rounded-full">
+              {c.euTag}
+            </span>
+            <h2 class="font-display text-3xl sm:text-4xl font-semibold">{c.euTitle}</h2>
+            <p class="text-sm text-slate-300">{c.euSub}</p>
+
+            <div class="pt-4 space-y-2 border-t border-white/10">
+              <p class="text-xs uppercase tracking-wider text-slate-400">Direct Phone / WhatsApp</p>
+              <a
+                href={CONTACT.euTel}
+                class="block font-display text-2xl sm:text-3xl font-semibold text-white hover:text-[#60A5FA] transition-colors tabular-nums"
+              >
+                {CONTACT.euPhoneDisplay}
+              </a>
+              <p class="text-sm text-[#93C5FD]">{CONTACT.euWeb}</p>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-3 relative z-10">
+            <a
+              href={CONTACT.euWhatsApp}
+              target="_blank"
+              rel="noreferrer"
+              class="btn-signal inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm tracking-wide"
+            >
+              <span>{c.waBtn}</span>
+              <span>→</span>
+            </a>
+            <a
+              href={CONTACT.euTel}
+              class="inline-flex items-center gap-2 px-6 py-3.5 rounded-full text-sm font-semibold border border-[#78B9FF]/35 bg-white/5 hover:bg-[#0052FF]/30 transition-colors"
+            >
+              <span>{c.callBtn}</span>
+            </a>
+          </div>
+        </div>
+
+        <!-- HQ & Factory Card -->
+        <div class="lg:col-span-6 rounded-3xl bg-white border border-[#E2E7EF] p-8 sm:p-10 flex flex-col justify-between gap-8 shadow-sm">
+          <div class="space-y-5">
+            <span class="inline-block text-[11px] font-semibold uppercase tracking-[0.18em] text-[#0052FF] bg-[#E8F0FF] px-3 py-1 rounded-full">
+              {c.hqTag}
+            </span>
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold text-[#060E1A] leading-snug">
+              {c.hqTitle}
+            </h2>
+
+            <div class="divide-y divide-[#EDF1F7] text-sm">
+              <div class="py-3.5 grid grid-cols-12 gap-3">
+                <span class="col-span-4 text-slate-500 font-medium">{c.addrLabel}</span>
+                <span class="col-span-8 text-[#060E1A] font-semibold">{CONTACT.hqAddress}</span>
+              </div>
+              <div class="py-3.5 grid grid-cols-12 gap-3">
+                <span class="col-span-4 text-slate-500 font-medium">{c.phoneLabel}</span>
+                <a href={CONTACT.hqPhoneTel} class="col-span-8 text-[#060E1A] font-semibold hover:text-[#0052FF] tabular-nums">
+                  {CONTACT.hqPhone}
+                </a>
+              </div>
+              <div class="py-3.5 grid grid-cols-12 gap-3">
+                <span class="col-span-4 text-slate-500 font-medium">{c.faxLabel}</span>
+                <span class="col-span-8 text-[#060E1A] font-semibold tabular-nums">{CONTACT.hqFax}</span>
+              </div>
+              <div class="py-3.5 grid grid-cols-12 gap-3">
+                <span class="col-span-4 text-slate-500 font-medium">{c.emailLabel}</span>
+                <a href={`mailto:${CONTACT.hqEmail}`} class="col-span-8 text-[#0052FF] font-semibold hover:underline">
+                  {CONTACT.hqEmail}
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href={CONTACT.mapsUrl}
+            target="_blank"
+            rel="noreferrer"
+            class="inline-flex items-center justify-center gap-2 rounded-full bg-[#060E1A] hover:bg-[#0052FF] text-white px-6 py-3.5 text-sm font-semibold transition-colors"
+          >
+            <span>{c.mapBtn}</span>
+            <span>↗</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Visual Banner Strip -->
+      <div class="max-w-7xl mx-auto mt-10 rounded-3xl overflow-hidden bg-[#060E1A] border border-[#E2E7EF] grid grid-cols-1 md:grid-cols-3">
+        <img src="/img/biz-kimiz.png" alt="Tekon R&D Plant" class="h-56 w-full object-cover opacity-85" />
+        <img src="/img/advanced-process-controller.png" alt="Tekon Process Controls" class="h-56 w-full object-cover opacity-85" />
+        <img src="/img/level-transmitter.png" alt="Tekon Level & Pressure" class="h-56 w-full object-cover opacity-85" />
+      </div>
+    </main>
+
+    <SiteFooter lang={lang} />
+    <DossierDrawer lang={lang} />
+  </body>
+</html>

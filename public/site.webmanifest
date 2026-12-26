@@ -1,0 +1,21 @@
+{
+  "name": "TEKON Industrial Sensing & Control",
+  "short_name": "TEKON",
+  "description": "Industrial temperature, pressure, level & process instrumentation engineered under ISO 9001.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060E1A",
+  "theme_color": "#060E1A",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

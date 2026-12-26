@@ -1,0 +1,90 @@
+---
+import { LOCALES, UI, type Locale } from '../lib/i18n';
+
+interface Props {
+  lang: Locale;
+  solidInitial?: boolean;
+  currentPath?: string;
+}
+
+const { lang, solidInitial = false, currentPath = '' } = Astro.props;
+const t = UI[lang];
+---
+
+<header
+  id="tekon-navbar"
+  class={`tekon-nav fixed top-0 inset-x-0 z-50 ${solidInitial ? 'is-solid' : 'is-transparent'}`}
+>
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-18 flex items-center justify-between gap-2 sm:gap-4">
+    <!-- Brand -->
+    <a href={`/${lang}/`} class="flex items-center gap-3 shrink-0 group">
+      <img
+        src="/brand/tekon-logo.svg"
+        alt="TEKON"
+        class="nav-logo h-5 sm:h-6 w-auto transition-all duration-300"
+      />
+      <span class="hidden xl:inline-block h-4 w-px bg-current opacity-20"></span>
+      <span class="hidden xl:inline-block text-xs font-medium tracking-wide opacity-70">
+        Europe
+      </span>
+    </a>
+
+    <!-- Primary Nav -->
+    <nav class="hidden lg:flex items-center gap-6 xl:gap-7 text-[13.5px] font-medium">
+      <a href={`/${lang}/#categories`} class="opacity-80 hover:opacity-100 hover:text-[#3B82F6] transition-all">
+        {t.navProducts}
+      </a>
+      <a href={`/${lang}/#engineering`} class="opacity-80 hover:opacity-100 hover:text-[#3B82F6] transition-all">
+        {t.navEngineering}
+      </a>
+      <a href={`/${lang}/about`} class="opacity-80 hover:opacity-100 hover:text-[#3B82F6] transition-all">
+        {t.navAbout}
+      </a>
+      <a href={`/${lang}/contact`} class="opacity-80 hover:opacity-100 hover:text-[#3B82F6] transition-all">
+        {t.navContact}
+      </a>
+    </nav>
+
+    <!-- Actions -->
+    <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+      <!-- Language Switcher -->
+      <div
+        class="flex items-center rounded-full border border-current/15 bg-current/[0.04] p-0.5 text-[10.5px] sm:text-[11px] font-semibold tracking-wide uppercase"
+        role="navigation"
+        aria-label="Language"
+      >
+        {LOCALES.map((loc) => (
+          <a
+            href={`/${loc}/${currentPath}`}
+            onclick={`document.cookie='tekon_locale=${loc};path=/;max-age=31536000'`}
+            class={`px-1.5 sm:px-2 py-1 rounded-full transition-all ${
+              loc === lang
+                ? 'bg-[#0052FF] text-white shadow-sm'
+                : 'opacity-65 hover:opacity-100'
+            }`}
+          >
+            {loc}
+          </a>
+        ))}
+      </div>
+
+      <!-- Technical Catalog Drawer Trigger -->
+      <button
+        type="button"
+        id="open-dossier-drawer"
+        class="cursor-pointer rounded-full border border-current/20 hover:border-[#E23E1D] hover:bg-[#E23E1D] hover:text-white px-2.5 sm:px-4 py-2 text-xs font-semibold flex items-center gap-2 transition-all"
+      >
+        <svg class="w-3.5 h-3.5 shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+        </svg>
+        <span class="hidden sm:inline">{t.catalogBtn}</span>
+        <span
+          id="dossier-count-badge"
+          class="bg-[#E23E1D] text-white text-[11px] font-bold min-w-[20px] h-5 px-1.5 rounded-full flex items-center justify-center tabular-nums"
+        >
+          0
+        </span>
+      </button>
+    </div>
+  </div>
+</header>

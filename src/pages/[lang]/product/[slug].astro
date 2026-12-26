@@ -1,0 +1,436 @@
+---
+import '../../../styles/global.css';
+import SiteHeader from '../../../components/SiteHeader.astro';
+import SiteFooter from '../../../components/SiteFooter.astro';
+import DossierDrawer from '../../../components/DossierDrawer.astro';
+import SeoHead from '../../../components/SeoHead.astro';
+import { LOCALES, SECTORS, UI, type Locale } from '../../../lib/i18n';
+import categories from '../../../data/categories.json';
+import catalog from '../../../data/catalog.json';
+
+export function getStaticPaths() {
+  const paths = [];
+  for (const lang of LOCALES) {
+    for (const item of catalog) {
+      paths.push({
+        params: { lang, slug: item.slug },
+        props: { product: item },
+      });
+    }
+  }
+  return paths;
+}
+
+const { lang, slug } = Astro.params as { lang: Locale; slug: string };
+const { product } = Astro.props as { product: any };
+const t = UI[lang];
+
+const catMeta = categories.find((c) => c.slug === product.category);
+const catLabel = catMeta ? (catMeta.label as Record<string, string>)[lang] || catMeta.label.en : product.category;
+const locText = (product.i18n as Record<string, { title: string; summary: string }>)[lang] || product.i18n.en;
+
+const specsTable = product.specsTable || [];
+const mainImg = product.images?.[0] || '';
+// Strict language-leak protection: NEVER display Turkish-captioned raster diagrams on non-TR locales!
+const isTr = lang === 'tr';
+const hasTurkishDraw = Boolean(product.hasTurkishTextInDrawing);
+const drawingImg = isTr
+  ? product.drawing || product.technicalSlice || ''
+  : hasTurkishDraw
+    ? ''
+    : product.drawingClean || product.drawing || '';
+const studioVisual = product.studioVisual || catMeta?.heroImage || '/img/biz-kimiz.png';
+
+const related = catalog
+  .filter((p) => p.category === product.category && p.id !== product.id)
+  .slice(0, 4);
+
+const isElectronic = [
+  'head-transmitters',
+  'rail-converters',
+  'communication-adapters',
+  'humidity-temperature-transmitters',
+  'pid-temperature-controllers',
+  'handheld-thermometers',
+  'motorized-level-sensors',
+  'pressure-transmitters',
+].includes(product.category);
+
+const quoteMsg = encodeURIComponent(
+  `Hello Serkan Uysal (Tekon EU), I would like a quotation and technical datasheet for model ${product.code} (${locText.title}).`
+);
+---
+
+<!doctype html>
+<html lang={lang}>
+  <head>
+    <SeoHead
+      lang={lang}
+      title={`${product.code} — ${locText.title} | TEKON`}
+      description={locText.summary}
+      path={`product/${slug}`}
+      ogImage={studioVisual || mainImg || `/og/og-${lang}.jpg`}
+      ogImageWidth={1024}
+      ogImageHeight={1024}
+      ogType="product"
+      productSchema={{
+        name: locText.title,
+        sku: product.code,
+        description: locText.summary,
+        image: mainImg || studioVisual || `/og/og-${lang}.jpg`,
+        category: catLabel,
+      }}
+    />
+  </head>
+  <body class="bg-white text-[#0F172A] pt-18">
+    <SiteHeader lang={lang} solidInitial={true} currentPath={`product/${slug}`} />
+
+    <!-- Breadcrumb Bar -->
+    <div class="bg-[#F4F6F9] border-b border-[#E2E7EF]">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 py-4 flex flex-wrap items-center justify-between gap-4 text-xs">
+        <nav class="flex flex-wrap items-center gap-2 text-slate-500">
+          <a href={`/${lang}/`} class="hover:text-[#0052FF] transition-colors">TEKON</a>
+          <span>/</span>
+          <a href={`/${lang}/category/${product.category}`} class="hover:text-[#0052FF] transition-colors">
+            {catLabel}
+          </a>
+          <span>/</span>
+          <span class="text-[#0A0C10] font-semibold tabular-nums">{product.code}</span>
+        </nav>
+        <span class="text-[11px] font-medium text-slate-500 tabular-nums">
+          {t.sourcePageLabel} {product.sourcePage}
+        </span>
+      </div>
+    </div>
+
+    <!-- Main Product Hero & Visual Gallery -->
+    <main class="max-w-7xl mx-auto px-5 sm:px-8 py-10 sm:py-16 space-y-16">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+        <!-- LEFT: Product Photo + Vector Technical Drawing -->
+        <div class="lg:col-span-6 space-y-5">
+          <!-- Primary Hardware Stage -->
+          <div class="product-stage rounded-3xl p-8 sm:p-12 aspect-[4/3] relative flex items-center justify-center overflow-hidden group">
+            <span class="absolute top-5 left-5 bg-[#0A0C10] text-white text-xs font-semibold px-3.5 py-1.5 rounded-full tracking-wide tabular-nums shadow-sm">
+              {product.code}
+            </span>
+            {mainImg ? (
+              <button
+                type="button"
+                data-zoom-src={mainImg}
+                data-zoom-caption={`${product.code} — ${t.photoTab}`}
+                class="w-full h-full flex items-center justify-center cursor-zoom-in"
+              >
+                <img
+                  src={mainImg}
+                  alt={locText.title}
+                  class="max-h-full max-w-full object-contain group-hover:scale-[1.03] transition-transform duration-500"
+                />
+              </button>
+            ) : (
+              <span class="text-sm text-slate-400">{t.drawingTab}</span>
+            )}
+            <span class="absolute bottom-4 right-5 text-[11px] font-medium text-slate-500 bg-white/85 px-3 py-1 rounded-full border border-[#E2E7EF]">
+              {t.zoomHint}
+            </span>
+          </div>
+
+          <!-- Technical Vector Drawing (strictly language-neutral on EN/DE/ES/FR/IT) OR Studio Schematic Card -->
+          {drawingImg ? (
+            <div class="rounded-2xl border border-[#E2E7EF] bg-white p-5 space-y-3">
+              <div class="flex items-center justify-between gap-2">
+                <h2 class="text-xs font-semibold uppercase tracking-[0.16em] text-[#0052FF]">
+                  {t.drawingHeading}
+                </h2>
+                <button
+                  type="button"
+                  data-zoom-src={drawingImg}
+                  data-zoom-caption={`${product.code} — ${t.drawingHeading}`}
+                  class="cursor-pointer text-[11px] font-semibold text-slate-600 hover:text-[#0052FF] transition-colors"
+                >
+                  Zoom ↗
+                </button>
+              </div>
+              <button
+                type="button"
+                data-zoom-src={drawingImg}
+                data-zoom-caption={`${product.code} — ${t.drawingHeading}`}
+                class="w-full cursor-zoom-in rounded-xl border border-[#EDF1F7] bg-white p-3 flex items-center justify-center hover:border-[#0052FF]/40 transition-colors"
+              >
+                <img
+                  src={drawingImg}
+                  alt={`${product.code} Technical Drawing`}
+                  class="w-full max-h-72 object-contain"
+                />
+              </button>
+            </div>
+          ) : (
+            <div class="rounded-2xl border border-[#78B9FF]/25 bg-[#060E1A] text-white overflow-hidden">
+              <div class="relative h-48 overflow-hidden">
+                <img
+                  src={studioVisual}
+                  alt={locText.title}
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-[#060E1A] via-[#060E1A]/35 to-transparent"></div>
+                <span class="absolute top-4 left-4 text-[10.5px] font-semibold uppercase tracking-[0.16em] text-[#BFDBFE] bg-[#0052FF]/35 border border-[#78B9FF]/35 px-3 py-1 rounded-full">
+                  {product.code} · IEC / DIN
+                </span>
+              </div>
+              <div class="p-6 space-y-2">
+                <h2 class="font-display text-base font-semibold text-white">
+                  {t.schematicCardTitle}
+                </h2>
+                <p class="text-xs text-slate-300 leading-relaxed">
+                  {t.schematicCardBody}
+                </p>
+              </div>
+            </div>
+          )}
+        </div>
+
+        <!-- RIGHT: Summary, Actions, Quick Highlights & Specs Table -->
+        <div class="lg:col-span-6 space-y-8">
+          <div class="space-y-4">
+            <div class="flex flex-wrap items-center gap-2">
+              <a
+                href={`/${lang}/category/${product.category}`}
+                class="text-xs font-semibold text-[#0052FF] bg-[#E8F0FF] px-3 py-1 rounded-full hover:bg-[#0052FF] hover:text-white transition-colors"
+              >
+                {catLabel}
+              </a>
+              {(product.sectors || []).slice(0, 3).map((s: string) => (
+                <span class="text-xs font-medium text-slate-600 bg-[#F4F6F9] border border-[#E2E7EF] px-2.5 py-1 rounded-full">
+                  {SECTORS[s]?.[lang] || s}
+                </span>
+              ))}
+            </div>
+
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-[2.65rem] font-semibold text-[#0A0C10] leading-[1.08] tracking-tight">
+              {locText.title}
+            </h1>
+
+            <p class="text-base text-slate-600 leading-relaxed">
+              {locText.summary}
+            </p>
+          </div>
+
+          <!-- Primary CTA Action Bar -->
+          <div class="flex flex-col sm:flex-row gap-3">
+            <button
+              type="button"
+              data-add-dossier={product.id}
+              data-label-add={`+ ${t.addToCatalog}`}
+              data-label-added={`✓ ${t.inCatalog}`}
+              class="btn-signal flex-1 cursor-pointer rounded-full px-6 py-3.5 text-sm tracking-wide flex items-center justify-center gap-2"
+            >
+              + {t.addToCatalog}
+            </button>
+            <button
+              type="button"
+              data-single-pdf={product.id}
+              class="flex-1 cursor-pointer rounded-full px-6 py-3.5 text-sm font-semibold bg-[#0A0C10] hover:bg-[#0052FF] text-white transition-colors flex items-center justify-center gap-2"
+            >
+              <span>↓ {t.downloadDatasheet}</span>
+            </button>
+          </div>
+
+          <a
+            href={`https://wa.me/34633623632?text=${quoteMsg}`}
+            target="_blank"
+            rel="noreferrer"
+            class="w-full rounded-full border border-[#DCE2EC] hover:border-[#0052FF] hover:text-[#0052FF] py-3 px-6 text-xs font-semibold tracking-wide text-slate-700 flex items-center justify-center gap-2 transition-colors"
+          >
+            <span>{t.inquiryBtn} — Serkan Uysal (+34 633 623 632)</span>
+            <span aria-hidden="true">→</span>
+          </a>
+
+          <!-- Complete Technical Specification Table -->
+          {specsTable.length > 0 && (
+            <div class="rounded-2xl border border-[#E2E7EF] overflow-hidden bg-white">
+              <div class="bg-[#0A0C10] text-white px-5 py-3.5 flex items-center justify-between">
+                <h2 class="font-display text-sm font-semibold tracking-wide">
+                  {t.specsHeading}
+                </h2>
+                <span class="text-[11px] text-[#93C5FD] font-medium tabular-nums">
+                  {specsTable.length} parameters
+                </span>
+              </div>
+              <div class="divide-y divide-[#EDF1F7]">
+                {specsTable.map((sp: any) => (
+                  <div class="spec-row px-5 py-3.5 grid grid-cols-12 gap-4 items-center text-sm">
+                    <span class="col-span-5 text-slate-500 font-medium text-[13px]">
+                      {sp.label?.[lang] || sp.label?.en || sp.key}
+                    </span>
+                    <span class="col-span-7 text-[#0A0C10] font-semibold text-right text-[13px] tabular-nums leading-snug">
+                      {sp.value}
+                    </span>
+                  </div>
+                ))}
+              </div>
+            </div>
+          )}
+
+          <!-- Ordering & Configuration Matrix -->
+          <div class="rounded-2xl bg-[#F4F6F9] border border-[#E2E7EF] p-6 space-y-4">
+            <div>
+              <h2 class="font-display text-base font-semibold text-[#0A0C10]">
+                {t.configHeading}
+              </h2>
+              <p class="text-xs text-slate-600 mt-1 leading-relaxed">
+                {t.configBody}
+              </p>
+            </div>
+            <div class="grid grid-cols-2 gap-3 text-xs">
+              {isElectronic ? (
+                <>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">Output / Signal</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">4–20 mA · 0–10 V · HART · Relay</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">Supply Options</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">8–36 VDC / 100–240 VAC</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">Input Range</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">TC / RTD / mA / mV / Custom</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">Configuration</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">USB / CoNi01 · Factory Preset</p>
+                  </div>
+                </>
+              ) : (
+                <>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">{t.configLen}</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">50 mm – 3000 mm</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">{t.configDia}</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">Ø3 mm – Ø32 mm</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">{t.configConn}</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">G 1/2", NPT, Flange, Tri-Clamp</p>
+                  </div>
+                  <div class="bg-white rounded-xl border border-[#E2E7EF] p-3.5">
+                    <p class="text-slate-400 font-medium">{t.configHead}</p>
+                    <p class="text-[#0A0C10] font-semibold mt-0.5">Form A/B/C · 4–20 mA / HART</p>
+                  </div>
+                </>
+              )}
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Related Models -->
+      {related.length > 0 && (
+        <section class="pt-12 border-t border-[#E2E7EF] space-y-6">
+          <div class="flex items-end justify-between gap-4">
+            <h2 class="font-display text-2xl sm:text-3xl font-semibold tracking-tight text-[#0A0C10]">
+              {t.relatedHeading}
+            </h2>
+            <a
+              href={`/${lang}/category/${product.category}`}
+              class="text-xs font-semibold text-[#0052FF] hover:underline"
+            >
+              {t.backToCategory} {catLabel} →
+            </a>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            {related.map((rel: any) => {
+              const rLoc = rel.i18n?.[lang] || rel.i18n?.en;
+              return (
+                <a
+                  href={`/${lang}/product/${rel.slug}`}
+                  class="group rounded-2xl border border-[#E2E7EF] hover:border-[#0052FF]/45 bg-white overflow-hidden transition-all hover:-translate-y-1 hover:shadow-lg"
+                >
+                  <div class="product-stage h-40 p-4 flex items-center justify-center relative">
+                    <span class="absolute top-3 left-3 text-[10.5px] font-semibold bg-[#0A0C10] text-white px-2 py-0.5 rounded-full tabular-nums">
+                      {rel.code}
+                    </span>
+                    {rel.images?.[0] && (
+                      <img
+                        src={rel.images[0]}
+                        alt={rLoc.title}
+                        loading="lazy"
+                        class="max-h-28 max-w-[82%] object-contain group-hover:scale-105 transition-transform duration-300"
+                      />
+                    )}
+                  </div>
+                  <div class="p-4 space-y-1">
+                    <h3 class="font-display text-sm font-semibold text-[#0A0C10] group-hover:text-[#0052FF] transition-colors line-clamp-2">
+                      {rLoc.title}
+                    </h3>
+                  </div>
+                </a>
+              );
+            })}
+          </div>
+        </section>
+      )}
+    </main>
+
+    <!-- Full-Resolution Image / Drawing Lightbox -->
+    <div
+      id="zoom-lightbox"
+      class="fixed inset-0 z-[80] hidden bg-[#0A0C10]/92 backdrop-blur-md items-center justify-center p-4 sm:p-8"
+      role="dialog"
+      aria-modal="true"
+    >
+      <div class="max-w-5xl w-full bg-white rounded-2xl overflow-hidden shadow-2xl">
+        <div class="flex items-center justify-between px-5 py-3.5 bg-[#0A0C10] text-white">
+          <p id="zoom-caption" class="text-xs font-semibold tracking-wide"></p>
+          <button
+            type="button"
+            id="zoom-close-btn"
+            class="cursor-pointer px-3 py-1 rounded-full bg-white/10 hover:bg-[#E23E1D] text-xs font-semibold transition-colors"
+          >
+            ✕
+          </button>
+        </div>
+        <div class="p-6 flex items-center justify-center bg-white max-h-[80vh] overflow-auto">
+          <img id="zoom-img" src="" alt="" class="max-w-full max-h-[72vh] object-contain" />
+        </div>
+      </div>
+    </div>
+
+    <SiteFooter lang={lang} />
+    <DossierDrawer lang={lang} />
+
+    <script is:inline>
+      (() => {
+        const modal = document.getElementById('zoom-lightbox');
+        const zImg = document.getElementById('zoom-img');
+        const zCap = document.getElementById('zoom-caption');
+        const zClose = document.getElementById('zoom-close-btn');
+
+        document.querySelectorAll('[data-zoom-src]').forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const src = btn.getAttribute('data-zoom-src');
+            const cap = btn.getAttribute('data-zoom-caption') || '';
+            if (!src || !modal || !zImg) return;
+            zImg.src = src;
+            if (zCap) zCap.textContent = cap;
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+          });
+        });
+
+        const close = () => {
+          modal?.classList.add('hidden');
+          modal?.classList.remove('flex');
+        };
+        zClose?.addEventListener('click', close);
+        modal?.addEventListener('click', (e) => {
+          if (e.target === modal) close();
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape') close();
+        });
+      })();
+    </script>
+  </body>
+</html>

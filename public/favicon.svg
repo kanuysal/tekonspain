@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" rx="14" fill="#060E1A"/>
+  <rect x="2" y="2" width="60" height="60" rx="12" stroke="#1E3A5F" stroke-width="1.5"/>
+  <!-- Top precision crossbar with industrial cut angle -->
+  <path d="M13 17H51L48 26H13V17Z" fill="#FFFFFF"/>
+  <!-- Signal orange tip accent -->
+  <path d="M47 17H53L50 26H44L47 17Z" fill="#E23E1D"/>
+  <!-- Vertical precision stem -->
+  <rect x="26.5" y="26" width="11" height="24" rx="2" fill="#FFFFFF"/>
+  <!-- Precision blue calibration accent bar -->
+  <rect x="26.5" y="45" width="11" height="5" rx="1.5" fill="#0052FF"/>
+</svg>

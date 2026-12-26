@@ -1,0 +1,468 @@
+[
+  {
+    "slug": "headed-thermocouples",
+    "count": 18,
+    "group": "thermocouples",
+    "codeRange": "TT61 – TT93",
+    "sectors": [
+      "ceramics",
+      "metallurgy",
+      "cement",
+      "energy"
+    ],
+    "label": {
+      "en": "Headed Thermocouples",
+      "de": "Thermoelemente mit Anschlusskopf",
+      "es": "Termopares con Cabezal",
+      "fr": "Thermocouples à Tête",
+      "it": "Termocoppie con Testa",
+      "tr": "Kafalı Termokupllar"
+    },
+    "heroImage": "/img/thermocouple-types.png",
+    "previewImage": "/catalog/products/v2_p010_95.png",
+    "studioVisual": "/img/thermocouple-types.png"
+  },
+  {
+    "slug": "portable-thermocouples",
+    "count": 20,
+    "group": "thermocouples",
+    "codeRange": "TT21 – TT28",
+    "sectors": [
+      "laboratory",
+      "hvac",
+      "general"
+    ],
+    "label": {
+      "en": "Portable & Probe Thermocouples",
+      "de": "Tragbare & Kabel-Thermoelemente",
+      "es": "Termopares Portátiles y de Sonda",
+      "fr": "Thermocouples Portables",
+      "it": "Termocoppie Portatili",
+      "tr": "Portatif Termokupllar"
+    },
+    "heroImage": "/img/thermocouple-types.png",
+    "previewImage": "/catalog/products/v2_p026_4918.png",
+    "studioVisual": "/img/thermocouple-types.png"
+  },
+  {
+    "slug": "threaded-thermocouples",
+    "count": 14,
+    "group": "thermocouples",
+    "codeRange": "TT29 – TT64",
+    "sectors": [
+      "metallurgy",
+      "food",
+      "automotive",
+      "energy"
+    ],
+    "label": {
+      "en": "Threaded & Melt Process Thermocouples",
+      "de": "Einschraub- & Schmelze-Thermoelemente",
+      "es": "Termopares Roscados y de Fundición",
+      "fr": "Thermocouples à Raccord Fileté",
+      "it": "Termocoppie Filettate",
+      "tr": "Rekorlu & Özel Proses Termokupllar"
+    },
+    "heroImage": "/img/thermocouple-types.png",
+    "previewImage": "/catalog/products/v2_p034_1978.png",
+    "studioVisual": "/img/thermocouple-types.png"
+  },
+  {
+    "slug": "socket-m12-thermocouples",
+    "count": 15,
+    "group": "thermocouples",
+    "codeRange": "TT70 – TT90P",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "plastics"
+    ],
+    "label": {
+      "en": "DIN 43650 & M12 Connector Thermocouples",
+      "de": "DIN 43650 & M12 Stecker-Thermoelemente",
+      "es": "Termopares con Conector DIN 43650 y M12",
+      "fr": "Thermocouples Connecteur DIN 43650 & M12",
+      "it": "Termocoppie Connettore DIN 43650 & M12",
+      "tr": "DIN 43650 Soket & M12 Termokupllar"
+    },
+    "heroImage": "/img/thermocouple-types.png",
+    "previewImage": "/catalog/products/v2_p042_1809.png",
+    "studioVisual": "/img/thermocouple-types.png"
+  },
+  {
+    "slug": "headed-rtd-pt100",
+    "count": 18,
+    "group": "rtd-pt100",
+    "codeRange": "TR61 – TR92",
+    "sectors": [
+      "chemical",
+      "energy",
+      "food",
+      "hvac"
+    ],
+    "label": {
+      "en": "Headed RTD Pt100 Sensors",
+      "de": "Widerstandsthermometer Pt100 mit Kopf",
+      "es": "Termorresistencias RTD Pt100 con Cabezal",
+      "fr": "Sondes RTD Pt100 à Tête",
+      "it": "Termoresistenze Pt100 con Testa",
+      "tr": "Kafalı Rezistans Termometreler (Pt100)"
+    },
+    "heroImage": "/img/resistance-thermometer.png",
+    "previewImage": "/catalog/products/v2_p058_1488.png",
+    "studioVisual": "/img/resistance-thermometer.png"
+  },
+  {
+    "slug": "portable-rtd-pt100",
+    "count": 20,
+    "group": "rtd-pt100",
+    "codeRange": "TR20 – TR28",
+    "sectors": [
+      "laboratory",
+      "food",
+      "calibration"
+    ],
+    "label": {
+      "en": "Cable & Surface RTD Pt100 Probes",
+      "de": "Kabel- & Oberflächenfühler Pt100",
+      "es": "Sondas Pt100 Portátiles y de Cable",
+      "fr": "Sondes Pt100 à Câble",
+      "it": "Sonde Pt100 Portatili",
+      "tr": "Portatif & Kablolu Pt100 Sensörler"
+    },
+    "heroImage": "/img/resistance-thermometer.png",
+    "previewImage": "/catalog/products/v2_p074_1087.png",
+    "studioVisual": "/img/resistance-thermometer.png"
+  },
+  {
+    "slug": "threaded-rtd-pt100",
+    "count": 18,
+    "group": "rtd-pt100",
+    "codeRange": "TR43D – TR64",
+    "sectors": [
+      "marine",
+      "energy",
+      "machinery"
+    ],
+    "label": {
+      "en": "Threaded, Clamp & Magnetic RTD Pt100",
+      "de": "Einschraub- & Magnet-Widerstandsthermometer",
+      "es": "Sondas Pt100 Roscadas y Magnéticas",
+      "fr": "Sondes Pt100 Filetées & Magnétiques",
+      "it": "Sonde Pt100 Filettate",
+      "tr": "Rekorlu, Kelepçeli & Mıknatıslı Pt100"
+    },
+    "heroImage": "/img/resistance-thermometer.png",
+    "previewImage": "/catalog/products/v2_p082_905.png",
+    "studioVisual": "/img/resistance-thermometer.png"
+  },
+  {
+    "slug": "socket-m12-rtd-pt100",
+    "count": 15,
+    "group": "rtd-pt100",
+    "codeRange": "TR70 – TR90P",
+    "sectors": [
+      "food",
+      "pharma",
+      "sterilization"
+    ],
+    "label": {
+      "en": "Hygienic M12 & DIN 43650 RTD Pt100",
+      "de": "Hygiene-Pt100 mit M12 & DIN 43650",
+      "es": "Pt100 Higiénicos con Conector M12 y DIN",
+      "fr": "Pt100 Hygiéniques M12 & DIN 43650",
+      "it": "Pt100 Igienici M12 & DIN 43650",
+      "tr": "Hijyenik Soketli & M12 Pt100 Sensörler"
+    },
+    "heroImage": "/img/resistance-thermometer.png",
+    "previewImage": "/catalog/products/v2_p090_717.png",
+    "studioVisual": "/img/resistance-thermometer.png"
+  },
+  {
+    "slug": "head-transmitters",
+    "count": 8,
+    "group": "transmitters-converters",
+    "codeRange": "LT05 – TT17H (HART)",
+    "sectors": [
+      "automation",
+      "energy",
+      "chemical"
+    ],
+    "label": {
+      "en": "Head-Mount Programmable Transmitters",
+      "de": "Kopftransmitter (4-20mA / HART)",
+      "es": "Transmisores Programables de Cabezal",
+      "fr": "Transmetteurs de Tête Programmables",
+      "it": "Trasmettitori da Testa",
+      "tr": "Kafa Tipi Programlanabilir Transmitterler"
+    },
+    "heroImage": "/img/temperature-transmitter.png",
+    "previewImage": "/catalog/products/v2_p123_4109.png",
+    "studioVisual": "/img/temperature-transmitter.png"
+  },
+  {
+    "slug": "rail-converters",
+    "count": 4,
+    "group": "transmitters-converters",
+    "codeRange": "UT17 – UT18",
+    "sectors": [
+      "automation",
+      "energy"
+    ],
+    "label": {
+      "en": "DIN-Rail Signal Converters & Isolators",
+      "de": "Hutschienen-Messumformer & Trennverstärker",
+      "es": "Convertidores de Señal para Carril DIN",
+      "fr": "Convertisseurs sur Rail DIN",
+      "it": "Convertitori su Guida DIN",
+      "tr": "Ray Tipi Sinyal Dönüştürücüler"
+    },
+    "heroImage": "/img/temperature-transmitter.png",
+    "previewImage": "/catalog/products/v2_p131_4021.png",
+    "studioVisual": "/img/temperature-transmitter.png"
+  },
+  {
+    "slug": "communication-adapters",
+    "count": 3,
+    "group": "transmitters-converters",
+    "codeRange": "CA02 – CA12",
+    "sectors": [
+      "automation"
+    ],
+    "label": {
+      "en": "Serial & USB Configuration Adapters",
+      "de": "USB- & RS485-Konfigurationsadapter",
+      "es": "Adaptadores de Comunicación Serie y USB",
+      "fr": "Adaptateurs de Communication USB/RS485",
+      "it": "Adattatori di Comunicazione",
+      "tr": "Seri İletişim & Konfigürasyon Adaptörleri"
+    },
+    "heroImage": "/img/serial-adapter.png",
+    "previewImage": "/catalog/products/v2_p135_3994.png",
+    "studioVisual": "/img/serial-adapter.png"
+  },
+  {
+    "slug": "humidity-temperature-transmitters",
+    "count": 7,
+    "group": "transmitters-converters",
+    "codeRange": "HT13 – ST12",
+    "sectors": [
+      "food",
+      "pharma",
+      "hvac",
+      "textile"
+    ],
+    "label": {
+      "en": "Relative Humidity & Temp Transmitters",
+      "de": "Feuchte- & Temperaturmessumformer",
+      "es": "Transmisores de Humedad Relativa y Temp.",
+      "fr": "Transmetteurs d'Humidité et Température",
+      "it": "Trasmettitori di Umidità e Temperatura",
+      "tr": "Bağıl Nem ve Sıcaklık Transmitterleri"
+    },
+    "heroImage": "/img/humidity-sensor.png",
+    "previewImage": "/catalog/products/v2_p142_3879.png",
+    "studioVisual": "/img/humidity-sensor.png"
+  },
+  {
+    "slug": "thermowells",
+    "count": 3,
+    "group": "hardware-thermowells",
+    "codeRange": "TTW1 – TTW3",
+    "sectors": [
+      "energy",
+      "chemical",
+      "metallurgy"
+    ],
+    "label": {
+      "en": "Barstock & Flanged Thermowells",
+      "de": "Schutzrohre (Einschraub / Flansch / Dampf)",
+      "es": "Termopozos Roscados y Bridados",
+      "fr": "Doigts de Gant Industriels",
+      "it": "Pozzetti Termometrici",
+      "tr": "Endüstriyel Thermowell Koruyucu Kılıflar"
+    },
+    "heroImage": "/img/comp-cable.png",
+    "previewImage": "/catalog/products/v2_p118_4638.png",
+    "studioVisual": "/img/comp-cable.png"
+  },
+  {
+    "slug": "ceramic-terminal-blocks",
+    "count": 11,
+    "group": "hardware-thermowells",
+    "codeRange": "SSK01002 – SSK07003",
+    "sectors": [
+      "ceramics",
+      "energy"
+    ],
+    "label": {
+      "en": "Ceramic Terminal Blocks",
+      "de": "Keramik-Anschlusssockel",
+      "es": "Borneras Cerámicas de Alta Temperatura",
+      "fr": "Borniers Céramiques",
+      "it": "Morsettiere Ceramiche",
+      "tr": "Seramik Bağlantı Klemensleri"
+    },
+    "heroImage": "/img/comp-cable.png",
+    "previewImage": "/catalog/products/v2_p116_4666.png",
+    "studioVisual": "/img/comp-cable.png"
+  },
+  {
+    "slug": "industrial-sockets",
+    "count": 1,
+    "group": "cables-connectors",
+    "codeRange": "2–5 Pin Multi-Pole",
+    "sectors": [
+      "automation",
+      "defense"
+    ],
+    "label": {
+      "en": "Multi-Pin Industrial Metal Connectors",
+      "de": "Mehrpolige Industrie-Metallsteckverbinder",
+      "es": "Conectores Metálicos Industriales Multipin",
+      "fr": "Connecteurs Industriels Multipolaires",
+      "it": "Connettori Industriali Multipolari",
+      "tr": "Özel Çok Pinli Endüstriyel Soketler"
+    },
+    "heroImage": "/img/serial-adapter.png",
+    "previewImage": "/catalog/products/v2_p107_4241.png",
+    "studioVisual": "/img/serial-adapter.png"
+  },
+  {
+    "slug": "surface-temperature-sensors",
+    "count": 4,
+    "group": "portable-handheld",
+    "codeRange": "WRNM-103 – 202A",
+    "sectors": [
+      "textile",
+      "metallurgy",
+      "plastics"
+    ],
+    "label": {
+      "en": "Surface & Roller Temperature Probes",
+      "de": "Oberflächen- & Rollen-Temperaturfühler",
+      "es": "Sondas de Temperatura Superficial y Rodillo",
+      "fr": "Sondes de Température de Surface",
+      "it": "Sonde di Temperatura Superficiale",
+      "tr": "Yüzey Tipi Sıcaklık Sensörleri"
+    },
+    "heroImage": "/img/resistance-thermometer.png",
+    "previewImage": "/catalog/products/v2_p175_3336.png",
+    "studioVisual": "/img/resistance-thermometer.png"
+  },
+  {
+    "slug": "handheld-thermometers",
+    "count": 1,
+    "group": "portable-handheld",
+    "codeRange": "LYK 6802-II",
+    "sectors": [
+      "laboratory",
+      "maintenance"
+    ],
+    "label": {
+      "en": "Digital Handheld Thermometers",
+      "de": "Digitale Handthermometer",
+      "es": "Termómetros Digitales Portátiles",
+      "fr": "Thermomètres Numériques Portables",
+      "it": "Termometri Digitali Portatili",
+      "tr": "El Tipi Dijital Termometreler"
+    },
+    "heroImage": "/img/advanced-process-controller.png",
+    "previewImage": "/catalog/products/v2_p179_3311.png",
+    "studioVisual": "/img/advanced-process-controller.png"
+  },
+  {
+    "slug": "custom-engineered-sensors",
+    "count": 69,
+    "group": "custom-rd",
+    "codeRange": "Custom R&D / Defense / OEM",
+    "sectors": [
+      "defense",
+      "ceramics",
+      "food",
+      "marine",
+      "plastics"
+    ],
+    "label": {
+      "en": "Custom Engineered & Aerospace Sensors",
+      "de": "Kundenspezifische & Luftfahrt-Sensorik",
+      "es": "Sensores a Medida e Ingeniería Especial",
+      "fr": "Capteurs Sur-Mesure & Aéronautique",
+      "it": "Sensori Custom su Specifiche",
+      "tr": "Özel Üretim & Ar-Ge Mühendislik Sensörleri"
+    },
+    "heroImage": "/img/advanced-step-controller.png",
+    "previewImage": "/catalog/products/v2_p182_3219.png",
+    "studioVisual": "/img/advanced-step-controller.png"
+  },
+  {
+    "slug": "pid-temperature-controllers",
+    "group": "controllers-indicators",
+    "codeRange": "EC144 – EC199CO",
+    "sectors": [
+      "plastics",
+      "ceramics",
+      "metallurgy",
+      "packaging"
+    ],
+    "label": {
+      "en": "PID Temperature & Process Controllers",
+      "de": "PID-Temperatur- & Prozessregler",
+      "es": "Controladores PID de Temperatura y Proceso",
+      "fr": "Régulateurs de Température PID",
+      "it": "Regolatori di Temperatura PID",
+      "tr": "PID Sıcaklık ve Proses Kontrol Cihazları"
+    },
+    "count": 9,
+    "heroImage": "/img/pid-controller.png",
+    "previewImage": "/catalog/products/v2_p155_3673.png",
+    "studioVisual": "/img/pid-controller.png"
+  },
+  {
+    "slug": "motorized-level-sensors",
+    "group": "level-pressure",
+    "codeRange": "TMS Series",
+    "sectors": [
+      "cement",
+      "ceramics",
+      "food",
+      "plastics"
+    ],
+    "label": {
+      "en": "Rotary Paddle Level Switches",
+      "de": "Drehflügel-Füllstandgrenzschalter",
+      "es": "Sensores de Nivel Rotativos para Silos",
+      "fr": "Détecteurs de Niveau à Palette Rotative",
+      "it": "Livellostati a Elica Rotante",
+      "tr": "Motorlu Silo & Seviye Sensörleri"
+    },
+    "count": 1,
+    "heroImage": "/img/level-transmitter.png",
+    "previewImage": "/catalog/products/v2_p167_3469.png",
+    "studioVisual": "/img/level-transmitter.png"
+  },
+  {
+    "slug": "pressure-transmitters",
+    "group": "level-pressure",
+    "codeRange": "PT-PZ / PT-FD",
+    "sectors": [
+      "chemical",
+      "food",
+      "energy",
+      "automotive"
+    ],
+    "label": {
+      "en": "Piezoresistive & Flush Pressure Transmitters",
+      "de": "Druckmessumformer & Frontbündige Sensoren",
+      "es": "Transmisores de Presión y Membrana Rasante",
+      "fr": "Transmetteurs de Pression Affleurants",
+      "it": "Trasmettitori di Pressione",
+      "tr": "Piezorezistif & Flush Basınç Transmitterleri"
+    },
+    "count": 2,
+    "heroImage": "/img/level-transmitter.png",
+    "previewImage": "/catalog/products/v2_p168_3471.png",
+    "studioVisual": "/img/level-transmitter.png"
+  }
+]

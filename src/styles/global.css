@@ -1,0 +1,330 @@
+@import "tailwindcss";
+
+/* Full latin-ext (Turkish + European) self-hosted variable fonts — ZERO monospace/typewriter */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  src: url('/fonts/PlusJakartaSans-Variable.ttf') format('truetype');
+  font-weight: 200 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Space Grotesk';
+  src: url('/fonts/SpaceGrotesk-Variable.ttf') format('truetype');
+  font-weight: 300 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  --obsidian: #060e1a;
+  --steel-deep: #0c1e35;
+  --steel-mid: #122b4a;
+  --carbon: #0b1626;
+  --surface-dark: #102038;
+  --white: #ffffff;
+  --mist: #f4f6f9;
+  --border-light: #e2e7ef;
+  --border-dark: rgba(148, 197, 255, 0.14);
+  --ink: #0f172a;
+  --ink-muted: #475569;
+  --eng-blue: #0052ff;
+  --eng-blue-deep: #0a2540;
+  --eng-blue-soft: #e8f0ff;
+  --signal-orange: #e23e1d;
+  --signal-orange-hover: #c93315;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--white);
+    color: var(--ink);
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--white);
+    color: var(--ink);
+    overflow-x: clip;
+  }
+
+  /* Strict ban on monospace/typewriter fonts everywhere */
+  code, pre, kbd, samp, .font-mono {
+    font-family: var(--font-display) !important;
+    font-variant-numeric: tabular-nums !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Deep Midnight Steel-Blue Engineer's Cutting Mat Hero (ZERO noisy grain!) */
+.tekon-hero {
+  position: relative;
+  background-color: #060e1a;
+  color: #f8fafc;
+  overflow: hidden;
+  background-image:
+    radial-gradient(ellipse 72% 62% at 52% 0%, rgba(28, 86, 152, 0.42) 0%, rgba(12, 30, 53, 0.55) 48%, rgba(6, 14, 26, 0.96) 100%),
+    radial-gradient(ellipse 46% 42% at 88% 78%, rgba(0, 82, 255, 0.18) 0%, transparent 66%),
+    radial-gradient(ellipse 32% 32% at 12% 78%, rgba(226, 62, 29, 0.08) 0%, transparent 64%),
+    linear-gradient(180deg, #060e1a 0%, #0c1e35 58%, #071323 100%);
+}
+
+/* Sub-grid fallback CSS lines under SVG cutting mat */
+.tekon-mat-surface {
+  background-image:
+    linear-gradient(rgba(120, 185, 255, 0.085) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 185, 255, 0.085) 1px, transparent 1px),
+    linear-gradient(rgba(120, 185, 255, 0.032) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(120, 185, 255, 0.032) 1px, transparent 1px);
+  background-size: 100px 100px, 100px 100px, 20px 20px, 20px 20px;
+  background-position: -1px -1px;
+}
+
+/* Masked Display Hero Word: TECH -> TEKON */
+.tekon-hero-word-wrap {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: 0.84;
+  letter-spacing: -0.045em;
+  white-space: nowrap;
+  color: #f8fafc;
+  user-select: none;
+}
+
+.hero__word {
+  display: inline-flex;
+  align-items: baseline;
+  overflow: clip;
+  padding-top: 0.12em;
+  margin-top: -0.12em;
+}
+
+.hero__letter {
+  display: inline-block;
+  will-change: transform;
+}
+
+.hero__ending {
+  display: inline-grid;
+}
+
+.hero__ending > span {
+  grid-area: 1 / 1;
+  display: inline-flex;
+  align-items: baseline;
+}
+
+/* ScreenReader Focus-Frame Scan (Engineering Blue accent) */
+[data-effect='screen-reader'] {
+  position: relative;
+}
+[data-effect='screen-reader'] .char {
+  opacity: 1;
+}
+[data-effect='screen-reader'].is-armed .char {
+  opacity: 0;
+}
+[data-effect='screen-reader'] .focus {
+  position: absolute;
+  inset: 0;
+  color: #3b82f6;
+  pointer-events: none;
+  visibility: hidden;
+}
+[data-effect='screen-reader'] .focus__corner,
+[data-effect='screen-reader'] .focus__side {
+  position: absolute;
+  left: 0;
+  top: 0;
+  transform-origin: 0 0;
+}
+[data-effect='screen-reader'] .focus__corner {
+  width: var(--radius, 4px);
+  height: var(--radius, 4px);
+  border: 0 solid currentColor;
+}
+[data-effect='screen-reader'] .focus__corner--top-left { border-top-width: 2px; border-left-width: 2px; }
+[data-effect='screen-reader'] .focus__corner--top-right { border-top-width: 2px; border-right-width: 2px; }
+[data-effect='screen-reader'] .focus__corner--bottom-left { border-bottom-width: 2px; border-left-width: 2px; }
+[data-effect='screen-reader'] .focus__corner--bottom-right { border-bottom-width: 2px; border-right-width: 2px; }
+[data-effect='screen-reader'] .focus__side { background: currentColor; }
+[data-effect='screen-reader'] .focus__side--top,
+[data-effect='screen-reader'] .focus__side--bottom { width: 100px; height: 2px; }
+[data-effect='screen-reader'] .focus__side--left,
+[data-effect='screen-reader'] .focus__side--right { width: 2px; height: 100px; }
+
+/* FindAll Character Frequency Reveal */
+[data-effect='find-all'] .char {
+  opacity: 0.14;
+  transition: opacity 0.18s ease, background-color 0.2s ease, color 0.2s ease;
+  border-radius: 3px;
+}
+[data-effect='find-all'] .char.is-found {
+  opacity: 1;
+}
+[data-effect='find-all'] .char.is-match {
+  background-color: #0052ff;
+  color: #ffffff;
+  opacity: 1;
+}
+
+/* Telegram Content-Word Expansion */
+[data-effect='telegram'] .word {
+  display: inline-block;
+  margin-right: 0.24em;
+  transition: opacity 0.35s ease;
+}
+[data-effect='telegram'] .line.is-packed .word--small {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Slow, Dignified Infinite Reference Marquee (88s smooth obsidian track) */
+@keyframes tekon-marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.marquee-wrapper {
+  position: relative;
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+  -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 8%, #000 92%, transparent 100%);
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: tekon-marquee 90s linear infinite;
+  will-change: transform;
+}
+
+.marquee-track-cat {
+  display: flex;
+  align-items: center;
+  width: max-content;
+  animation: tekon-marquee 56s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .marquee-track,
+.marquee-wrapper:hover .marquee-track-cat {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track,
+  .marquee-track-cat {
+    animation: none;
+  }
+}
+
+/* Sticky Frosted Architectural Navbar */
+.tekon-nav {
+  transition: background-color 0.35s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.35s ease,
+    color 0.35s ease,
+    box-shadow 0.35s ease;
+}
+
+.tekon-nav.is-transparent {
+  background-color: rgba(6, 14, 26, 0.32);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(120, 185, 255, 0.14);
+  color: #f8fafc;
+}
+
+.tekon-nav.is-solid {
+  background-color: rgba(255, 255, 255, 0.88);
+  backdrop-filter: blur(18px) saturate(1.4);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+  color: var(--ink);
+  box-shadow: 0 8px 30px -18px rgba(10, 12, 16, 0.25);
+}
+
+.tekon-nav.is-transparent .nav-logo {
+  filter: brightness(0) invert(1);
+  opacity: 0.94;
+}
+
+.tekon-nav.is-solid .nav-logo {
+  filter: none;
+  opacity: 1;
+}
+
+/* Signal Orange Primary CTA (Reserved exclusively for highest-priority CTAs) */
+.btn-signal {
+  background-color: var(--signal-orange);
+  color: #ffffff;
+  font-weight: 600;
+  transition: background-color 0.22s ease, transform 0.22s ease, box-shadow 0.22s ease;
+  box-shadow: 0 10px 26px -12px rgba(226, 62, 29, 0.65);
+}
+.btn-signal:hover {
+  background-color: var(--signal-orange-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 14px 32px -10px rgba(226, 62, 29, 0.72);
+}
+.btn-signal:active {
+  transform: translateY(0);
+}
+
+/* Precision Category Card Hover */
+.cat-card {
+  position: relative;
+  border: 1px solid var(--border-light);
+  background: #ffffff;
+  border-radius: 16px;
+  transition: border-color 0.3s ease, transform 0.35s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.35s ease;
+  overflow: hidden;
+}
+.cat-card:hover {
+  border-color: rgba(0, 82, 255, 0.45);
+  transform: translateY(-3px);
+  box-shadow: 0 24px 48px -28px rgba(0, 82, 255, 0.28), 0 8px 20px -12px rgba(10, 12, 16, 0.08);
+}
+
+/* Clean Architectural Spec Row */
+.spec-row:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+/* Smooth Subtle Blueprint Surface for Transparent Product Hardware */
+.product-stage {
+  background: radial-gradient(circle at 50% 35%, #ffffff 0%, #f1f4f9 100%);
+  border: 1px solid #e6ebf2;
+}
+
+/* Subtle Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
